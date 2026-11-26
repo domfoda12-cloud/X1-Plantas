@@ -22,6 +22,7 @@ O Windows tem um mouse só, em todas as áreas de trabalho e monitores: usar a t
 1. **Primeiro sem mouse:** comando, arquivo, git ou conector direto do app (no Obsidian, mudar os arquivos e a configuração na pasta do cofre).
 2. **Site, pelo Chrome com a extensão do Claude** (aba própria, não mexe no cursor) ou pelo navegador embutido do app; nunca o Opera GX.
 3. **Mouse só quando não houver outro jeito, e com aviso antes** ("vou usar o mouse por 1 minuto no X"). Outra área de trabalho do Windows não isola: o Paydon só vê a que está na frente e abrir um app de lá puxa o dono junto.
+4. **Sem máquina virtual nem usuário próprio por enquanto** (dono, 26/11, "1"): o PC tem 30 GB livres no disco e 13,8 GB de memória quase toda em uso; um segundo Windows não cabe. Rever só se ele quiser o Paydon operando apps o dia todo (aí, PC separado ou na nuvem).
 
 ## Registro
 - Cada ação no computador dele que não seja só ler vira uma linha em `contexto/computador-registro.md` (data com `date`, o que fez, como desfazer).
