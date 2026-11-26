@@ -1,14 +1,163 @@
 # Respostas rápidas do WhatsApp Business
 
+## Funil de 27/11: use só isto
+
+> **O funil (dono, 26/11):** Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (vão pela Kiwify, prompt 63; **amanhã não se vendem**, e a página mostra a parte paga sem botão de compra) → a conversa marcada com o dono, **de graça**. Quem fala no WhatsApp é o dono, sem a voz do Lote. Escrito pelo Redator em 26/11/2026, a partir do rascunho `pedidos/anexos/textos-funil-novo-2026-11-26.md`, seção 3. **Ainda não passou pela Vera.**
+>
+> **Regras de 27/11:** nada se vende: não mande chave Pix, valor, dados de quem vende nem link de pagamento. Não ofereça projeto (o dono não é arquiteto nem engenheiro). Não diga data para as ferramentas saírem. Todo "cabe" com "com os recuos de referência"; todo resultado sobre o lote da pessoa com "O recuo da sua cidade, a prefeitura confirma." Nenhuma mensagem sai com colchete.
+>
+> **Colchetes:** [seu nome] e [horário], o dono; [link da página], o endereço da página publicada; [nome], [frente], [fundo] e as casas que cabem, da conversa e da calculadora da página. Área e quartos, do `PLANTAS.md`: Casa Compacta 51 m², 2 quartos, lote mínimo 8 x 13 m; Casa Fita 56 m², 2 quartos, 5 x 20,6 m; Casa Família Compacta 71 m², 3 quartos, 10 x 12,8 m.
+>
+> **No celular:** troque o texto da saudação e da ausência pelos de baixo. Os atalhos com nome igual a um antigo (`/cabe`, `/naocabe`, `/custo`, `/arquiteto`, `/semlote`): abra e troque o texto. Novos: `/duvida`, `/embreve`, `/conversa`. Os outros antigos (`/planta`, `/medida`, `/3d`, `/oferta`, `/pix`, `/recebi`, `/garantia`, `/devolver`, `/caro`, `/pensar`, `/confia`), se já estão no celular, tire de lá: o texto continua guardado neste arquivo.
+
+| Atalho | Quando usar |
+|---|---|
+| (automática) | Saudação: sai sozinha quando a pessoa chama |
+| `/duvida` | Chegou "Oi! Vi a página das casas e tenho uma dúvida." e a saudação não saiu |
+| `/cabe` | Uma ou mais das 3 cabem no lote |
+| `/naocabe` | Nenhuma das 3 cabe |
+| `/conversa` | Chegou "Oi! Quero marcar uma conversa para pensar a minha casa.", ou a pessoa pediu para conversar |
+| `/embreve` | A pessoa pergunta pelas ferramentas da obra, pela parte paga ou como comprar |
+| `/custo` | "Quanto custa construir e quanto tempo leva?" |
+| `/arquiteto` | "Preciso de arquiteto mesmo assim?" ou "dá para construir direto?" |
+| `/semlote` | "Ainda não tenho terreno" |
+| (automática) | Ausência: fora do horário de atendimento |
+
+### Saudação (automática, 27/11)
+
+```text
+Oi! Que bom que você chamou. Aqui é [seu nome], do Antes do primeiro tijolo, e quem responde aqui sou eu.
+
+Se for sobre o lote, me manda a frente e o fundo (exemplo: 8 x 15 ou 5 x 25). Com eles eu te digo qual das 3 casas cabe (se alguma cabe), com os recuos de referência.
+```
+
+### `/duvida`
+
+```text
+Oi, [nome]! Aqui é [seu nome], do Antes do primeiro tijolo. Pode mandar a sua dúvida, que eu respondo aqui mesmo.
+
+Se ela for sobre o lote, me manda junto a frente e o fundo (assim: 8 x 15).
+```
+
+> **Quando usar:** se a saudação automática acabou de sair, não mande o `/duvida`: responda a dúvida direto. Se a mensagem já trouxe o lote ("Meu lote tem ..."), apague a última linha. Se a dúvida é "qual cabe", confira na calculadora da página e vá para o `/cabe` ou o `/naocabe`.
+
+### `/cabe` (27/11)
+
+```text
+Boa notícia, [nome]! Com [frente] x [fundo] m, cabe no seu lote, com os recuos de referência:
+
+- [nome da casa]: [área] m², [quartos] quartos
+- [nome da casa]: [área] m², [quartos] quartos
+
+O recuo da sua cidade, a prefeitura confirma.
+
+A planta de cada uma está de graça na página, num arquivo só dela: [link da página]. Abre e me diz: o que você mudaria?
+```
+
+> **Quando usar:** liste só as casas que a calculadora da página disser que cabem e apague a linha que sobrar. Se a pessoa responder o que mudaria, o próximo é o `/conversa`.
+
+### `/naocabe` (27/11)
+
+```text
+[nome], com [frente] x [fundo] m, nenhuma das 3 casas cabe com os recuos de referência. O recuo da sua cidade, a prefeitura confirma. Prefiro te falar logo.
+
+Para essa medida, quem desenha a casa é um arquiteto ou engenheiro. O guia da página continua servindo para você: como ler uma planta, os 7 erros que saem caro, terreno e recuos. Se a medida for outra, me manda que eu confiro de novo.
+
+Quer marcar uma conversa, de graça, para listar o que você quer na casa e levar a ele?
+```
+
+> **Quando usar:** confira na calculadora antes. Não ofereça as ferramentas da obra como feitas para a casa dele: parte das 29 perguntas fala das 3 casas (a 9, "a parede da esquerda desta casa"). Se disser sim, siga com o `/conversa`.
+
+### `/conversa`
+
+```text
+Oi, [nome]! Aqui é [seu nome]. Vamos marcar, e é de graça.
+
+Ela serve para escolher a planta que chega mais perto e listar o que você quer mudar, para levar ao seu arquiteto ou engenheiro.
+
+Eu não sou arquiteto nem engenheiro: a conversa não é projeto e não muda a planta. Quem desenha a mudança e assina é o profissional habilitado.
+
+Antes, me manda:
+1. a frente e o fundo do seu lote;
+2. qual das 3 casas chegou mais perto;
+3. o que você quer diferente nela.
+
+E um dia e horário bons para você.
+```
+
+> **Quando usar:** as frases do meio são as da página e da Vera (veto da vitrine, itens 6 e 7), sem tirar nada. **Na conversa, não ofereça projeto:** o "projeto mais a fundo" do dono (prompt 52) só pode ser oferecido com arquiteto ou engenheiro registrado assinando. Por onde é a conversa (ligação, vídeo, aqui) é o dono quem diz; quando disser, entra na última linha.
+
+### `/embreve`
+
+```text
+[nome], as ferramentas da obra hoje não estão à venda. São um PDF com:
+- a obra em 13 fases, com 64 itens para conferir um por um;
+- 29 perguntas para levar ao engenheiro, com espaço para anotar a resposta.
+
+É rascunho: espera a leitura de um engenheiro ou arquiteto registrado, e isso vem escrito em cada página. Não substitui o engenheiro nem o arquiteto.
+
+O guia e as 3 casas estão de graça na página: [link da página]
+
+Quer que eu te avise aqui quando abrir a venda?
+```
+
+> **Quando usar:** sem valor, chave, Pix ou dados de quem vende (rota A da Vera: a página também não mostra preço). Se perguntarem o valor: "O valor vem junto quando abrir a venda, e eu te aviso aqui." Não diga dia, "em breve" nem "nos próximos dias": a data depende de a Kiwify liberar o produto (até 5 dias depois de criado, achado da Ana), e o dono não prometeu nenhuma. Quem disser sim: marque com uma etiqueta no WhatsApp Business e, quando sair, mande **uma** mensagem a cada um, nunca lista de transmissão nem grupo (LGPD); quem pedir para sair, sai.
+
+### `/custo` (27/11)
+
+```text
+Essa todo mundo pergunta, [nome]. Valor exato e prazo de obra eu não consigo te dar: dependem da sua região, dos materiais, do construtor e da prefeitura. Quem te passa o orçamento é um construtor da sua cidade, com a planta na mão.
+
+Com a casa escolhida e as medidas, você já chega nele sabendo o que pedir.
+
+Quer ver quais casas cabem no seu lote, com os recuos de referência?
+```
+
+> O `/custo` antigo com uma troca: a última pergunta ganhou "com os recuos de referência" (regra do lote da Vera).
+
+### `/arquiteto` (27/11)
+
+```text
+Precisa sim, [nome], e isso é bom. As plantas são de referência: um arquiteto ou engenheiro faz o projeto completo a partir da casa que você escolher, conferindo o seu terreno, as regras da sua cidade e a estrutura. É esse projeto que vai para a prefeitura.
+
+O guia e as 3 casas servem para você chegar nele já sabendo o que quer, com as medidas na mão.
+
+Você já tem um profissional em vista?
+```
+
+> O `/arquiteto` antigo com uma troca: "O e-book serve" → "O guia e as 3 casas servem".
+
+### `/semlote` (27/11)
+
+```text
+Então é um bom momento, [nome]: sabendo a casa que você quer, você procura um lote onde ela caiba. Com os recuos de referência, a Casa Compacta pede no mínimo 8 x 13 m; a Casa Fita, 5 x 20,6 m; a Casa Família Compacta, 10 x 12,8 m. O recuo da sua cidade, a prefeitura confirma antes de fechar.
+
+Quantas pessoas vão morar na casa? Te digo qual das 3 combina mais.
+```
+
+> Medidas do `PLANTAS.md` (lote mínimo de cada uma). Para "combina mais": a Casa Compacta e a Casa Fita têm 2 quartos; a Casa Família Compacta, 3.
+
+### Ausência (automática, 27/11)
+
+```text
+Oi! Aqui é [seu nome], do Antes do primeiro tijolo. Agora não consigo responder: respondo no próximo horário de atendimento, [horário].
+
+Enquanto isso, o guia e as 3 casas estão de graça na página: [link da página]. Lá você põe a frente e o fundo do seu lote e vê qual das 3 cabe, com os recuos de referência. O recuo da sua cidade, a prefeitura confirma.
+```
+
+---
+
+**Tudo daqui para baixo é do funil antigo (até 26/11): não usar.** Exceção: o passo a passo no celular (seção 3, no fim) continua servindo para colar os atalhos de cima.
+
 > Pacote pronto para colar no celular do negócio. Parte da pasta de venda ([`WHATSAPP.md`](WHATSAPP.md): sequência, objeções e perguntas completas). Escrito pelo Redator em 23/11/2026 a partir das [decisões do dono de 23/11](../../pedidos/anexos/decisoes-do-dono-2026-11-23.md). **Revisor de risco: SIM SE em 23/11 (noite); as condições foram aplicadas (dados do vendedor e ausência sem prazo). Antes de colar, preencha os [colchetes] e só envie o /oferta quando as 3 casas tiverem 3D refeito.**
 >
 > **VETO do Revisor (23/11, noite): não envie o `/oferta` a quem só cabe a Casa Compacta** (frente de 8 a 9,9 m e fundo de 13 a 20,5 m: nesse lote não cabem a Casa Fita, que pede 20,6 m de fundo, nem a Família Compacta, que pede 10 m de frente): essa pessoa já recebeu a casa dela de graça, e a mensagem ainda não diz o que vem a mais. Espera a decisão do dono sobre o que vai de graça.
 
 > **Como usar:** no chat, digite `/` e o atalho (ex.: `/pix`), escolha a mensagem, troque o que está entre [colchetes] e envie. Nenhuma mensagem sai com colchete.
 >
-> **Os [colchetes] que só o dono preenche:** [chave Pix], [nome de quem recebe], [link do Drive], [seu nome] (quem assina o atendimento), [CPF] (o dono põe no celular; nunca no repositório) e [horário] (Decreto 7.962/2013, art. 2º: nome, CPF ou CNPJ, endereço e e-mail também no perfil comercial do WhatsApp Business). O **[preço]** é o da semana do teste: R$ 47 ou R$ 67, em semanas alternadas, começando pelo R$ 47; cada pessoa fica com o preço que recebeu primeiro, do começo ao fim (anote qual foi). **[título do e-book]:** o atual até o dono escolher (decisão 34); quando mudar, colar de novo a saudação e a ausência. Os outros colchetes ([nome], [frente], [fundo], a casa que cabe) saem da conversa e da [calculadora de lote](calculadora-lote.html).
+> **Os [colchetes] que só o dono preenche:** [chave Pix], [nome de quem recebe], [link do Drive], [seu nome] (quem assina o atendimento), [CPF] (o dono põe no celular; nunca no repositório) e [horário] (Decreto 7.962/2013, art. 2º: nome, CPF ou CNPJ, endereço e e-mail também no perfil comercial do WhatsApp Business). O **[preço]** (antigo: o e-book inteiro não se vende mais; a parte paga são as ferramentas da obra, pela Kiwify, fora de venda até ela liberar) é o da semana do teste: R$ 47 ou R$ 67, em semanas alternadas, começando pelo R$ 47; cada pessoa fica com o preço que recebeu primeiro, do começo ao fim (anote qual foi). **[título do e-book]:** o atual até o dono escolher (decisão 34); quando mudar, colar de novo a saudação e a ausência. Os outros colchetes ([nome], [frente], [fundo], a casa que cabe) saem da conversa e da [calculadora de lote](calculadora-lote.html).
 >
-> **Regras que valem para todas:** nunca prometa aprovação na prefeitura ou no banco, prazo ou custo de obra; a planta é de referência e o projeto é do profissional habilitado. Só a Casa Compacta é grátis: não ofereça mais nada de graça. Não prometa casas novas. No máximo uma mensagem por dia de você para a pessoa; respondê-la, sempre.
+> **Regras que valem para todas:** nunca prometa aprovação na prefeitura ou no banco, prazo ou custo de obra; a planta é de referência e o projeto é do profissional habilitado. Só a Casa Compacta é grátis (antigo: agora o grátis é o guia + as 3 casas): não ofereça mais nada de graça. Não prometa casas novas. No máximo uma mensagem por dia de você para a pessoa; respondê-la, sempre.
 
 ## 1. Lista dos atalhos
 
@@ -44,7 +193,7 @@ Oi! Que bom que você chamou. Aqui é [seu nome], do e-book [título do e-book].
 Me fala a medida do seu lote: frente x fundo (exemplo: 5 x 25 ou 10 x 15). Com ela eu te digo quais das 3 casas cabem no seu lote (se alguma cabe), com os recuos de referência.
 ```
 
-> **Uma saudação só para todas as origens** (o WhatsApp Business tem uma só; ver o [kit do anúncio](../../pedidos/anexos/kit-anuncio-whatsapp.md), seção 2a): por isso ela não cita casa nem grátis. Revisor de risco: SIM SE em 24/11, já aplicado. **Quem chega do Instagram com "Quero a planta grátis" recebe o `/planta` logo depois da saudação** (o post prometeu; CDC, art. 30).
+> **Uma saudação só para todas as origens** (o WhatsApp Business tem uma só; ver o [kit do anúncio](../../pedidos/anexos/kit-anuncio-whatsapp.md), seção 2a): por isso ela não cita casa nem grátis. Revisor de risco: SIM SE em 24/11, já aplicado. **Quem chega do Instagram com "Quero a planta grátis" recebe o `/planta` logo depois da saudação** (antigo: agora o Instagram manda à página, e o grátis abre lá) (o post prometeu; CDC, art. 30).
 
 ### Instagram: quem comenta PLANTA
 

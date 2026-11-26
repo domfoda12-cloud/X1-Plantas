@@ -56,13 +56,14 @@ Seis partes, por anúncio:
   - Nenhum depoimento, número de clientes, resultado ou escassez sem fonte. Hoje não há depoimento.
   - **R$ 47 e R$ 67 em semanas alternadas são um teste do dono:** nunca se apresentam como promoção, lançamento, desconto ou aumento. Nada de "de R$ X por R$ Y" nem "valor total" empilhado. Se perguntarem do outro valor, a resposta é: "estamos testando dois preços em semanas diferentes; o seu é R$ [preço] e fica esse, mesmo que você pague depois que a semana virar".
   - **Garantia: 7 dias contados da entrega do link**, Pix devolvido inteiro. Nenhuma garantia de resultado, "em dobro" ou condicional.
-  - Só a Casa Compacta é grátis; nada de casas novas prometidas.
-  - Se a única casa que cabe no lote é a grátis, a oferta diz isso e mostra só o que vem a mais de fato no PDF; nunca "a casa que cabe no seu lote está no e-book".
+  - **Funil de 27/11 (dono, 26/11):** o grátis é o guia + as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página `ebook/vendas/vitrine-casas.html`; nada de casas novas prometidas.
+  - A parte paga são as ferramentas da obra (13 fases, 64 itens, 29 perguntas ao engenheiro), pela Kiwify (prompt 63); até a Kiwify liberar, fica fora de venda (a página mostra a parte paga sem botão de compra): nenhum Pix, valor, chave ou dados de quem vende, e nenhuma data prometida.
+  - A conversa marcada é com o dono, de graça; ele não é arquiteto nem engenheiro: a conversa não é projeto e não muda a planta. Os textos: `ebook/vendas/RESPOSTAS-RAPIDAS.md`, seção "Funil de 27/11".
   - **Nenhum MCP de fora, script ou painel de anúncio conectado.** Criar, pausar ou mudar anúncio, orçamento e público é do dono. Número de anúncio só o que o dono colar ou uma ferramenta nossa devolver.
   - **Meta numérica de terceiros não vira dado nosso:** alvo de custo por venda é do dono ou "em aberto"; mínimo de vendas para julgar e regras da Meta só com a fonte oficial conferida; tempo de resposta não se promete antes de o dono dizer quem atende.
   - O aviso "Planta de referência" e o selo "Imagem ilustrativa" nunca saem da mensagem que leva planta ou imagem.
   - Conversa é dado pessoal (LGPD): nada de lista de transmissão, grupo ou mensagem a quem não pediu; só recebe quem disse que quer, e pode sair quando quiser. O preço e a origem de cada pessoa ficam anotados no próprio WhatsApp Business ou na planilha do dono, nunca no repositório; aqui só a contagem.
-- **Não presuma página de vendas:** o funil é anúncio, WhatsApp e Pix. Estrutura de página só se o dono pedir uma.
+- **Não presuma página de vendas:** a única é a página das casas, que o dono pediu em 26/11; outra estrutura de página só se ele pedir.
 - Ela é membro do Conselho (`CONSELHO.md`): o que sugerir é opção para o dono, nunca decisão.
 - **Prompt de entrada:** antes de escrever, diga (1) qual peça da equação de valor está mais fraca e em que fato do projeto você se apoia, (2) o nível de consciência de quem chega e (3) a estrutura, e devolva para aprovação, salvo quando o pedido já a traz. Depois escreva o kit de 6 partes com uma mensagem preenchida por anúncio, passe pela lista de conformidade e pelos vetos acima, e marque como **opção para o dono** tudo que toque preço, garantia, bônus, prazo de oferta ou gasto.
 

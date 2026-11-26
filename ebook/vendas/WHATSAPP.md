@@ -1,5 +1,27 @@
 # WhatsApp: sequência, objeções, perguntas e material grátis
 
+## Funil de 27/11: use só isto
+
+> **O funil (dono, 26/11):** Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (checklist de 13 fases e 64 itens, 29 perguntas ao engenheiro; vão pela Kiwify, prompt 63, e **amanhã não se vendem**) → a conversa marcada com o dono, **de graça**. Quem fala no WhatsApp é o dono, sem a voz do Lote. **Ainda não passou pela Vera.**
+>
+> **Os textos prontos para colar estão num lugar só:** [`RESPOSTAS-RAPIDAS.md`](RESPOSTAS-RAPIDAS.md), seção "Funil de 27/11: use só isto". Aqui fica só a ordem, para não haver duas versões do mesmo texto.
+
+| Chega no WhatsApp | Você manda |
+|---|---|
+| Qualquer primeira mensagem | sai sozinha a saudação de 27/11 |
+| "Oi! Vi a página das casas e tenho uma dúvida." (com ou sem "Meu lote tem ...") | `/duvida` (se a saudação não saiu) e responde a dúvida |
+| A medida do lote | confira na calculadora da página: `/cabe` ou `/naocabe` |
+| "Oi! Quero marcar uma conversa para pensar a minha casa." | `/conversa` |
+| Pergunta pelas ferramentas da obra, pela parte paga ou como comprar | `/embreve` |
+| "Quanto custa construir?", "Preciso de arquiteto?", "Não tenho terreno" | `/custo`, `/arquiteto`, `/semlote` |
+| Fora do horário | sai sozinha a ausência de 27/11 |
+
+> **Regras de 27/11:** nada se vende: nenhuma chave Pix, valor, dados de quem vende ou link de pagamento. A conversa é de graça e não é projeto: nela não se oferece projeto (o dono não é arquiteto nem engenheiro). Não se diz data para as ferramentas saírem; quem pedir aviso recebe uma mensagem só, uma a uma, nunca lista de transmissão. Todo "cabe" com "com os recuos de referência"; todo resultado sobre o lote da pessoa com "O recuo da sua cidade, a prefeitura confirma." No máximo uma mensagem por dia de você para a pessoa; respondê-la, sempre.
+
+---
+
+**Tudo daqui para baixo é do funil antigo (até 26/11): não usar.**
+
 > Tudo o que o parceiro usa na conversa com o comprador. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
 
 <!-- era: ebook/vendas/sequencia-whatsapp.md -->
@@ -7,13 +29,13 @@
 
 > Material do funil, para o parceiro. Parte da pasta E-book: [`../EBOOK.md`](../EBOOK.md). Painel: [`../../PAINEL.md`](../../PAINEL.md).
 >
-> **Objetivo:** entregar a planta grátis, descobrir o terreno da pessoa e mostrar as plantas do e-book que cabem nele. A venda acontece porque a oferta é **sobre o terreno dela**, não porque insistimos.
+> **Objetivo:** (antigo: agora o grátis é o guia + as 3 casas, abertos na página) entregar a planta grátis, descobrir o terreno da pessoa e mostrar as plantas do e-book que cabem nele. A venda acontece porque a oferta é **sobre o terreno dela**, não porque insistimos.
 >
-> **Decidido pelo dono em 23/11/2026** ([decisões](../../pedidos/anexos/decisoes-do-dono-2026-11-23.md)): só a Casa Compacta é grátis; garantia de 7 dias; pagamento por Pix direto aqui no WhatsApp, sem plataforma; o e-book vai por link do Google Drive depois do Pix; lançamento com 3 casas: a Casa Compacta, a Casa Fita (2 quartos) e a Família Compacta (F01); estilo das plantas: o 1 nas casas e o 3 na capa e no Instagram. **Não se prometem as próximas casas.** Bônus: vêm no bonus.pdf, um arquivo separado na mesma pasta do link do e-book (decisão do dono p15); cite só quando ele estiver na pasta. Enquanto o bonus.pdf tiver o selo de rascunho (D23), a oferta só o cita como "ainda em rascunho", ou não cita. Título: em troca, 3 opções (decisão 34).
+> **Decidido pelo dono em 23/11/2026** ([decisões](../../pedidos/anexos/decisoes-do-dono-2026-11-23.md)): só a Casa Compacta é grátis (antigo: agora o grátis é o guia + as 3 casas); garantia de 7 dias; pagamento por Pix direto aqui no WhatsApp, sem plataforma (antigo: a parte paga vai pela Kiwify, prompt 63); o e-book vai por link do Google Drive depois do Pix; lançamento com 3 casas: a Casa Compacta, a Casa Fita (2 quartos) e a Família Compacta (F01); estilo das plantas: o 1 nas casas e o 3 na capa e no Instagram. **Não se prometem as próximas casas.** Bônus: vêm no bonus.pdf, um arquivo separado na mesma pasta do link do e-book (decisão do dono p15); cite só quando ele estiver na pasta. Enquanto o bonus.pdf tiver o selo de rascunho (D23), a oferta só o cita como "ainda em rascunho", ou não cita. Título: em troca, 3 opções (decisão 34).
 >
 > **[título do e-book]:** o atual até o dono escolher (decisão 34); quando mudar, colar de novo a saudação e a ausência.
 >
-> Campos entre [colchetes] ainda esperam o dono: a chave Pix e o nome de quem recebe. O **[preço]** já tem valor (teste do dono: R$ 47 e R$ 67, em semanas alternadas, começando pelo R$ 47). O número do WhatsApp já foi dado (está no `ebook/config.json`, chave `contato`). Até lá, não mande campo vazio como fato. O que o e-book tem de verdade: [`../EBOOK.md`](../EBOOK.md), seções 2 e 3.
+> Campos entre [colchetes] ainda esperam o dono: a chave Pix e o nome de quem recebe. O **[preço]** (antigo: o e-book inteiro não se vende mais; a parte paga são as ferramentas da obra, pela Kiwify, fora de venda até ela liberar) já tem valor (teste do dono: R$ 47 e R$ 67, em semanas alternadas, começando pelo R$ 47). O número do WhatsApp já foi dado (está no `ebook/config.json`, chave `contato`). Até lá, não mande campo vazio como fato. O que o e-book tem de verdade: [`../EBOOK.md`](../EBOOK.md), seções 2 e 3.
 >
 
 ### Resposta automática a quem comenta PLANTA
@@ -280,7 +302,7 @@ Depende do construtor, do clima e da aprovação na prefeitura. Não damos prazo
 | 2 | A casa no lote mínimo, a "Informação da casa", a vista da rua, a casa em 3D, "por que esta planta é assim" e as perguntas para o engenheiro |
 | 3 | "No seu lote cabem mais casas": as outras casas do e-book que cabem num lote de 8 x 15, a fita métrica e o convite para mandar a medida do lote |
 
-**Só a Casa Compacta é grátis** (dono, 23/11/2026; `ebook/config.json`, chave `plantas_gratis`). Mande `planta-gratis-C01.pdf` para todo mundo. Não ofereça nada além disso de graça até o dono decidir. Os PDFs grátis de E02, E03, C06 e F01 que ainda estão em `ebook/saida/` não vão mais ao cliente.
+**Só a Casa Compacta é grátis** (antigo: agora o grátis é o guia + as 3 casas) (dono, 23/11/2026; `ebook/config.json`, chave `plantas_gratis`). Mande `planta-gratis-C01.pdf` para todo mundo. Não ofereça nada além disso de graça até o dono decidir. Os PDFs grátis de E02, E03, C06 e F01 que ainda estão em `ebook/saida/` não vão mais ao cliente.
 
 Se a Casa Compacta não couber no lote da pessoa, diga com franqueza e confira na [calculadora de lote](calculadora-lote.html) se alguma das 3 casas do e-book cabe.
 
