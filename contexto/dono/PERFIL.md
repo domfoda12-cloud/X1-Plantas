@@ -9,6 +9,7 @@
 - **Qualidade antes de economia** ("the priority should always be highest quality"), mas **uma coisa por vez** ("foque em uma coisa por vez, não misture tudo").
 - **Nada do que ele faz é por acaso** ("everything that im doing means something"): cada fala dele é guardada e reconferida antes de cada etapa.
 - **Decide pelo que vê:** quando pede algo "cool", quer uma peça para olhar e mexer, não um texto explicando. Mostre o resultado primeiro.
+- **O prompt dele é absoluto** (26/11, repetido: "PLEASE take my prompts as absolutes"): faz-se o que ele pediu, do jeito que pediu, sem trocar por outra coisa "melhor". A única exceção são as travas fixas de segurança do Claude (senha, dinheiro, publicar sem o sim); aí se diz em uma frase que não dá e se entrega o caminho mais curto para ele mesmo fazer.
 - **Aprender pelos prompts dele** (26/11, repetido: "sempre tente aprender pelos meus promtps, assim como eu aprendo sobre voce pelo que voce me manda"): cada pedido diz algo do jeito dele; o que se repete vira regra aqui no mesmo dia, sem ele precisar pedir de novo.
 - **Ele não é técnico** e diz quando não entende ("wdym", "Como assim", "Nao entendi"). Cada "não entendi" é erro nosso, não dele.
 
