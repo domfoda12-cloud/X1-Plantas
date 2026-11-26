@@ -1,7 +1,8 @@
 """Junta num arquivo só (TUDO.md, na raiz do cofre) todo .md do projeto
 e as memórias e skills do Claude de todas as pastas onde ele foi usado.
-Gera também o TUDO.html na área de trabalho do dono.
-Uso: python3 ferramentas/juntar-tudo.py"""
+Põe também uma cópia na área de trabalho do dono.
+Uso: python3 ferramentas/juntar-tudo.py          (TUDO.md)
+     python3 ferramentas/juntar-tudo.py --html   (TUDO.html)"""
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -28,7 +29,11 @@ for titulo, base, arqs in grupos:
 SAIDA.write_text("\n".join(indice) + "".join(partes), encoding="utf-8")
 print(f"{n} arquivos em {SAIDA.name} ({SAIDA.stat().st_size // 1024} KB)")
 COFRE = Path.home() / "Desktop"  # o dono quer o arquivo na área de trabalho
-if COFRE.exists():
+import sys
+if COFRE.exists() and "--html" not in sys.argv:
+    (COFRE / SAIDA.name).write_text(SAIDA.read_text(encoding="utf-8"), encoding="utf-8")
+    print("TUDO.md na área de trabalho")
+elif COFRE.exists():
     import markdown  # pip install markdown
     corpo = markdown.markdown(SAIDA.read_text(encoding="utf-8"), extensions=["tables", "fenced_code"])
     (COFRE / "TUDO.html").write_text(f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>TUDO</title></head><body>{corpo}</body></html>', encoding="utf-8")
