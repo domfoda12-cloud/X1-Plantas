@@ -21,7 +21,7 @@
 - Documentos que se contradizem estão listados em `dono/TEXTOS-DESATUALIZADOS.md`: enquanto o item estiver lá, vale a regra mais recente (`dono/TEXTOS-DESATUALIZADOS.md`).
 <!-- /essencial -->
 
-## Os 22 documentos
+## Os 24 documentos
 
 ### [Contexto do Ajudante](ajudante.md)
 
@@ -97,7 +97,7 @@ Montado em 26/11/2026 (fila da noite, item 7) a partir das falas e correções d
 
 Seções: Como ele trabalha; O que irrita e o que agrada; A voz do Paydon com ele.
 
-Tamanho: 681 palavras.
+Tamanho: 728 palavras.
 
 ### [O que ainda não bate: pendências depois da limpeza de 22/11/2026](dono/TEXTOS-DESATUALIZADOS.md)
 
@@ -137,7 +137,7 @@ O Maestro é a conversa principal (Opus): decide, rege a equipe, escreve as fich
 
 Seções: Decisões do dono que valem para você; Lições.
 
-Tamanho: 820 palavras.
+Tamanho: 840 palavras.
 
 ### [Contexto do Pesquisador](pesquisador.md)
 
@@ -165,9 +165,25 @@ Tamanho: 615 palavras.
 
 Todo agente e toda conversa lê este quadro antes de trabalhar (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5…
 
-Seções: 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`); 26/11 · Mouse e tela: 3 regras no computador do dono; 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`); 26/11 · Fluxos fixos "ultra max": a equipe trabalha sempre do mesmo jeito e aprende sozinha (ficha `2026-11-26-0721`).
+Seções: 26/11 · 17 fichas já feitas fechadas (grupo F, item 1; fichas 2026-11-22-1944, 2026-11-23-0144, 2026-11-23-0947, 2026-11-23-1119, 2026-11-23-1946, 2026-11-24-0840, 2026-11-24-1103, 2026-11-24-1119, 2026-11-24-1144, 2026-11-24-2050, 2026-11-25-1612, 2026-11-25-1625, 2026-11-25-1635, 2026-11-26-0012, 2026-11-26-0058, 2026-11-26-0112, 2026-11-26-0114); 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`); 26/11 · Mouse e tela: 3 regras no computador do dono; 26/11 · Os fluxos fixos entraram na `main` (ficha `2026-11-26-0721`); 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`).
 
-Tamanho: 952 palavras.
+Tamanho: 916 palavras.
+
+### [Quadro de avisos: o que o dono acabou de pedir](QUADRO.md)
+
+Todo agente e toda conversa lê este quadro antes de trabalhar (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5…
+
+Seções: 26/11 · 17 fichas já feitas fechadas (grupo F, item 1; fichas 2026-11-22-1944, 2026-11-23-0144, 2026-11-23-0947, 2026-11-23-1119, 2026-11-23-1946, 2026-11-24-0840, 2026-11-24-1103, 2026-11-24-1119, 2026-11-24-1144, 2026-11-24-2050, 2026-11-25-1612, 2026-11-25-1625, 2026-11-25-1635, 2026-11-26-0012, 2026-11-26-0058, 2026-11-26-0112, 2026-11-26-0114); 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`); 26/11 · Mouse e tela: 3 regras no computador do dono; 26/11 · Os fluxos fixos entraram na `main` (ficha `2026-11-26-0721`); 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`).
+
+Tamanho: 916 palavras.
+
+### [Quadro de avisos: o que o dono acabou de pedir](QUADRO.md)
+
+Todo agente e toda conversa lê este quadro antes de trabalhar (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5…
+
+Seções: 26/11 · 17 fichas já feitas fechadas (grupo F, item 1; fichas 2026-11-22-1944, 2026-11-23-0144, 2026-11-23-0947, 2026-11-23-1119, 2026-11-23-1946, 2026-11-24-0840, 2026-11-24-1103, 2026-11-24-1119, 2026-11-24-1144, 2026-11-24-2050, 2026-11-25-1612, 2026-11-25-1625, 2026-11-25-1635, 2026-11-26-0012, 2026-11-26-0058, 2026-11-26-0112, 2026-11-26-0114); 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`); 26/11 · Mouse e tela: 3 regras no computador do dono; 26/11 · Os fluxos fixos entraram na `main` (ficha `2026-11-26-0721`); 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`).
+
+Tamanho: 916 palavras.
 
 ### [Contexto do Redator](redator.md)
 

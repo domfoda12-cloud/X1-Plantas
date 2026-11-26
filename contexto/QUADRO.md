@@ -24,6 +24,11 @@
 - **O dono pediu:** "Aplique as 3 regras" (depois de perguntar se outra área de trabalho evita o Paydon tomar o mouse; não evita).
 - **O que mudou:** `contexto/computador.md`, seção "Mouse e tela": primeiro sem mouse (comando, arquivo, conector); site pelo Chrome com a extensão do Claude; mouse só sem outro jeito e com aviso antes.
 - **Todos:** quem roda no computador do dono segue as 3; nenhum agente usa a tela sem o Paydon avisar o dono.
+## 26/11 · Os fluxos fixos entraram na `main` (ficha `2026-11-26-0721`)
+
+- **O dono pediu:** "se nao [foi adicionado] adicione e finalize essa sessao" (26/11, 19:27).
+- **O que mudou:** os 5 fluxos (`.claude/workflows/`), o `ferramentas/fluxo.py` e as lições automáticas agora valem na `main`, para toda conversa. Por nome (`/texto-publico`, `/decisao`...) eles aparecem em conversa nova.
+- **Todos:** a partir de agora, peça que vai ao público passa pelo fluxo dela ([guia](../pedidos/fluxos/LEIA-ME.md)). A sessão que montou os fluxos terminou.
 
 ## 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`)
 

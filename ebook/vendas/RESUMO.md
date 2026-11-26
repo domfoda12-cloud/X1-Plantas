@@ -26,16 +26,16 @@ Tamanho: 1147 palavras.
 
 ### [Respostas rápidas do WhatsApp Business](RESPOSTAS-RAPIDAS.md)
 
-Pacote pronto para colar no celular do negócio. Parte da pasta de venda (`WHATSAPP.md`: sequência, objeções e perguntas completas). Escrito pelo Redator em 23/11/2026 a partir das decisões do dono de 23/11. Revisor de risco: SIM SE em 23/11 (noite); as condições foram aplicadas (dados do vendedor e…
+O funil (dono, 26/11): Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (vão pela Kiwify, prompt 63; amanhã não se vendem, e a página mostra a parte paga sem…
 
-Seções: 1. Lista dos atalhos; 2. As mensagens; 3. Passo a passo no celular (WhatsApp Business).
+Seções: Funil de 27/11: use só isto; 1. Lista dos atalhos; 2. As mensagens; 3. Passo a passo no celular (WhatsApp Business).
 
-Tamanho: 2578 palavras.
+Tamanho: 4239 palavras.
 
 ### [WhatsApp: sequência, objeções, perguntas e material grátis](WHATSAPP.md)
 
-Tudo o que o parceiro usa na conversa com o comprador. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+O funil (dono, 26/11): Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (checklist de 13 fases e 64 itens, 29 perguntas ao engenheiro; vão pela Kiwify, prompt…
 
-Seções: Sequência de mensagens no WhatsApp; Respostas para objeções comuns; Perguntas frequentes dos compradores; Planta grátis: o que a pessoa recebe depois do comentário "PLANTA".
+Seções: Funil de 27/11: use só isto; Sequência de mensagens no WhatsApp; Respostas para objeções comuns; Perguntas frequentes dos compradores; Planta grátis: o que a pessoa recebe depois do comentário "PLANTA".
 
-Tamanho: 3707 palavras.
+Tamanho: 4132 palavras.

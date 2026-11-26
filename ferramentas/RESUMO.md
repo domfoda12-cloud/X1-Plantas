@@ -17,7 +17,7 @@
 - Número ao público sai do validador com `PL.n0` (0,5 sobe). Textos das casas: `ebook/fichas/textos.py`; fixos: `ebook/gerador/paginas.py` (ebook/CLAUDE.md).
 <!-- /essencial -->
 
-## Os 26 programas
+## Os 27 programas
 
 ### [`ebook/fichas/textos.py`](../ebook/fichas/textos.py)
 
@@ -150,6 +150,12 @@ Funções: `fechado`, `arestas`, `subtrair`, `unir`, `trecho_livre`, `construir`
 Biblioteca e validador de plantas: as regras de projeto do X1-Plantas, em código.
 
 Funções: `R`, `linha`, `coluna`, `area`, `lados`, `util`, `parede_comum`, `trecho_externo`, `F`, `movel`, `H`, `V`, `monta`, `casa`, `auto_janelas`, `Relatorio`, `casa_fechada`, `validar`.
+
+### [`ferramentas/prompts.py`](prompts.py)
+
+Junta os prompts do dono, palavra por palavra e com o assunto, em pedidos/historico/PROMPTS.md.
+
+Funções: `assunto`, `prompts_da_ficha`, `juntar`, `testar`.
 
 ### [`ferramentas/recortes.py`](recortes.py)
 

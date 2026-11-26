@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 112 documentos
+## Os 114 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -101,7 +101,7 @@ Proposta do `organizador`, segunda versão (passo F2 do `pedidos/PLANO.md`; a pr
 
 Seções: O que mudou desde a manhã; Contagem; Decisões do dono, na ordem em que ele deveria tratar; Saíram da lista de decisões; Cartão → grupo (para o Maestro atualizar o Canteiro).
 
-Tamanho: 3876 palavras.
+Tamanho: 3946 palavras.
 
 ### [Diagnóstico do júri (26/11/2026)](anexos/diagnostico-do-juri-2026-11-26.md)
 
@@ -133,6 +133,22 @@ Ficha `2026-11-22-2237-busca-nas-conversas-propria-opcao-c-e-e-mail-ao-autor-do-
 
 Tamanho: 517 palavras.
 
+### [As 35 fichas abertas, em grupos (26/11/2026, 20:32)](anexos/fichas-em-grupos-2026-11-26.md)
+
+Tito (Planejador), a pedido do dono (ficha `2026-11-26-1926`, prompt 59; registro em `replanejamento-das-paginas-2026-11-26.md`, seção 2, linha 92). Fala dele, palavra por palavra: "A primeira é aplicavel mas depende, acho que o mais interessante seria transformar essas 35 em uma forma mais…
+
+Seções: 1. Resposta à dúvida: limite por grupo, não por ficha; 2. As 35 fichas, uma por linha; 3. Os 6 grupos do que está vivo; 4. Quantos ficam abertos; 5. Proposta para quem conduz (de → para); 6. O que não conferi.
+
+Tamanho: 2726 palavras.
+
+### [Fila da conversa de uso livre, no computador do dono (26/11/2026)](anexos/fila-sessao-livre-2026-11-26.md)
+
+Dono, 26/11: "Queue whats needed to do to the free use session". Esta é a conversa que roda no computador dele, com acesso total, e daqui em diante é a única que mexe no e-book. Escrita pelo Paydon da conversa na nuvem, que para de mexer no e-book.
+
+Seções: Antes de tudo; Fila (uma por vez, salva com `python3 ferramentas/salvar.py` antes da próxima); Esperando o dono.
+
+Tamanho: 341 palavras.
+
 ### [Frases das 5 páginas: rascunho para o reset (25/11/2026)](anexos/frases-das-5-paginas-2026-11-25.md)
 
 Ficha: `pedidos/2026-11/2026-11-25-1612-deixar-tudo-planejado-e-pronto-para-o-reset.md`. Autor: Redator. É rascunho: nada mudou em `ebook/fichas/textos.py`, `ebook/gerador/livro.py` nem no `config.json`. Só entra no gerador se o dono escolher (perguntas 1 a 3 da seção 6 do mapa) e o Revisor de…
@@ -155,7 +171,7 @@ Pedido do dono (26/11, ~21h): ir à academia, voltar, terminar o anúncio e "lea
 
 Seções: O caminho que tem de funcionar sozinho; Se os dados de quem vende não entrarem hoje; O que não vai rodar à noite (de propósito); Antes de dormir (dono, 5 minutos); O que pode quebrar à noite (pesquisa da Ana, 26/11); Kiwify (dono, 26/11): o que ele faz, em ordem.
 
-Tamanho: 722 palavras.
+Tamanho: 721 palavras.
 
 ### [Funil simulado: do anúncio ao Pix, e onde a venda se perde (26/11/2026)](anexos/funil-simulado-2026-11-26.md)
 
@@ -499,7 +515,7 @@ Ficha: `2026-11-26-1926`, com os prompts palavra por palavra. Este arquivo junta
 
 Seções: 1. A direção, em uma tela; 2. Registro: cada prompt, o que foi rodado, onde ficou; 3. Regras novas para toda peça; 4. As peças, página por página; 5. A ordem (uma tarefa por vez); 6. Fotos reais (Pexels; nada foi baixado); 7. Esperando o dono; 8. Para conferir antes de citar (Nilo); 9. Frentes novas que o dono abriu (depois dos primeiros contatos).
 
-Tamanho: 7144 palavras.
+Tamanho: 7267 palavras.
 
 ### [Bom dia: o que a equipe fez nesta noite (26/11)](anexos/resumo-da-manha-2026-11-26.md)
 
@@ -851,15 +867,15 @@ Gravado por `python3 ferramentas/pedido.py licao` e pelo `fechar`. Não edite à
 
 Seções: Saídas do contexto/maestro.md por falta de espaço (24/11/2026).
 
-Tamanho: 2193 palavras.
+Tamanho: 2221 palavras.
 
 ### [Plano de trabalho: o que a equipe faz, em que ordem, e para quê](PLANO.md)
 
 Pedido do dono (22/11/2026): "sempre dê um objetivo à equipe; um plano passo a passo, separado em tarefas grandes e pequenas, entre os agentes". Quem mantém, desde 24/11: o `planejador`. Quinta rodada: 24/11/2026, 20h50 UTC, conferida contra o repositório nesta hora (`git log` até `905e349`; o D20…
 
-Seções: A ordem das próximas 5 tarefas (uma por vez); O objetivo da equipe; Onde estamos (24/11, 20h50, conferido); O caminho mais curto até o primeiro Pix; Agora (pode começar já, sem esperar ninguém); Depois (em ordem; cada um diz de qual passo ou decisão depende); Depois: fila da equipe (para o Agora nunca ficar vazio); Depois: o júri já decidiu, agora espera o dono (cartões do Canteiro); Depois: feitos que outros passos citam; Esperando o dono; Não fazer (parece o próximo passo, mas não é); Histórico: feitos de 24/11 que nenhum passo aberto cita; Histórico: o plano de 22/11 (fases antigas); Tempo livre: deixar a equipe mais inteligente (dono, 22/11/2026); ….
+Seções: A ordem das próximas 5 tarefas (uma por vez); O objetivo da equipe; O funil que sai em 27/11 (como está em 26/11, à noite); Onde estamos (24/11, 20h50, conferido); O caminho mais curto até o primeiro Pix; Agora (pode começar já, sem esperar ninguém); Depois (em ordem; cada um diz de qual passo ou decisão depende); Depois: fila da equipe (para o Agora nunca ficar vazio); Depois: o júri já decidiu, agora espera o dono (cartões do Canteiro); Depois: feitos que outros passos citam; Esperando o dono; Não fazer (parece o próximo passo, mas não é); Histórico: feitos de 24/11 que nenhum passo aberto cita; Histórico: o plano de 22/11 (fases antigas); ….
 
-Tamanho: 14164 palavras.
+Tamanho: 14436 palavras.
 
 ### [Prova de entrada, 26/11/2026 09:10 UTC](provas/rodada-2026-11-26-0910.md)
 

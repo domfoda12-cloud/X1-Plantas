@@ -17,7 +17,7 @@
 - Público: 25 a 50 anos, quem constrói com pedreiro, por etapas (`CLAUDE.md`, `ESTRATEGIA.md`).
 <!-- /essencial -->
 
-## Os 13 documentos
+## Os 17 documentos
 
 ### [X1-Plantas: instruções para toda sessão do Claude Code](CLAUDE.md)
 
@@ -41,7 +41,23 @@ Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combina
 
 Seções: Linha do tempo dos pedidos.
 
-Tamanho: 9580 palavras.
+Tamanho: 10610 palavras.
+
+### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
+
+Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combinado sobre X?"). O resumo que todos leem é o `CONTEXTO.md`. Todo pedido novo do dono entra aqui, no fim da tabela, com a data e o que virou.
+
+Seções: Linha do tempo dos pedidos.
+
+Tamanho: 10610 palavras.
+
+### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
+
+Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combinado sobre X?"). O resumo que todos leem é o `CONTEXTO.md`. Todo pedido novo do dono entra aqui, no fim da tabela, com a data e o que virou.
+
+Seções: Linha do tempo dos pedidos.
+
+Tamanho: 10610 palavras.
 
 ### [Contexto do projeto: tudo o que o dono pediu, e o que cada pedido quer dizer](CONTEXTO.md)
 
@@ -49,7 +65,7 @@ Resumo que todo mundo lê. Cada pedido do dono tem um motivo e continua valendo 
 
 Seções: O que nunca muda; Em aberto (esperando o dono); Ferramentas: o que cada uma é (e o que não é); Mapa: onde está cada coisa; Passagem entre tarefas.
 
-Tamanho: 1555 palavras.
+Tamanho: 1546 palavras.
 
 ### [Ecossistema: tudo o que a operação pode usar, e se já alcançou o projeto](ECOSSISTEMA.md)
 
@@ -65,7 +81,7 @@ Para quem vamos vender, o que essa pessoa quer, como ela fala e o que oferecer. 
 
 Seções: 1. Em cinco linhas; 2. O que os dados dizem; 3. Quem compra: três perfis; 4. Posicionamento; 5. Os três diferenciais (repetir em tudo); 6. O que isso muda no produto; 7. A oferta; 8. Ângulos de anúncio; 9. Tom de voz; 10. Calendário do lançamento; 11. O que medir para saber se a estratégia está certa.
 
-Tamanho: 2745 palavras.
+Tamanho: 2771 palavras.
 
 ### [Ferramentas: regras desta pasta](ferramentas/CLAUDE.md)
 
@@ -87,7 +103,7 @@ Em 22/11/2026 os vídeos, clipes e renders antigos foram apagados para refazer d
 
 Seções: 1. A planta: de onde tudo sai; 2. O e-book; 3. O 3D e as imagens; 4. O vídeo; 5. A conferência e a organização; 6. As pessoas e as regras em volta.
 
-Tamanho: 1469 palavras.
+Tamanho: 1510 palavras.
 
 ### [Orçamento: limite semanal do Claude e créditos do OpenArt](ORCAMENTO.md)
 
@@ -110,6 +126,22 @@ Tamanho: 2609 palavras.
 E-book com dezenas de plantas de casas para quem vai construir no Brasil, com vídeos de anúncio, perfil no Instagram e plantas em 3D.
 
 Tamanho: 157 palavras.
+
+### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
+
+As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
+
+Seções: O essencial; Os 13 documentos.
+
+Tamanho: 1352 palavras.
+
+### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
+
+As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
+
+Seções: O essencial; Os 13 documentos.
+
+Tamanho: 1352 palavras.
 
 ### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
 
