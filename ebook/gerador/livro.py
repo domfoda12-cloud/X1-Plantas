@@ -1420,7 +1420,6 @@ def montar(plantas, config, numeros, duas_partes=False):
     # bônus e contato
     L.bloco = "bonus"
     bonus = bonus_com_conteudo(config)
-    bn = BN.em_arquivo(config)  # os bônus que saem no arquivo separado (D35): o e-book só diz onde ele está
     for b in bonus:
         PAGINAS_BONUS[b](L)
     L.bloco = "fim"
@@ -1432,9 +1431,8 @@ def montar(plantas, config, numeros, duas_partes=False):
       <div class="duas"><div><h3>Pergunte em qualquer casa</h3><ul class="lista">{''.join(f'<li>{E(q)}</li>' for q in gerais)}</ul>
           <p class="pequeno">Leve também a ficha do terreno preenchida e as perguntas da página da casa escolhida.</p></div>
         {'<div><h3>O que vem junto</h3><ul class="lista">' + ''.join(f'<li>{E(b)}</li>' for b in bonus) + '</ul>' if bonus else '<div>'}
-          {('<h3>' + E(TX.ONDE_BONUS[0]) + '</h3><p>' + E(TX.ONDE_BONUS[1].format(a=bn[0], b=bn[1], arquivo=BN.ARQUIVO)) + '</p>') if bn else ''}
           {('<h3>Novas casas</h3><p>' + E(config['promessa_atualizacao']) + '</p>') if config.get('promessa_atualizacao') else ''}
-          <h3>Ficou em dúvida sobre qual casa cabe?</h3><p>Mande a frente e o fundo do seu lote e receba as casas que devem caber, como referência (não substitui o profissional): {E(contato) if contato and not contato.startswith('[') else '<span class="pendente">[contato do parceiro]</span>'}</p>
+          <h3>Ficou em dúvida sobre qual casa cabe?</h3><p>Mande a frente e o fundo do seu lote e receba as casas que devem caber, como referência (não substitui o profissional): {E(contato) if contato and not contato.startswith('[') else '<span class="pendente">[WhatsApp do negócio]</span>'}</p>
           <h3>Conhece alguém que vai construir?</h3><p>Mostre este e-book para quem também tem um lote esperando.</p></div></div>
       {foto("05-familia-lote", 78, pos="center 22%")}
       {svg_fita(contagem, pag_frente)}""", "fim", rodape=False)  # o rodapé cobria a fita amarela (Bia, 26/11/2026)
@@ -2872,7 +2870,7 @@ def montar_gratis(plantas, config, pid):
     L.pagina(f"""{com_placa(f'<span class="sobre">Essa foi 1 de {len(plantas)}</span><h2>{titulo_ima}</h2>', "gratis-ima", p["_r"].metricas["lote_comercial"])}
       <p class="abertura">A {E(p['nome'])} cabe num lote de {f} m de frente. {E(frase_ima)}</p>
       {galeria(plantas, [q['id'] for q in mesmas[:6]], legenda_ima)}
-      <div class="caixa amarela"><h3>Me fala a frente do seu lote</h3><p>Responde aqui no WhatsApp{(" ou chama no " + E(config.get("contato", ""))) if config.get("contato") else ""} com a medida que eu te digo quais casas cabem nele com os recuos de referência. Os da sua cidade, você confirma na prefeitura.</p></div>
+      <div class="caixa amarela"><h3>Me fala a frente do seu lote</h3><p>Responde aqui no WhatsApp{(" ou chama no " + (E(config["contato"]) if not config["contato"].startswith("[") else '<span class="pendente">' + E(config["contato"]) + '</span>')) if config.get("contato") else ""} com a medida que eu te digo quais casas cabem nele com os recuos de referência. Os da sua cidade, você confirma na prefeitura.</p></div>
       <p class="pequeno"><b>Planta de referência:</b> não é projeto executivo nem legal, não serve para aprovar nem para construir direto. Leve a um arquiteto ou engenheiro.</p>
       {svg_fita(contagem)}""", "fim")
     return L

@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 110 documentos
+## Os 112 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -72,6 +72,14 @@ Pedido do dono (24/11/2026, ficha `pedidos/2026-11/2026-11-24-1119-casas-comodo-
 Seções: Como ler; 1. C01 · Casa Compacta (6,50 x 8,50 m, 51 m², 2 quartos; lote de 8 x 15 m, mínimo 8 x 13); 2. E03 · Casa Fita (3,50 x 16,10 m, 56 m², 2 quartos; lote de 5 x 25 m, mínimo 5 x 20,6); 3. F01 · Família Compacta (8,50 x 8,30 m, 71 m², 3 quartos; lote de 10 x 15 m, mínimo 10 x 12,8); 4. O que disso vira o quê (recomendação; quem decide é o dono); 5. Para a equipe (não vai ao público); 6. O que ainda não pode virar página.
 
 Tamanho: 9978 palavras.
+
+### [Conceitos gerais de organização que servem a este projeto (26/11/2026)](anexos/conceitos-de-organizacao-2026-11-26.md)
+
+Pedido do dono (26/11/2026, palavra por palavra): "Search about how to organize things, Im sure there are general concepts that could be applied to everything(or multiple things) and would be valuable for you". Ficha: `2026-11-26-1926`. Pesquisa: Ana (Pesquisadora), só fonte com autor, cada página…
+
+Seções: Os 8 conceitos; As 3 mudanças que mais ajudariam, em ordem; O que não conferi.
+
+Tamanho: 1684 palavras.
 
 ### [Conferência técnica do Arquiteto: página "A parede que não pode ter janela" (passo D19), 24/11/2026](anexos/conferencia-arquiteto-parede-sem-janela-2026-11-24.md)
 
@@ -140,6 +148,14 @@ Autor: Redator (trabalho da noite; o dono escolhe de manhã). É opção: nada m
 Seções: 0. Plano do texto (resumo do plano obrigatório `pedidos/anexos/plano-frases-dor-5-paginas-2026-11-25.md`); 1. C01, "Para quem é" (págs. 8 e 3) · jeito: a pergunta que ele já se faz; 2. F01, "Para quem é" (pág. 12) · jeito: o filho que vem e precisa de quarto; 3. "Do e-book até a chave na mão", abertura nova (pág. 16) · jeito: a cena de quem só tem o desenho; 4. "Ficha do meu terreno", abertura (pág. 15) · jeito: a pergunta que ele vai ouvir; 5. "As palavras da obra", abertura (pág. 5) · jeito: a palavra ouvida no balcão; 6. Reconferência do pedido; Leitura do Revisor; Escolha do dono (Canteiro, 26/11 17:46) e leitura final.
 
 Tamanho: 1759 palavras.
+
+### [Funil rodando a noite toda (26 para 27/11/2026): a lista](anexos/funil-de-noite-2026-11-26.md)
+
+Pedido do dono (26/11, ~21h): ir à academia, voltar, terminar o anúncio e "leave a funnel working overnight". Ficha `2026-11-26-1926`. Cada linha diz quem faz. Item com "dono" não anda sem ele. A ordem é a do caminho da pessoa.
+
+Seções: O caminho que tem de funcionar sozinho; Se os dados de quem vende não entrarem hoje; O que não vai rodar à noite (de propósito); Antes de dormir (dono, 5 minutos); O que pode quebrar à noite (pesquisa da Ana, 26/11).
+
+Tamanho: 596 palavras.
 
 ### [Funil simulado: do anúncio ao Pix, e onde a venda se perde (26/11/2026)](anexos/funil-simulado-2026-11-26.md)
 
@@ -483,7 +499,7 @@ Ficha: `2026-11-26-1926`, com os prompts palavra por palavra. Este arquivo junta
 
 Seções: 1. A direção, em uma tela; 2. Registro: cada prompt, o que foi rodado, onde ficou; 3. Regras novas para toda peça; 4. As peças, página por página; 5. A ordem (uma tarefa por vez); 6. Fotos reais (Pexels; nada foi baixado); 7. Esperando o dono; 8. Para conferir antes de citar (Nilo); 9. Frentes novas que o dono abriu (depois dos primeiros contatos).
 
-Tamanho: 6022 palavras.
+Tamanho: 6265 palavras.
 
 ### [Bom dia: o que a equipe fez nesta noite (26/11)](anexos/resumo-da-manha-2026-11-26.md)
 
@@ -713,9 +729,9 @@ Tamanho: 340 palavras.
 
 Vera Veto (Revisora de risco), leitura única da página montada, ficha `2026-11-26-1926`. Ela leu a versão das 19h50 (3 passos, com formulário). A página mudou depois, por pedido do dono (landing page em 4 passos, sem formulário, arquivos grátis abertos na própria página, ferramentas a R$ 47). A…
 
-Seções: Releitura da versão nova (Vera, 26/11/2026, noite).
+Seções: Releitura da versão nova (Vera, 26/11/2026, noite); Releitura dos 4 PDFs grátis (Vera, 26/11/2026, noite, pelos PNG da prévia em tamanho cheio).
 
-Tamanho: 1228 palavras.
+Tamanho: 1574 palavras.
 
 ### [Auditorias do Supervisor (Fable)](AUDITORIAS.md)
 

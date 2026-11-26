@@ -44,3 +44,18 @@
 
 **Perguntas ao dono:** a conversa é de graça ou paga? CPF e endereço, ou CNPJ? Em quanto tempo o link chega depois do Pix? O número +55 75 99122-5333 é o dele?
 
+## Releitura dos 4 PDFs grátis (Vera, 26/11/2026, noite, pelos PNG da prévia em tamanho cheio)
+
+| Arquivo | Veredito | Troca | Estado |
+|---|---|---|---|
+| `1-Guia-comece-aqui.pdf` (págs. 1 a 7, 14 a 17) | NÃO como estava | Pág. 17: cortar de "Os bônus" até "bonus.pdf." (o grátis prometia o bônus "junto", e o bônus agora é a parte paga; CDC, art. 30). Pág. 4: cortar "A largura dela aparece na cota." (a planta não traz cota de janela). Com os dois cortes, SIM, sem voltar a ela | **Aplicado** no gerador (`livro.py`, `paginas.py`); prévia regerada e conferida por texto: sem "bonus.pdf" e sem a frase da cota |
+| `2-Casa-Compacta-8m.pdf`, `3-Casa-Fita-5m.pdf`, `4-Casa-Familia-Compacta-10m.pdf` | SIM SE | Linha na landing, sob os 4 botões: "São 4 arquivos do mesmo e-book, com as páginas numeradas em sequência: o guia tem as págs. 1 a 7 e 14 a 17; a Casa Compacta, 8 e 9; a Casa Fita, 10 e 11; a Casa Família Compacta, 12 e 13." Os 4 sobem juntos | **Aplicado** |
+
+**Passou:** "rua ao sul" nas 3 casas, com a bússola; áreas, lotes mínimos e medidas batem com o `PLANTAS.md`; aviso "Planta de referência" inteiro; selos nas fotos e no 3D; nenhuma promessa de custo, prazo ou aprovação; nenhuma página estourada.
+
+**Notas para a próxima geração (não travam):** pág. 11, "(e tem lote de 10 m de frente ou mais)" → "(e tem lote de 10 x 12,8 m ou maior)"; págs. 8 e 12, subtítulo só com a frente; págs. 1, 3, 4 e 14 sem a linha "Planta de referência" no rodapé; "pelo X1-Plantas" é nome que o leitor não conhece.
+
+**Depois da leitura dela (dono, 26/11):** o número do WhatsApp virou espaço reservado, "[WhatsApp do negócio]", no `config.json`, na pág. 17 e na planta grátis, e `NUMERO-DO-WHATSAPP` na landing, até o dono confirmar o número.
+
+**Não conferido por ela:** os PDFs em si (só os PNG); a origem e a licença das 4 fotos; a landing depois da rota A; a página no celular; o `bonus.pdf` por dentro.
+

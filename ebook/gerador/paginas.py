@@ -80,7 +80,7 @@ GLOSSARIO = [
 LEGENDA_LEITURA = [
     ("Cotas", "As medidas da casa por fora das paredes, em metros. Aqui, 6,50 m de frente e 8,50 m de fundo."),
     ("Porta", "O arco mostra para que lado a folha abre. Confira se ela não bate em móvel."),
-    ("Janela", "O trecho da parede com linhas finas. A largura dela aparece na cota."),
+    ("Janela", "O trecho da parede com linhas finas."),
     ("Tracejado azul", "Veneziana em cima da porta (fica acima da altura do corte)."),
     ("Parede", "A faixa escura. Nas contas do e-book, a externa tem 15 cm e a interna 12 cm."),
     ("Nome e área do cômodo", "A área livre, por dentro das paredes, em m². Compare com o seu cômodo de hoje."),
@@ -121,10 +121,6 @@ TITULOS = {
 # E-book em duas partes (decisão do dono, 24/11/2026: "uma parte falando de cada casa específica, e outra parte
 # falando de casas no geral"). Só o modo --duas-partes do livro.py usa, e só em prévia. TEXTO PROVISÓRIO, do esboço
 # do Designer (pedidos/anexos/mapa-duas-partes-do-ebook-2026-11-24.md): o Redator dá os nomes e o Revisor confere.
-# Onde estão os bônus (D35, 24/11/2026): título e frase da última página do e-book. Os bônus saem num arquivo separado,
-# gerado junto (ebook/gerador/bonus.py); {a} e {b} são os nomes do config.json e {arquivo} o nome do PDF.
-# Só aparece se o arquivo dos bônus sai. Texto novo: espera a leitura do Revisor de risco.
-ONDE_BONUS = ("Os bônus", "{a} e {b} estão em outro arquivo, que vem junto com este e-book: {arquivo}.")
 
 # A Placa (identidade escolhida pelo dono, 26/11/2026: "2 · A Placa"; pedidos/anexos/identidade-2026-11-25.md, direção 2).
 # Só o modo --placa do livro.py usa, e só em prévia. A voz do Lote fica SÓ aqui: nunca no aviso, na ficha, nos números

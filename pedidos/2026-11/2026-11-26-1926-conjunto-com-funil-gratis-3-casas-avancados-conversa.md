@@ -56,6 +56,11 @@
 50. Search about how to organize things, Im sure there are general concepts that could be applied to everything(or multiple things) and would be valuable for you
 51. Give me email@ for the project, its a simple @gmail.com
 52. 1. A conversa é marcada gratuita e nela sera explorada a possibilidade de fazer um projeto mais afundo / 2. CPF / 3. Na mesma hora / 4. Eu ainda tenho o whatsapp no meu cel mas talvez nao tenha mais acesso ao chip do numero
+53. antesdotijolo its taken
+54. Quando necessario o numero de telefone, coloque algo para substituir no lugar enquanto nao temos (theres a term for it but i dont remember)
+55. Make your questions popup in a clearer place
+56. You can tag me to the tab when you send questions
+57. Make a password for the gmail
 
 **O que ele pediu, parte por parte:** 1) Terminar o e-book e ver tudo o que está pronto, página por página, num lugar de um clique. 2) Peças separadas e leves. 3) Outra forma de mostrar as plantas na capa; algo como "A Casa que Sobe". 4) Replanejar cada página para o objetivo: direção clara para construir a casa que quiser, gastando o mínimo e tendo o que precisa, quer e os luxos. 5) O Arquiteto estudar mais, só com fontes humanas. 6) Sem "imagem ilustrativa" no meio da tela do anúncio; foto real em vez de IA, com o efeito certo. 7) Funil: o grátis na frente (a ponta do iceberg), as 3 casas como venda em cima dele, guias avançados pagos e conversa marcada; o pago parece premium. 8) Uma página, como a calculadora, que leva o cliente a entrar em contato e pensar a casa junto. 9) Intenção clara em cada página: o cliente não sabe o que está sendo oferecido. 10) Registrar cada prompt com o que foi rodado. 11) Terminar de ligar o GitKraken e ver por que os prompts e comandos não estão mais rodando no repositório que ele acompanha.
 
