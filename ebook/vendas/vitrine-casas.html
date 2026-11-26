@@ -6,86 +6,154 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
 /* RASCUNHO (26/11/2026): página de entrada do conjunto (landing page). Funil do dono: de graça as 3 casas e o guia, abertos aqui mesmo;
-   a parte paga são as ferramentas da obra (R$ 47); a conversa e o WhatsApp só no fim. Quem chega vem do Instagram (palavra-chave). Identidade "A Placa". Texto público: passa pela Vera antes de ir ao ar. */
-:root { --papel:#F6EFE3; --tinta:#161616; --placa:#C8102E; --capa:#FFC857; --planta:#0B4FA8; --cinza:#4A4F57; --ok:#1F7A4D;
-  --tit:"Londrina Solid","Inter",Arial,sans-serif; --txt:"Inter",system-ui,Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace }
+   a parte paga são as ferramentas da obra (R$ 47); a conversa e o WhatsApp só no fim. Quem chega vem do Instagram (palavra-chave). Identidade "A Placa". Texto público: passa pela Vera antes de ir ao ar.
+   Escrito primeiro para o celular (390 px); o computador entra no @media do fim. */
+:root { --papel:#F6EFE3; --tinta:#161616; --placa:#C8102E; --capa:#FFC857; --planta:#0B4FA8; --cinza:#4A4F57; --ok:#1F7A4D; --terra:#C9A56B; --mato:#3E8E41; --aviso:#FFF3D4;
+  --tit:"Londrina Solid","Inter",Arial,sans-serif; --txt:"Inter",system-ui,Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --fita:repeating-linear-gradient(90deg,var(--tinta) 0 2px,transparent 2px 12px) bottom/100% 7px no-repeat,repeating-linear-gradient(90deg,var(--tinta) 0 2px,transparent 2px 60px) bottom/100% 13px no-repeat,var(--capa) }
 * { box-sizing:border-box }
-body { margin:0; background:var(--papel); color:var(--tinta); font:16px/1.55 var(--txt);
-  background-image:linear-gradient(rgba(22,22,22,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(22,22,22,.07) 1px,transparent 1px); background-size:24px 24px }
-.m { max-width:980px; margin:0 auto; padding:0 16px }
-h1,h2,h3,.num { font-family:var(--tit); font-weight:900; text-transform:uppercase; line-height:.95; margin:0; text-wrap:balance }
-h1 { font-size:clamp(2.4rem,8vw,4.6rem) } h2 { font-size:clamp(1.7rem,5vw,2.5rem) } h3 { font-size:clamp(1.5rem,4.5vw,2rem) }
-p { margin:0; max-width:60ch } ul { margin:0; padding-left:1.1rem; max-width:60ch } li { margin:.2rem 0 }
-.rot { font:700 .75rem var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--placa) }
-section { padding:2rem 0 }
-:focus-visible { outline:3px solid var(--planta); outline-offset:2px }
-a.bt { justify-self:start; display:inline-block; font:800 1.05rem var(--txt); background:var(--tinta); color:var(--capa); padding:.8rem 1.1rem; text-decoration:none }
-a.bt.zap { background:var(--ok); color:#fff; font-size:1.15rem; padding:.95rem 1.3rem }
-.arqs { display:flex; flex-wrap:wrap; gap:8px }
-.tag { justify-self:start; font:700 .72rem var(--mono); text-transform:uppercase; letter-spacing:.06em; padding:.15rem .45rem; border:2px solid currentColor }
-/* abertura */
-.abre .m { display:grid; gap:1rem }
-.abre p { font-size:1.1rem }
-.mini { font-size:.9rem; color:var(--cinza) }
-/* os passos */
-.passo { display:grid; grid-template-columns:auto minmax(0,1fr); gap:0 1.1rem; background:#fff; border:3px solid var(--tinta); padding:1.2rem; margin-top:1rem }
-.passo .n { font:900 clamp(3rem,10vw,4.6rem)/.85 var(--tit); color:var(--placa) }
-.passo .c { display:grid; gap:.6rem; align-content:start; min-width:0 }
-.fotos { display:flex; gap:10px; overflow-x:auto; padding:4px 2px 8px }
-.fotos img { height:190px; width:auto; flex:none; border:2px solid var(--tinta); box-shadow:4px 4px 0 rgba(22,22,22,.18); background:#fff }
-.passo.pago { background:var(--tinta); color:var(--papel); border-color:var(--capa) }
-.passo.pago .n, .passo.pago .tag { color:var(--capa) }
-.passo.pago .bt { background:var(--capa); color:var(--tinta) }
-.passo.pago .fotos img { border-color:var(--capa); box-shadow:4px 4px 0 rgba(255,200,87,.35) }
-/* a conta do lote: as medidas de um lado, o lote desenhado em escala do outro */
-.medir { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.2rem; align-items:start }
-.desenho svg { width:100%; height:auto; max-height:460px; display:block }
-.med { display:flex; flex-wrap:wrap; gap:12px; align-items:end; background:var(--capa); border:3px solid var(--tinta); padding:12px }
-.med label { display:grid; gap:4px; font-weight:600; font-size:.85rem }
-.med input { font:700 1.6rem var(--mono); width:120px; border:2px solid var(--tinta); background:#fff; color:var(--tinta); padding:8px 10px; border-radius:0 }
-.x { font:700 1.6rem var(--mono); padding-bottom:8px }
-.placa { justify-self:start; background:#fff; border:5px solid var(--tinta); padding:.7rem 1.1rem; transform:rotate(-2deg); font-family:var(--tit); font-weight:900; text-transform:uppercase; color:var(--placa); font-size:clamp(1.5rem,5vw,2.3rem); line-height:1 }
-.placa small { display:block; color:var(--tinta); font-size:.5em; margin-top:.3rem }
-.resumo { font-weight:800; font-size:1.15rem }
-.casas { display:grid; gap:1.2rem }
-.casa { background:#fff; border:3px solid var(--tinta); display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
-.casa.nao { opacity:.55 }
-.casa .img { display:grid; grid-template-columns:1fr 1fr; min-height:240px }
-.casa .img img { width:100%; height:100%; object-fit:contain; background:#fff; display:block }
-.casa .img img + img { object-fit:cover; border-left:3px solid var(--tinta) }
-.casa .tx { padding:1rem 1.1rem; display:grid; gap:.5rem; align-content:start }
-.selo { justify-self:start; font:700 .75rem var(--mono); text-transform:uppercase; padding:.2rem .5rem; background:var(--ok); color:#fff }
-.nao .selo { background:var(--cinza) }
-.casa .num { font-size:2.4rem }
-.casa .nums { font:700 .9rem var(--mono); color:var(--cinza) }
-.aviso { font-size:.82rem; color:var(--cinza); border:2px solid var(--tinta); background:#fff; padding:.7rem .9rem; max-width:none }
 html { scroll-behavior:smooth }
-.passo { scroll-margin-top:12px }
-.barra { display:none }
-/* O celular é a tela principal (dono, 26/11): botão da largura do polegar, um toque por arquivo, e a barra dos 4 passos sempre embaixo */
-@media (max-width:760px) {
-  body { padding-bottom:72px }
-  .casa, .medir, .passo { grid-template-columns:1fr }
-  .passo { padding:1rem }
-  .fotos img { height:170px }
-  a.bt { display:block; justify-self:stretch; text-align:center; padding:1rem }
-  .arqs { flex-direction:column }
-  .med label { flex:1 } .med input { width:100%; min-width:0 }
-  .barra { display:grid; grid-template-columns:repeat(4,1fr); position:fixed; left:0; right:0; bottom:0; z-index:5; background:var(--tinta); border-top:3px solid var(--capa); padding-bottom:env(safe-area-inset-bottom,0px) }
-  .barra a { display:grid; gap:2px; padding:8px 2px 10px; color:var(--papel); text-decoration:none; text-align:center; font:700 .7rem var(--mono); text-transform:uppercase }
-  .barra b { font:900 1.35rem/1 var(--tit); color:var(--capa) }
+body { margin:0; padding-bottom:76px; background:var(--papel); color:var(--tinta); font:16px/1.55 var(--txt); -webkit-text-size-adjust:100%;
+  background-image:linear-gradient(rgba(22,22,22,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(22,22,22,.06) 1px,transparent 1px); background-size:24px 24px }
+.m { max-width:980px; margin:0 auto; padding:0 16px }
+h1,h2,h3,.num { font-family:var(--tit); font-weight:900; text-transform:uppercase; line-height:.95; margin:0; text-wrap:balance; letter-spacing:.005em }
+h2 { font-size:clamp(1.9rem,7vw,2.6rem) } h3 { font-size:clamp(1.8rem,7.4vw,2.3rem) }
+p { margin:0; max-width:60ch; text-wrap:pretty } ul { margin:0; padding-left:1.1rem; max-width:60ch } li { margin:.25rem 0 }
+.rot { font:700 .72rem/1.5 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--placa) }
+:focus-visible { outline:3px solid var(--planta); outline-offset:2px }
+.mini { font-size:.9rem; color:var(--cinza) }
+
+/* botões: um toque, largura do polegar */
+a.bt { display:flex; align-items:center; justify-content:center; gap:.6rem; min-height:56px; text-align:center; font:800 1.05rem/1.25 var(--txt); background:var(--tinta); color:var(--capa); padding:.9rem 1.1rem; text-decoration:none; border:3px solid var(--tinta); box-shadow:4px 4px 0 rgba(22,22,22,.22) }
+a.bt:active { transform:translate(2px,2px); box-shadow:2px 2px 0 rgba(22,22,22,.22) }
+a.bt.zap { background:var(--placa); border-color:var(--tinta); color:#fff; font-size:1.15rem; box-shadow:5px 5px 0 var(--tinta) }
+.arqs { display:grid; gap:10px }
+
+/* abertura: o título é a placa fincada no lote */
+.abre { padding:20px 0 26px }
+.abre .m { display:grid; gap:14px }
+.abre p { font-size:1.08rem }
+.fincada { position:relative; justify-self:start; margin:6px 0 34px 4px; padding-bottom:0 }
+.fincada h1 { position:relative; z-index:1; background:#fff; color:var(--placa); border:5px solid var(--tinta); box-shadow:6px 6px 0 var(--tinta); padding:14px 16px 12px; transform:rotate(-1.6deg); font-size:clamp(2.6rem,12.5vw,4.6rem); line-height:.9 }
+.fincada::before, .fincada::after { content:""; position:absolute; bottom:-30px; width:9px; height:60px; background:var(--terra); border:2px solid var(--tinta) }
+.fincada::before { left:16% } .fincada::after { right:16% }
+.chao { position:absolute; left:-14px; right:-14px; bottom:-31px; height:7px; background:var(--mato); border-top:2px solid var(--tinta) }
+/* o que a pessoa ganha, à vista: as páginas grátis em leque */
+.leque { display:grid; grid-template-columns:repeat(4,1fr); align-items:end; padding:4px 18px 8px; margin-top:2px }
+.leque img { width:150%; margin-left:-25%; height:auto; border:2px solid var(--tinta); background:#fff; box-shadow:3px 3px 0 rgba(22,22,22,.25) }
+.leque img:nth-child(1) { transform:rotate(-6deg) translateY(6px) } .leque img:nth-child(2) { transform:rotate(-2deg); z-index:1 }
+.leque img:nth-child(3) { transform:rotate(2deg); z-index:2 } .leque img:nth-child(4) { transform:rotate(6deg) translateY(6px); z-index:3 }
+
+/* os passos: número vermelho ao lado do título, o resto na largura toda */
+.caminho { padding:8px 0 24px }
+.passo { position:relative; display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:12px; row-gap:14px; align-items:end; background:#fff; border:3px solid var(--tinta); padding:18px 16px 20px; margin-top:22px; scroll-margin-top:12px }
+.passo > .c { display:contents }
+.passo > .c > * { grid-column:1 / -1; min-width:0 }
+.passo .n { grid-row:1; font:900 4.4rem/.78 var(--tit); color:var(--placa); align-self:end }
+.passo > .c > h3 { grid-column:2; grid-row:1 }
+.passo:has(.tag) .n { grid-row:1 / span 2 } .passo:has(.tag) > .c > .tag { grid-column:2; grid-row:1 } .passo:has(.tag) > .c > h3 { grid-row:2 }
+.tag { justify-self:start; align-self:end; font:700 .7rem/1.3 var(--mono); text-transform:uppercase; letter-spacing:.06em; padding:.2rem .45rem; border:2px solid currentColor }
+.passo ul { padding-left:0; list-style:none } .passo li { position:relative; padding-left:1.4rem }
+.passo li::before { content:""; position:absolute; left:0; top:.5em; width:.6rem; height:.6rem; background:var(--placa) }
+
+/* passo 1: medir */
+.medir { display:grid; gap:14px }
+.medir > .c { display:contents }
+.med { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:end; background:var(--fita); border:3px solid var(--tinta); padding:12px 12px 22px }
+.med label { display:grid; gap:4px; font:700 .85rem var(--mono) }
+.med input { font:700 1.9rem var(--mono); width:100%; min-width:0; min-height:60px; border:3px solid var(--tinta); background:#fff; color:var(--tinta); padding:6px 10px; border-radius:0; box-shadow:inset 0 -4px 0 rgba(22,22,22,.08) }
+.med input:focus { outline:3px solid var(--placa); outline-offset:0 }
+.x { font:900 2rem var(--tit); padding-bottom:12px; color:var(--placa) }
+.resumo { font-weight:800; font-size:1.1rem; line-height:1.4; border-left:6px solid var(--placa); padding:.15rem 0 .15rem .8rem }
+.desenho { background:var(--papel); border:2px solid var(--tinta); padding:10px 6px 4px }
+.desenho svg { width:100%; height:auto; max-height:430px; display:block; margin:0 auto }
+.medir .mini { font-size:.85rem; order:2 } .medir .desenho { order:1 }
+
+/* as casas */
+.casas { display:grid; gap:18px; margin-top:18px }
+.casa { background:#fff; border:3px solid var(--tinta); display:grid; box-shadow:6px 6px 0 var(--tinta) }
+.casa.nao { opacity:.62; box-shadow:none }
+/* no celular, planta e 3D grandes, lado a lado, um deslize do dedo */
+.casa .img { display:flex; gap:0; overflow-x:auto; scroll-snap-type:x mandatory; border-bottom:3px solid var(--tinta); scrollbar-width:none }
+.casa .img::-webkit-scrollbar { display:none }
+.casa .img img { flex:0 0 86%; height:330px; object-fit:contain; background:#fff; display:block; scroll-snap-align:start; min-width:0 }
+.casa .img img + img { flex-basis:100%; object-fit:cover; border-left:3px solid var(--tinta) }
+.casa.nao .img img { height:200px }
+.casa .tx { padding:14px 16px 16px; display:grid; gap:8px; align-content:start }
+.selo { justify-self:start; font:700 .72rem var(--mono); text-transform:uppercase; letter-spacing:.04em; padding:.25rem .55rem; background:var(--ok); color:#fff }
+.nao .selo { background:var(--cinza) }
+.casa .num { font-size:3rem; color:var(--placa); line-height:.85; text-transform:none }
+.nao .num { color:var(--tinta) }
+.casa .nums { font:700 .85rem/1.5 var(--mono); color:var(--cinza) }
+.aviso { font-size:.9rem; line-height:1.5; color:var(--tinta); background:var(--aviso); border:2px solid var(--tinta); border-left-width:6px; padding:.8rem .9rem; max-width:none }
+
+/* passo 2: o grátis, bom e direto */
+.fotos { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 2px 12px; margin:0 -16px; padding-left:16px; padding-right:16px; scrollbar-width:thin }
+.fotos img { height:240px; width:auto; flex:none; scroll-snap-align:start; border:2px solid var(--tinta); box-shadow:4px 4px 0 rgba(22,22,22,.18); background:#fff }
+#gratis .arqs a.bt { background:#fff; color:var(--tinta); justify-content:space-between; text-align:left }
+#gratis .arqs a.bt::after { content:""; flex:none; width:.6rem; height:.6rem; border:solid currentColor; border-width:3px 3px 0 0; transform:rotate(45deg) }
+#gratis .arqs a.bt:first-child { background:var(--tinta); color:var(--capa) }
+
+/* passo 3: o pago, premium de verdade: fundo escuro, fita métrica no topo, preço grande e as páginas em leque */
+.passo.pago { background:var(--tinta); color:var(--papel); border:3px solid var(--tinta); padding-top:34px; box-shadow:8px 8px 0 var(--placa); margin-top:30px }
+.passo.pago::before { content:""; position:absolute; left:0; right:0; top:0; height:18px; background:var(--fita); border-bottom:2px solid var(--tinta) }
+.passo.pago .n { color:var(--capa) }
+.passo.pago .tag { color:var(--capa); border:0; padding:0; font-size:.78rem }
+.passo.pago .tag b { font:900 2.1rem/1 var(--tit); letter-spacing:0; margin-left:.15rem; vertical-align:-.25rem }
+.passo.pago h3 { color:#fff }
+.passo.pago .fotos { display:grid; grid-template-columns:repeat(3,1fr); overflow:visible; margin:6px 0 4px; padding:10px 18px 14px; background:radial-gradient(closest-side,rgba(255,200,87,.22),transparent) }
+.passo.pago .fotos img { width:140%; height:auto; margin-left:-20%; border:2px solid var(--capa); box-shadow:0 10px 22px rgba(0,0,0,.55) }
+.passo.pago .fotos img:nth-child(1) { order:2; z-index:2; transform:scale(1.12) translateY(-4px) }
+.passo.pago .fotos img:nth-child(2) { order:1; transform:rotate(-6deg) translateY(8px) }
+.passo.pago .fotos img:nth-child(3) { order:3; transform:rotate(6deg) translateY(8px) }
+.passo.pago li { font-size:1.05rem } .passo.pago li::before { background:var(--capa) }
+.passo.pago .mini { color:inherit; opacity:.85; border-top:1px solid rgba(246,239,227,.25); padding-top:12px }
+.passo.pago .bt { background:var(--capa); color:var(--tinta); border-color:var(--capa); font-size:1.15rem; box-shadow:5px 5px 0 var(--placa) }
+
+/* passo 4: a conversa */
+#conversa .arqs a.bt:first-child { background:var(--ok); border-color:var(--ok); color:#fff }
+#conversa .arqs a.bt + a.bt { background:#fff; color:var(--tinta) }
+
+/* a barra dos 4 passos, sempre embaixo; o passo em que a pessoa está fica em vermelho */
+.barra { display:grid; grid-template-columns:repeat(4,1fr); position:fixed; left:0; right:0; bottom:0; z-index:5; background:var(--tinta); border-top:4px solid var(--capa); padding-bottom:env(safe-area-inset-bottom,0px) }
+.barra a { display:grid; justify-items:center; gap:3px; padding:8px 2px 10px; color:var(--papel); text-decoration:none; font:700 .72rem var(--mono); text-transform:uppercase; letter-spacing:.03em; border-right:1px solid rgba(246,239,227,.14) }
+.barra a:last-child { border-right:0 }
+.barra b { font:900 1.45rem/1 var(--tit); color:var(--capa) }
+.barra a[href="#pago"] { color:var(--capa) }
+.barra a.agora { background:var(--placa); color:#fff } .barra a.agora b { color:#fff }
+
+/* computador (secundário) */
+@media (min-width:761px) {
+  body { padding-bottom:0 }
+  .barra { display:none }
+  .abre { padding:48px 0 40px }
+  .abre .m { grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); column-gap:48px; align-items:center }
+  .abre .m > * { grid-column:1 } .abre .leque { grid-column:2; grid-row:1 / span 5 }
+  .abre a.bt { justify-self:start }
+  .passo { padding:26px 28px 28px; column-gap:18px }
+  .passo .n { font-size:5.4rem }
+  .medir { grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:start; column-gap:28px }
+  .medir > .c { display:grid; gap:14px; align-content:start }
+  .casa { grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) }
+  .casa .img { border-bottom:0; border-right:3px solid var(--tinta); overflow:visible }
+  .casa .img img { flex:1 1 50%; height:300px }
+  .casa .img img + img { flex-basis:50% }
+  .arqs { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .fotos { margin:0; padding-left:2px }
+  .passo.pago .fotos { max-width:460px }
 }
 </style>
 
 <section class="abre"><div class="m">
   <span class="rot">Antes do primeiro tijolo · para quem tem o lote e vai construir</span>
-  <h1>Qual casa cabe no seu lote?</h1>
+  <div class="fincada"><h1>Qual casa cabe no seu lote?</h1><i class="chao" aria-hidden="true"></i></div>
   <p>Veja qual das 3 casas térreas cabe no seu terreno e abra, de graça, as plantas e o guia para escolher sem errar.</p>
+  <div class="leque" aria-hidden="true"><img src="vitrine-img/guia-capa.jpg" alt=""><img src="vitrine-img/casa-compacta.jpg" alt=""><img src="vitrine-img/casa-fita.jpg" alt=""><img src="vitrine-img/casa-familia.jpg" alt=""></div>
   <a class="bt zap" href="#lote">Ver qual casa cabe</a>
   <p class="mini">Abaixo, o caminho inteiro em 4 passos, para você saber o que vem.</p>
 </div></section>
 
-<section><div class="m">
+<section class="caminho"><div class="m">
   <span class="rot">Como funciona</span>
   <h2>O caminho, em 4 passos</h2>
 
@@ -107,8 +175,8 @@ html { scroll-behavior:smooth }
       <div class="desenho" id="desenho" role="img" aria-label="Desenho do lote com a casa que cabe"></div>
     </div>
   </div></div>
-  <div class="casas" id="casas" style="margin-top:1rem"></div>
-  <p class="aviso" style="margin-top:1rem">Planta de referência: não é projeto executivo nem legal, não serve para aprovar nem para construir direto. Leve a um arquiteto ou engenheiro habilitado, que adapta ao seu terreno e às regras da sua cidade. Conta feita com os recuos de referência: 3 m na frente, 1,5 m nos fundos e 1,5 m numa lateral, com a outra parede na divisa, se a prefeitura deixar. Os recuos do seu lote são os da sua prefeitura.</p>
+  <div class="casas" id="casas"></div>
+  <p class="aviso" style="margin-top:18px">Planta de referência: não é projeto executivo nem legal, não serve para aprovar nem para construir direto. Leve a um arquiteto ou engenheiro habilitado, que adapta ao seu terreno e às regras da sua cidade. Conta feita com os recuos de referência: 3 m na frente, 1,5 m nos fundos e 1,5 m numa lateral, com a outra parede na divisa, se a prefeitura deixar. Os recuos do seu lote são os da sua prefeitura.</p>
 
   <div class="passo" id="gratis"><span class="n">2</span><div class="c">
     <span class="tag">De graça</span>
@@ -134,7 +202,7 @@ html { scroll-behavior:smooth }
   </div></div>
 
   <div class="passo pago" id="pago"><span class="n">3</span><div class="c">
-    <span class="tag">Parte paga · R$ 47</span>
+    <span class="tag">Parte paga · <b>R$ 47</b></span>
     <h3>Vai construir? As ferramentas da obra</h3>
     <div class="fotos">
       <img src="vitrine-img/checklist-capa.jpg" alt="Capa do checklist da obra" loading="lazy">
@@ -145,7 +213,7 @@ html { scroll-behavior:smooth }
       <li>A obra em 13 fases, com 64 itens para conferir um por um.</li>
       <li>29 perguntas para levar ao engenheiro, com espaço para anotar a resposta.</li>
     </ul>
-    <p class="mini" style="color:inherit;opacity:.85">Ainda é rascunho: espera a leitura de um engenheiro ou arquiteto registrado, e isso vem escrito em cada página. Você pode desistir em até 7 dias pelo mesmo WhatsApp, e o valor volta. Não substitui o engenheiro nem o arquiteto.</p>
+    <p class="mini">Ainda é rascunho: espera a leitura de um engenheiro ou arquiteto registrado, e isso vem escrito em cada página. Você pode desistir em até 7 dias pelo mesmo WhatsApp, e o valor volta. Não substitui o engenheiro nem o arquiteto.</p>
     <a class="bt" data-zap="Oi! Quero as ferramentas da obra, de R$ 47." target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
   </div></div>
 
@@ -181,21 +249,26 @@ let mexeu = false;  // o lote só entra na mensagem do WhatsApp depois que a pes
 function desenhar(f, d, casa) {
   const F = Math.min(f, 40), D = Math.min(d, 80), e = Math.min(300 / F, 380 / D), W = F * e, H = D * e, x0 = 70, y0 = 16;
   const t = (x, y, s, o = '') => `<text x="${x}" y="${y}" font-family="JetBrains Mono,monospace" font-weight="700" ${o}>${s}</text>`;
-  let s = `<svg viewBox="0 0 ${W + x0 + 16} ${H + y0 + 74}" xmlns="http://www.w3.org/2000/svg">
-    <rect x="${x0}" y="${y0}" width="${W}" height="${H}" fill="#0B4FA8" stroke="#161616" stroke-width="3"/>
-    <rect x="${x0}" y="${y0 + 1.5 * e}" width="${Math.max(0, W - 1.5 * e)}" height="${Math.max(0, H - 4.5 * e)}" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 5" opacity=".7"/>`;
+  // cada quadradinho da grade é 1 m do lote: a escala se vê sem régua
+  let s = `<svg viewBox="0 0 ${W + x0 + 16} ${H + y0 + 92}" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="m1" width="${e}" height="${e}" patternUnits="userSpaceOnUse" x="${x0}" y="${y0}"><path d="M${e} 0V${e}H0" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/></pattern></defs>
+    <rect x="${x0 + 5}" y="${y0 + 5}" width="${W}" height="${H}" fill="#161616" opacity=".2"/>
+    <rect x="${x0}" y="${y0}" width="${W}" height="${H}" fill="#0B4FA8"/><rect x="${x0}" y="${y0}" width="${W}" height="${H}" fill="url(#m1)" stroke="#161616" stroke-width="3"/>
+    <rect x="${x0}" y="${y0 + 1.5 * e}" width="${Math.max(0, W - 1.5 * e)}" height="${Math.max(0, H - 4.5 * e)}" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 5" opacity=".8"/>`;
   if (casa) {
-    const cw = casa.w * e, ch = casa.h * e, cy = y0 + H - 3 * e - ch;
-    s += `<rect x="${x0}" y="${cy}" width="${cw}" height="${ch}" fill="#fff" fill-opacity=".92" stroke="#161616" stroke-width="2"/>`
-      + t(x0 + cw / 2, cy + ch / 2 - 2, casa.nome.replace('Casa ', ''), 'font-size="11" text-anchor="middle" fill="#161616"')
-      + t(x0 + cw / 2, cy + ch / 2 + 12, `${fmt(casa.w)} x ${fmt(casa.h)} m`, 'font-size="10" text-anchor="middle" fill="#4A4F57"')
+    const cw = casa.w * e, ch = casa.h * e, cy = y0 + H - 3 * e - ch, cx = x0 + cw / 2, cm = cy + ch / 2;
+    const deitado = ch > cw * 1.8 ? `transform="rotate(-90 ${cx} ${cm})"` : '';  // casa estreita (a Fita): o nome corre ao comprido
+    s += `<rect x="${x0 + 4}" y="${cy + 4}" width="${cw}" height="${ch}" fill="#161616"/><rect x="${x0}" y="${cy}" width="${cw}" height="${ch}" fill="#fff" stroke="#161616" stroke-width="2.5"/>`
+      + `<g ${deitado}>` + `<text x="${cx}" y="${cm - 1}" font-family="Londrina Solid,Inter,sans-serif" font-weight="900" font-size="15" text-anchor="middle" fill="#C8102E">${casa.nome.replace('Casa ', '').toUpperCase()}</text>`
+      + t(cx, cm + 14, `${fmt(casa.w)} x ${fmt(casa.h)} m`, 'font-size="10" text-anchor="middle" fill="#4A4F57"') + '</g>'
       + t(x0 + W / 2, y0 + H - 1.2 * e, 'recuo 3 m', 'font-size="10" text-anchor="middle" fill="#fff"');
   }
-  // a régua amarela da frente, com um risco por metro, e a rua
+  // a régua amarela da frente, com um risco por metro (maior a cada 5 m), e a rua
   s += `<rect x="${x0}" y="${y0 + H}" width="${W}" height="22" fill="#FFC857" stroke="#161616" stroke-width="2"/>`;
-  for (let i = 1; i < F; i++) s += `<line x1="${x0 + i * e}" y1="${y0 + H}" x2="${x0 + i * e}" y2="${y0 + H + (i % 5 ? 7 : 12)}" stroke="#161616" stroke-width="1.5"/>`;
-  s += t(x0 + W / 2, y0 + H + 40, `frente ${fmt(f)} m`, 'font-size="14" text-anchor="middle" fill="#161616"')
-    + t(x0 + W / 2, y0 + H + 62, 'R U A', 'font-size="11" text-anchor="middle" fill="#4A4F57"')
+  for (let i = 1; i < F; i++) s += `<line x1="${x0 + i * e}" y1="${y0 + H}" x2="${x0 + i * e}" y2="${y0 + H + (i % 5 ? 7 : 13)}" stroke="#161616" stroke-width="${i % 5 ? 1.5 : 2.5}"/>`;
+  s += t(x0 + W / 2, y0 + H + 41, `frente ${fmt(f)} m`, 'font-size="14" text-anchor="middle" fill="#161616"')
+    + `<rect x="0" y="${y0 + H + 52}" width="${W + x0 + 16}" height="30" fill="#161616"/><line x1="0" y1="${y0 + H + 67}" x2="${x0 + W / 2 - 30}" y2="${y0 + H + 67}" stroke="#FFC857" stroke-width="2" stroke-dasharray="10 8" opacity=".6"/><line x1="${x0 + W / 2 + 30}" y1="${y0 + H + 67}" x2="${W + x0 + 16}" y2="${y0 + H + 67}" stroke="#FFC857" stroke-width="2" stroke-dasharray="10 8" opacity=".6"/>`
+    + t(x0 + W / 2, y0 + H + 71, 'R U A', 'font-size="11" text-anchor="middle" fill="#F6EFE3"')
     + `<line x1="${x0 - 14}" y1="${y0}" x2="${x0 - 14}" y2="${y0 + H}" stroke="#161616" stroke-width="2"/><line x1="${x0 - 20}" y1="${y0}" x2="${x0 - 8}" y2="${y0}" stroke="#161616" stroke-width="2"/><line x1="${x0 - 20}" y1="${y0 + H}" x2="${x0 - 8}" y2="${y0 + H}" stroke="#161616" stroke-width="2"/>`
     + t(x0 - 24, y0 + H / 2, `fundo ${fmt(d)} m`, `font-size="14" text-anchor="middle" fill="#161616" transform="rotate(-90 ${x0 - 24} ${y0 + H / 2})"`);
   return s + '</svg>';
@@ -210,7 +283,7 @@ function atualizar() {
     : `Nenhuma das 3 cabe em ${l} com os recuos de referência. Para essa medida, quem desenha a casa é um arquiteto ou engenheiro; chame no WhatsApp e a gente conversa sobre o que levar a ele.`;
   $('casas').replaceChildren(...[...CASAS].sort((a, b) => cabe(b) - cabe(a)).map(c => {
     const el = document.createElement('article'); el.className = 'casa' + (cabe(c) ? '' : ' nao');
-    el.innerHTML = `<div class="img"><img src="../plantas/previas/${c.id}.png" alt="Planta da ${c.nome}"><img src="../visual/3d/${c.id}.jpg" alt="${c.nome} em 3D, sem telhado"></div>
+    el.innerHTML = `<div class="img"><img src="vitrine-img/planta-${c.id}.jpg" alt="Planta da ${c.nome}"><img src="../visual/3d/${c.id}.jpg" alt="${c.nome} em 3D, sem telhado"></div>
       <div class="tx"><span class="selo">${cabe(c) ? 'Cabe neste lote' : `Pede lote de ${fmt(c.fr)} x ${fmt(c.fu)} m ou maior`}</span>
       <h3>${c.nome}</h3><div class="num">${c.area} m²</div>
       <div class="nums">${c.q} · 1 banheiro · lote mínimo ${fmt(c.fr)} x ${fmt(c.fu)} m</div><p>${c.dest}.</p><p class="mini">Imagem ilustrativa em 3D, sem telhado.</p></div>`;
@@ -222,5 +295,10 @@ function atualizar() {
 $('form').addEventListener('input', () => { mexeu = true; atualizar(); });
 $('form').addEventListener('submit', e => e.preventDefault());
 atualizar();
+// a barra de baixo acende o passo em que a pessoa está
+const passos = [...document.querySelectorAll('.barra a')].map(a => [a, document.querySelector(a.getAttribute('href'))]);
+const acender = () => { let atual = null; for (const [a, el] of passos) if (el.getBoundingClientRect().top < innerHeight * .55) atual = a;
+  for (const [a] of passos) a.classList.toggle('agora', a === atual); };
+addEventListener('scroll', acender, { passive: true }); acender();
 </script>
 </html>

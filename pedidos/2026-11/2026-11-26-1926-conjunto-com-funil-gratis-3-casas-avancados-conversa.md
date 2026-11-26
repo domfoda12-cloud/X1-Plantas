@@ -46,6 +46,8 @@
 40. Now that i think about it. The lead would come straight from insta after saying a keyword correct, so we dont need to go directly to whatsapp / we can have somewhat of a landing page, and if the client its more interested or have questions, the option to book a meeting or talk on whatsapp o
 41. In the "landing page" would be The free sauce>The 47RS stuff>Even higher upsell booking a meeting for a personal project / Everything looking professional and with a lot of time wasted perfectiniong it
 42. The stuff its to be focused from a mobile perspective
+43. Continue trabalhando nas coisas que te falei, e simultaneamente quero trabalhar na criacao do instagram agora
+44. First we need an email id say
 
 **O que ele pediu, parte por parte:** 1) Terminar o e-book e ver tudo o que está pronto, página por página, num lugar de um clique. 2) Peças separadas e leves. 3) Outra forma de mostrar as plantas na capa; algo como "A Casa que Sobe". 4) Replanejar cada página para o objetivo: direção clara para construir a casa que quiser, gastando o mínimo e tendo o que precisa, quer e os luxos. 5) O Arquiteto estudar mais, só com fontes humanas. 6) Sem "imagem ilustrativa" no meio da tela do anúncio; foto real em vez de IA, com o efeito certo. 7) Funil: o grátis na frente (a ponta do iceberg), as 3 casas como venda em cima dele, guias avançados pagos e conversa marcada; o pago parece premium. 8) Uma página, como a calculadora, que leva o cliente a entrar em contato e pensar a casa junto. 9) Intenção clara em cada página: o cliente não sabe o que está sendo oferecido. 10) Registrar cada prompt com o que foi rodado. 11) Terminar de ligar o GitKraken e ver por que os prompts e comandos não estão mais rodando no repositório que ele acompanha.
 

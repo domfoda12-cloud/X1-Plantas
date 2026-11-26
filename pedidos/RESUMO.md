@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 108 documentos
+## Os 109 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -483,7 +483,7 @@ Ficha: `2026-11-26-1926`, com os prompts palavra por palavra. Este arquivo junta
 
 Seções: 1. A direção, em uma tela; 2. Registro: cada prompt, o que foi rodado, onde ficou; 3. Regras novas para toda peça; 4. As peças, página por página; 5. A ordem (uma tarefa por vez); 6. Fotos reais (Pexels; nada foi baixado); 7. Esperando o dono; 8. Para conferir antes de citar (Nilo); 9. Frentes novas que o dono abriu (depois dos primeiros contatos).
 
-Tamanho: 4502 palavras.
+Tamanho: 5047 palavras.
 
 ### [Bom dia: o que a equipe fez nesta noite (26/11)](anexos/resumo-da-manha-2026-11-26.md)
 
@@ -700,6 +700,12 @@ Tamanho: 687 palavras.
 SIM SE. Conferido nos dados: `veneziana_sobre_porta: fundos`; 0,90 x 0,50 = 0,45 m²; 0,45 / 3,4 = 13%. A página não estoura; os avisos aparecem nas páginas 8 e 9 e na planta grátis. O veto 3 do cômodo a cômodo (serviço da C01) fica levantado, com as condições abaixo.
 
 Tamanho: 340 palavras.
+
+### [Veto: a página das casas (`ebook/vendas/vitrine-casas.html`), leitura de 26/11/2026](anexos/veto-vitrine-casas-2026-11-26.md)
+
+Vera Veto (Revisora de risco), leitura única da página montada, ficha `2026-11-26-1926`. Ela leu a versão das 19h50 (3 passos, com formulário). A página mudou depois, por pedido do dono (landing page em 4 passos, sem formulário, arquivos grátis abertos na própria página, ferramentas a R$ 47). A…
+
+Tamanho: 793 palavras.
 
 ### [Auditorias do Supervisor (Fable)](AUDITORIAS.md)
 
