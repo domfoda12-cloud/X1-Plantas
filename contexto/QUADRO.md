@@ -2,6 +2,12 @@
 
 > **Todo agente e toda conversa lê este quadro antes de trabalhar** (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5 últimos. O histórico inteiro está em [`CONTEXTO-HISTORICO.md`](../CONTEXTO-HISTORICO.md).
 
+## 26/11 · Mouse e tela: 3 regras no computador do dono
+
+- **O dono pediu:** "Aplique as 3 regras" (depois de perguntar se outra área de trabalho evita o Paydon tomar o mouse; não evita).
+- **O que mudou:** `contexto/computador.md`, seção "Mouse e tela": primeiro sem mouse (comando, arquivo, conector); site pelo Chrome com a extensão do Claude; mouse só sem outro jeito e com aviso antes.
+- **Todos:** quem roda no computador do dono segue as 3; nenhum agente usa a tela sem o Paydon avisar o dono.
+
 ## 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`)
 
 - **O dono pediu:** "we're finishing this alone" (26/11, 09:26): o sócio não entra mais no projeto.

@@ -17,6 +17,12 @@
 - Desligar antivírus, firewall, atualização ou backup; rodar script baixado sem ler; comandos de formatar, registro do Windows ou de administrador.
 - Gastar, publicar, mandar mensagem ou e-mail (as regras de sempre valem aqui também).
 
+## Mouse e tela (dono, 26/11: "aplique as 3 regras")
+O Windows tem um mouse só, em todas as áreas de trabalho e monitores: usar a tela tira o cursor do dono. Por isso:
+1. **Primeiro sem mouse:** comando, arquivo, git ou conector direto do app (no Obsidian, mudar os arquivos e a configuração na pasta do cofre).
+2. **Site, pelo Chrome com a extensão do Claude** (aba própria, não mexe no cursor) ou pelo navegador embutido do app; nunca o Opera GX.
+3. **Mouse só quando não houver outro jeito, e com aviso antes** ("vou usar o mouse por 1 minuto no X"). Outra área de trabalho do Windows não isola: o Paydon só vê a que está na frente e abrir um app de lá puxa o dono junto.
+
 ## Registro
 - Cada ação no computador dele que não seja só ler vira uma linha em `contexto/computador-registro.md` (data com `date`, o que fez, como desfazer).
 - Antes da primeira sessão no computador: ele cria um ponto de restauração do Windows (ver o resumo da conversa de 26/11).
