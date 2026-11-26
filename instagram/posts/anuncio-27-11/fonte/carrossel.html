@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Carrossel "Procura-se casa" (anúncio de 27/11/2026). Identidade: a Placa (direção 2, ebook/visual/identidade/fonte/direcao-2.html; ebook/gerador/placa.css).
+     Texto: pedidos/anexos/anuncio-27-11-2026.md, seção 8.2 (palavras finais do Caio), sem reescrever. Imagens: motor 3D próprio (ebook/visual/3d/).
+     Gerar: node render.cjs (nesta pasta). Cada <section class="tela"> vira um PNG 1080 x 1350. -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@700&display=swap');
+:root { --tinta:#161616; --verm:#C8102E; --fita:#FFC857; --terra:#C9A56B; --mato:#3E8E41; --cinza:#4A4F57; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#555; font-family:Inter, Arial, sans-serif; color:var(--tinta); }
+.tela { width:1080px; height:1350px; position:relative; overflow:hidden; margin:0 auto 40px; }
+.pl { font-family:'Londrina Solid', sans-serif; font-weight:900; text-transform:uppercase; }
+.m { font-family:'JetBrains Mono', monospace; font-weight:700; font-size:.92em; letter-spacing:-.01em; }
+
+/* fundos */
+.amarela { background:var(--fita); }
+.quadro { background-color:#fff;
+  background-image:linear-gradient(rgba(22,22,22,.055) 2px, transparent 2px), linear-gradient(90deg, rgba(22,22,22,.055) 2px, transparent 2px);
+  background-size:40px 40px; background-position:-1px -1px; }
+.quadro::before { content:''; position:absolute; left:0; right:0; top:0; height:16px; background:var(--verm); }
+
+/* a placa do Lote: branca, borda preta, letra vermelha, duas estacas */
+.placa { position:relative; z-index:1; display:inline-block; background:#fff; border:10px solid var(--tinta); border-radius:14px;
+  box-shadow:16px 20px 0 var(--tinta); padding:28px 40px 26px; transform:rotate(-2deg); }
+.placa::before, .placa::after { content:''; position:absolute; z-index:-1; bottom:calc(-1 * var(--estaca, 120px)); height:var(--estaca, 120px);
+  width:38px; background:var(--terra); border:6px solid var(--tinta); }
+.placa::before { left:16%; } .placa::after { right:16%; }
+.fala { color:var(--verm); font-size:78px; line-height:.92; }
+.fala .nw { white-space:nowrap; }
+.linha { font-family:Inter, sans-serif; font-weight:600; font-size:30px; line-height:1.2; margin-top:12px; color:var(--tinta); }
+.ass { font-size:34px; line-height:1; margin-top:16px; color:var(--tinta); }
+
+/* chão do lote: mato e terra */
+.chao { position:absolute; left:0; right:0; bottom:0; background:var(--terra); border-top:28px solid var(--mato); z-index:2; }
+.lote { position:absolute; left:26px; right:26px; top:44px; bottom:-10px; border:5px dashed var(--tinta); border-bottom:0; opacity:.55; }
+
+/* telas das casas */
+.casa .col { position:absolute; top:calc(50% + 8px); left:50%; transform:translate(-50%, -50%); display:flex; flex-direction:column; align-items:flex-start; }
+.casa .placa { margin-left:6px; --estaca:110px; }
+.card { position:relative; z-index:2; margin-top:var(--vao, 44px); border:8px solid var(--tinta); border-radius:14px; overflow:hidden;
+  box-shadow:14px 16px 0 var(--tinta); background:#7DB656; }
+.card img { display:block; height:var(--alt); width:auto; }
+.selo { position:absolute; left:16px; bottom:16px; background:rgba(255,255,255,.94); border:3px solid var(--tinta); border-radius:8px;
+  padding:5px 12px 6px; font-weight:600; font-size:23px; line-height:1.2; color:var(--tinta); }
+.ficha { margin-top:32px; font-size:29px; line-height:1.34; font-weight:500; max-width:100%; }
+.ficha b { font-weight:800; }
+.ficha .a { font-weight:700; }
+
+/* tela 1 */
+.t1 h1 { position:absolute; left:64px; right:64px; top:66px; font-size:116px; line-height:.88; }
+.t1 .sub { position:absolute; left:66px; top:290px; font-weight:600; font-size:34px; }
+.t1 .placa { position:absolute; left:62px; right:74px; top:388px; padding:34px 48px 32px; border-width:12px; box-shadow:20px 24px 0 var(--tinta);
+  transform:rotate(-2.2deg); --estaca:150px; }
+.t1 .placa .l1 { font-size:66px; line-height:1; color:var(--tinta); }
+.t1 .placa .l2 { font-size:156px; line-height:.86; color:var(--verm); margin-top:10px; }
+.t1 .placa .ass { font-size:42px; margin-top:20px; }
+.t1 .chao { top:968px; }
+.faixa { position:absolute; z-index:3; left:64px; right:76px; background:var(--verm); color:#fff; border:9px solid var(--tinta); border-radius:12px;
+  box-shadow:14px 16px 0 var(--tinta); font-family:'Londrina Solid', sans-serif; font-weight:900; line-height:1; }
+.faixa em { font-style:normal; color:var(--fita); }
+.t1 .faixa { top:1040px; padding:24px 36px 30px; }
+.t1 .faixa .f1 { display:block; font-size:108px; line-height:.95; }
+.t1 .faixa .f2 { display:block; font-size:60px; line-height:1; margin-top:10px; }
+
+/* tela 5 */
+.t5 .placa { position:absolute; left:70px; top:66px; --estaca:0px; }
+.t5 .placa::before, .t5 .placa::after { display:none; }
+.t5 .fala { font-size:74px; }
+.t5 .pdfs { position:absolute; left:64px; top:404px; width:468px; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.t5 .pdfs img { display:block; width:100%; height:auto; border:5px solid var(--tinta); border-radius:6px; box-shadow:8px 10px 0 var(--tinta); background:#fff; }
+.t5 .cel { position:absolute; right:78px; top:404px; width:420px; height:648px; border:12px solid var(--tinta); border-radius:46px; overflow:hidden;
+  box-shadow:14px 16px 0 var(--tinta); background:#F6EFE3; }
+.t5 .cel img { display:block; width:100%; height:auto; }
+.t5 .txt { position:absolute; top:1098px; font-size:27px; line-height:1.36; font-weight:500; }
+.t5 .txt.a { left:64px; width:468px; } .t5 .txt.b { right:78px; width:420px; }
+
+/* tela 6 */
+.t6 .grande { position:absolute; left:60px; top:62px; font-size:258px; line-height:.84; color:var(--tinta); }
+.t6 .grande span { color:var(--verm); }
+.t6 .sub { position:absolute; left:66px; top:512px; font-weight:700; font-size:48px; }
+.t6 .placa { position:absolute; left:50%; top:640px; transform:translateX(-50%) rotate(1.8deg); --estaca:160px; padding:28px 44px 26px; white-space:nowrap; }
+.t6 .placa .fala { font-size:82px; }
+.t6 .chao { top:1012px; }
+.t6 .aviso { position:absolute; z-index:3; left:92px; bottom:122px; width:800px; font-weight:600; font-size:31px; line-height:1.3; color:var(--tinta); }
+.trena { position:absolute; z-index:3; left:0; right:0; bottom:0; height:84px; border-top:5px solid var(--tinta); }
+.trena svg { display:block; width:100%; height:100%; }
+</style></head>
+<body>
+
+<!-- 1 · gancho -->
+<section class="tela amarela t1" id="t1">
+  <h1 class="pl">Qual casa térrea cabe no seu lote?</h1>
+  <p class="sub">com os recuos de referência</p>
+  <div class="placa"><div class="pl l1">Lote vazio.</div><div class="pl l2">Procura-se casa.</div><div class="pl ass">Ass.: o Lote</div></div>
+  <div class="chao" style="top:968px"><div class="lote"></div></div>
+  <div class="faixa"><span class="f1">Comente <em>PLANTA</em>:</span> <span class="f2">as 3 casas e o guia, de graça</span></div>
+</section>
+
+<!-- 2 · Casa Compacta -->
+<section class="tela quadro casa" id="t2">
+  <div class="col">
+    <div class="placa"><div class="pl fala"><span class="nw">8 de frente, 13 de fundo.</span><br>É ela.</div><div class="linha">com os recuos de referência</div><div class="pl ass">Ass.: o Lote</div></div>
+    <div class="card" style="--alt:690px"><img src="../../../../ebook/visual/3d/C01.jpg" alt="Casa Compacta em 3D"><div class="selo">Imagem ilustrativa em 3D, sem telhado.</div></div>
+    <p class="ficha"><b>Casa Compacta</b> · <span class="a">51 m²</span> · 2 quartos · 1 banheiro ·<br>lote de no mínimo <span class="m">8,0 x 13,0 m</span>, com os recuos de referência</p>
+  </div>
+</section>
+
+<!-- 3 · Casa Fita -->
+<section class="tela quadro casa" id="t3">
+  <div class="col">
+    <div class="placa"><div class="pl fala">Lote estreito também ama.</div><div class="pl ass">Ass.: o Lote</div></div>
+    <div class="card" style="--alt:724px"><img src="../../../../ebook/visual/3d/E03.jpg" alt="Casa Fita em 3D"><div class="selo">Imagem ilustrativa em 3D, sem telhado.</div></div>
+    <p class="ficha"><b>Casa Fita</b> · <span class="a">56 m²</span> · 2 quartos · 1 banheiro ·<br>lote de no mínimo <span class="m">5,0 x 20,6 m</span>,<br>com os recuos de referência</p>
+  </div>
+</section>
+
+<!-- 4 · Casa Família Compacta -->
+<section class="tela quadro casa" id="t4">
+  <div class="col">
+    <div class="placa"><div class="pl fala"><span class="nw">10 de frente, 12,8 de fundo.</span><br>Casa cheia.</div><div class="linha">com os recuos de referência</div><div class="pl ass">Ass.: o Lote</div></div>
+    <div class="card" style="--alt:690px"><img src="../../../../ebook/visual/3d/F01.jpg" alt="Casa Família Compacta em 3D"><div class="selo">Imagem ilustrativa em 3D, sem telhado.</div></div>
+    <p class="ficha"><b>Casa Família Compacta</b> · <span class="a">71 m²</span> · 3 quartos · 1 banheiro ·<br>lote de no mínimo <span class="m">10,0 x 12,8 m</span>, com os recuos de referência</p>
+  </div>
+</section>
+
+<!-- 5 · o que você recebe -->
+<section class="tela quadro t5" id="t5">
+  <div class="placa"><div class="pl fala">Me mede de trena.<br>No olho, não.</div><div class="pl ass">Ass.: o Lote</div></div>
+  <div class="pdfs">
+    <img src="../../../../ebook/vendas/vitrine-img/guia-capa.jpg" alt="Capa do guia">
+    <img src="../../../../ebook/vendas/vitrine-img/casa-compacta.jpg" alt="Casa Compacta em PDF">
+    <img src="../../../../ebook/vendas/vitrine-img/casa-fita.jpg" alt="Casa Fita em PDF">
+    <img src="../../../../ebook/vendas/vitrine-img/casa-familia.jpg" alt="Casa Família Compacta em PDF">
+  </div>
+  <div class="cel"><img src="vitrine-calculadora-390px.png" alt="A página no celular: frente e fundo do lote"></div>
+  <p class="txt a">No link do Direct, de graça: o guia (como ler uma planta, os 7 erros que saem caro, terreno e recuos) e as 3 casas, em PDF.</p>
+  <p class="txt b">Na página, você digita a frente e o fundo do seu lote e vê qual das 3 cabe, com os recuos de referência. O recuo da sua cidade, a prefeitura confirma.</p>
+</section>
+
+<!-- 6 · pedido -->
+<section class="tela amarela t6" id="t6">
+  <div class="pl grande">Comente<br><span>PLANTA</span></div>
+  <p class="sub">O link chega no seu Direct. De graça.</p>
+  <div class="placa"><div class="pl fala">Comenta PLANTA.<br>Te mando as 3.</div><div class="pl ass">Ass.: o Lote</div></div>
+  <div class="chao"><div class="lote"></div></div>
+  <p class="aviso">Planta de referência; o projeto, o engenheiro ou o arquiteto assina.</p>
+  <div class="trena"></div>
+</section>
+
+<script>
+// a trena do pé da tela 6: marca a cada 10 cm, maior a cada 50 cm e a cada metro (o mesmo desenho da fita da capa)
+(function () {
+  const n = 120, w = 1000; let s = '<svg viewBox="0 0 1000 100" preserveAspectRatio="none"><rect width="1000" height="100" fill="#FFC857"/>';
+  for (let i = 0; i <= n; i++) { const x = (i * w / n).toFixed(1); const h = i % 10 === 0 ? 46 : i % 5 === 0 ? 30 : 16;
+    s += `<line x1="${x}" y1="0" x2="${x}" y2="${h}" stroke="#161616" stroke-width="${i % 10 === 0 ? 3 : 1.5}"/>`; }
+  document.querySelectorAll('.trena').forEach(e => e.innerHTML = s + '</svg>');
+})();
+</script>
+</body></html>
