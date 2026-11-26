@@ -42,6 +42,18 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__computer-use__(left_click|right_click|double_click|triple_click|middle_click|type|key|hold_key|scroll|left_click_drag|left_mouse_down|left_mouse_up|mouse_move|computer_batch|open_application|teach_step|teach_batch)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"ask\",\"permissionDecisionReason\":\"Regra 3 do dono: o Paydon vai usar o seu mouse/teclado. Permitir agora?\"}}'",
+            "timeout": 5
+          }
+        ]
+      }
     ]
   }
 }

@@ -15,3 +15,6 @@ pessoal/
 node_modules/
 
 TUDO.md
+
+# Preferência pessoal do dono neste PC (sem perguntar permissão)
+.claude/settings.local.json
