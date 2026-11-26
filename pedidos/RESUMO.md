@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 114 documentos
+## Os 115 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -32,6 +32,14 @@ Pedido do dono no quadro (23/11/2026): "uma amostra grátis bem impressionante d
 Seções: Opção A: a Casa Compacta completa, caprichada (5 páginas); Opção B: a Casa Compacta + o guia "Seu lote cabe?" (8 a 9 páginas); O teste de preço (R$ 47 x R$ 67).
 
 Tamanho: 913 palavras.
+
+### [Anúncio de 27/11/2026: 1 orgânico, 1 pago, R$ 20](anexos/anuncio-27-11-2026.md)
+
+Pedido do dono (26/11, noite): "Objective: Finish the E-book, Make an ad. Goal: First client tomorrow"; para o anúncio, "1 organico 1 pago 20 reais" (registro do prompt: `replanejamento-das-paginas-2026-11-26.md`, linha 65). Ficha: `2026-11-26-1926`. O impulsionar e o gasto são do dono; aqui só se…
+
+Seções: 0. Plano curto; 1. A conta antes de tudo (o que R$ 20 compram); 2. Peça orgânica: carrossel "Procura-se casa" (6 telas); 3. Peça paga: reel de 15 s "Procura-se casa", impulsionado; 4. Os arquivos de cada peça; 5. Lista do dono: postar e impulsionar; 6. Depois do primeiro número (não é para amanhã); 7. Não conferido; 8. Palavras finais do Caio (26/11/2026, noite).
+
+Tamanho: 6062 palavras.
 
 ### [Bônus 1: Checklist da obra por fase (rascunho técnico)](anexos/bonus-checklist-da-obra.md)
 
@@ -171,7 +179,7 @@ Pedido do dono (26/11, ~21h): ir à academia, voltar, terminar o anúncio e "lea
 
 Seções: O caminho que tem de funcionar sozinho; Se os dados de quem vende não entrarem hoje; O que não vai rodar à noite (de propósito); Antes de dormir (dono, 5 minutos); O que pode quebrar à noite (pesquisa da Ana, 26/11); Kiwify (dono, 26/11): o que ele faz, em ordem.
 
-Tamanho: 721 palavras.
+Tamanho: 738 palavras.
 
 ### [Funil simulado: do anúncio ao Pix, e onde a venda se perde (26/11/2026)](anexos/funil-simulado-2026-11-26.md)
 
@@ -587,7 +595,7 @@ Rascunho do Redator (Caio). Ficha: `2026-11-26-1926`. Ainda não passou pela Ver
 
 Seções: 0. Plano do texto (o Planejador confere); 1. Instagram: a resposta automática a quem manda PLANTA; 2. Bio e link da bio; 3. WhatsApp: as respostas para o que a página manda; 4. O que fica velho (não editei: só a lista); 5. Conferência antes da Vera (feita por mim); Não conferido.
 
-Tamanho: 3125 palavras.
+Tamanho: 3536 palavras.
 
 ### [Título do e-book: 3 opções no lugar de "Antes do primeiro tijolo" (24/11/2026)](anexos/titulos-opcoes-2026-11-24.md)
 
@@ -653,7 +661,7 @@ Vera Veto (Revisora de risco), no Fable, 26/11/2026. Leitura única da peça `fu
 
 Seções: Conferido contra os dados; Condições gerais (valem para o funil inteiro); Atalho por atalho; Calculadora (`ebook/vendas/calculadora-lote.html`); Folha do sócio: SIM SE; Faltam na seção 5 (perguntas ao dono); Notas (não são condição); Reconferência (26/11, fluxo `texto-publico`, primeira rodada real).
 
-Tamanho: 2541 palavras.
+Tamanho: 2558 palavras.
 
 ### [Revisor de risco: identidade "Lote Carente" do Instagram, 24/11/2026 · Opus, rascunho](anexos/veto-instagram-lote-carente-2026-11-24.md)
 
@@ -745,17 +753,17 @@ Tamanho: 340 palavras.
 
 Vera Veto (Revisora de risco), leitura única da página montada, ficha `2026-11-26-1926`. Ela leu a versão das 19h50 (3 passos, com formulário). A página mudou depois, por pedido do dono (landing page em 4 passos, sem formulário, arquivos grátis abertos na própria página, ferramentas a R$ 47). A…
 
-Seções: Releitura da versão nova (Vera, 26/11/2026, noite); Releitura dos 4 PDFs grátis (Vera, 26/11/2026, noite, pelos PNG da prévia em tamanho cheio).
+Seções: Releitura da versão nova (Vera, 26/11/2026, noite); Releitura dos 4 PDFs grátis (Vera, 26/11/2026, noite, pelos PNG da prévia em tamanho cheio); Atalhos de 27/11 (WhatsApp), lidos em 26/11, noite.
 
-Tamanho: 1574 palavras.
+Tamanho: 1809 palavras.
 
 ### [Auditorias do Supervisor (Fable)](AUDITORIAS.md)
 
 Uma linha por auditoria, escrita pelo agente `supervisor` (regras em `LEIA-ME.md`). A cada 3 fichas fechadas, `ferramentas/pedido.py` avisa que é hora da próxima.
 
-Seções: Auditoria das regras, 24/11/2026; Auditoria de 24/11/2026 (tarde): as 3 fichas que escaparam (passo F17 do plano); Auditoria 25/11 (trabalho do Maestro em 24 e 25/11; gravada achado por achado, o limite de uso estava no fim); Auditoria de 26/11/2026 (noite): 3 fichas fechadas; Auditoria de 26/11/2026 (manhã): os fluxos fixos.
+Seções: Auditoria das regras, 24/11/2026; Auditoria de 24/11/2026 (tarde): as 3 fichas que escaparam (passo F17 do plano); Auditoria 25/11 (trabalho do Maestro em 24 e 25/11; gravada achado por achado, o limite de uso estava no fim); Auditoria de 26/11/2026 (noite): 3 fichas fechadas; Auditoria de 26/11/2026 (manhã): os fluxos fixos; Auditoria de 26/11/2026 (noite, 21h): as 17 fichas fechadas de uma vez.
 
-Tamanho: 9530 palavras.
+Tamanho: 11323 palavras.
 
 ### [Fluxos fixos: como usar](fluxos/LEIA-ME.md)
 

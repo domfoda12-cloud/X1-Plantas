@@ -17,7 +17,7 @@
 - Público: 25 a 50 anos, quem constrói com pedreiro, por etapas (`CLAUDE.md`, `ESTRATEGIA.md`).
 <!-- /essencial -->
 
-## Os 17 documentos
+## Os 13 documentos
 
 ### [X1-Plantas: instruções para toda sessão do Claude Code](CLAUDE.md)
 
@@ -25,7 +25,7 @@ E-book brasileiro de plantas de casas térreas (24 desenhadas, 35 no catálogo),
 
 Seções: Antes de tudo: o contexto; O objetivo: a alegria do comprador, que vira Pix; Qualidade em primeiro lugar; Uma coisa por vez; O Conselho decide quais skills e ferramentas usar; Ficha do pedido e reconferência; Regras que não mudam.
 
-Tamanho: 1008 palavras.
+Tamanho: 1013 palavras.
 
 ### [O Conselho: quem opina, quem decide e quais skills cada um usa](CONSELHO.md)
 
@@ -34,22 +34,6 @@ Lido por toda sessão via `CLAUDE.md`. Para rodar: a skill `conselho` (`/conselh
 Seções: 1. Por que existe; 2. Os membros; 3. Como uma opinião é dada; 4. Como se decide; 5. Conselho de bolso x conselho completo; 5b. Modo júri (método do llm-council, 23/11/2026); 6. Skill ou agente novo: o roteiro de entrada; 6b. Ficha do pedido e ciclo de reconferência (regra do dono, 22/11/2026); 7. Registro de decisões do Conselho.
 
 Tamanho: 4024 palavras.
-
-### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
-
-Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combinado sobre X?"). O resumo que todos leem é o `CONTEXTO.md`. Todo pedido novo do dono entra aqui, no fim da tabela, com a data e o que virou.
-
-Seções: Linha do tempo dos pedidos.
-
-Tamanho: 10610 palavras.
-
-### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
-
-Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combinado sobre X?"). O resumo que todos leem é o `CONTEXTO.md`. Todo pedido novo do dono entra aqui, no fim da tabela, com a data e o que virou.
-
-Seções: Linha do tempo dos pedidos.
-
-Tamanho: 10610 palavras.
 
 ### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
 
@@ -93,9 +77,9 @@ Tamanho: 166 palavras.
 
 Página de entrada do cofre do Obsidian. As pastas que só têm programa ficam escondidas na lista de arquivos (continuam no disco). Quem lê: o dono.
 
-Seções: Para abrir agora; O e-book; O projeto inteiro.
+Seções: Para abrir agora; O e-book e a venda; O projeto inteiro.
 
-Tamanho: 142 palavras.
+Tamanho: 176 palavras.
 
 ### [Mapa do sistema: como uma parte alimenta a outra](MAPA-DO-SISTEMA.md)
 
@@ -103,7 +87,7 @@ Em 22/11/2026 os vídeos, clipes e renders antigos foram apagados para refazer d
 
 Seções: 1. A planta: de onde tudo sai; 2. O e-book; 3. O 3D e as imagens; 4. O vídeo; 5. A conferência e a organização; 6. As pessoas e as regras em volta.
 
-Tamanho: 1510 palavras.
+Tamanho: 1539 palavras.
 
 ### [Orçamento: limite semanal do Claude e créditos do OpenArt](ORCAMENTO.md)
 
@@ -133,20 +117,4 @@ As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro;
 
 Seções: O essencial; Os 13 documentos.
 
-Tamanho: 1352 palavras.
-
-### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
-
-As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
-
-Seções: O essencial; Os 13 documentos.
-
-Tamanho: 1352 palavras.
-
-### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
-
-As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
-
-Seções: O essencial; Os 13 documentos.
-
-Tamanho: 1352 palavras.
+Tamanho: 1355 palavras.

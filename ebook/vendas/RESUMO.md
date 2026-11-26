@@ -30,7 +30,7 @@ O funil (dono, 26/11): Instagram (PLANTA) → página das casas (`vitrine-casas.
 
 Seções: Funil de 27/11: use só isto; 1. Lista dos atalhos; 2. As mensagens; 3. Passo a passo no celular (WhatsApp Business).
 
-Tamanho: 4239 palavras.
+Tamanho: 4263 palavras.
 
 ### [WhatsApp: sequência, objeções, perguntas e material grátis](WHATSAPP.md)
 
@@ -38,4 +38,4 @@ O funil (dono, 26/11): Instagram (PLANTA) → página das casas (`vitrine-casas.
 
 Seções: Funil de 27/11: use só isto; Sequência de mensagens no WhatsApp; Respostas para objeções comuns; Perguntas frequentes dos compradores; Planta grátis: o que a pessoa recebe depois do comentário "PLANTA".
 
-Tamanho: 4132 palavras.
+Tamanho: 4143 palavras.

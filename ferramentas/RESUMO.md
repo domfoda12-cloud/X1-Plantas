@@ -17,7 +17,7 @@
 - Número ao público sai do validador com `PL.n0` (0,5 sobe). Textos das casas: `ebook/fichas/textos.py`; fixos: `ebook/gerador/paginas.py` (ebook/CLAUDE.md).
 <!-- /essencial -->
 
-## Os 27 programas
+## Os 28 programas
 
 ### [`ebook/fichas/textos.py`](../ebook/fichas/textos.py)
 
@@ -61,7 +61,7 @@ Funções: `pasta_da_planta`, `ler_catalogo`, `ancoras`, `conferir_links`, `barr
 
 Confere se o código do projeto tem erro, de uma vez só.
 
-Funções: `rodar`, `moveis_ruins`, `frente_e_folha`, `recuos_escondidos`, `portas_de_entrada_erradas`, `bonus_sem_conteudo`, `aviso_contexto_velho`.
+Funções: `rodar`, `moveis_ruins`, `frente_e_folha`, `recuos_escondidos`, `portas_de_entrada_erradas`, `bonus_sem_conteudo`, `aviso_contexto_velho`, `prompts_sem_registro`.
 
 ### [`ferramentas/conferir-rascunho.py`](conferir-rascunho.py)
 
@@ -108,6 +108,10 @@ Funções: `mds`.
 Mockups do e-book no celular e B-roll do e-book folheado, em alta resolução.
 
 Funções: `pagina`, `celular`, `fundo`, `colar`, `mockups`, `broll`.
+
+### [`ferramentas/pacote-site.py`](pacote-site.py)
+
+Monta a pasta da página das casas para subir no Netlify Drop (app.netlify.com/drop): index.html + vitrine-img/ + vitrine-arquivos/, na área de trabalho do dono. Uso: python3 ferramentas/pacote-site.py Avisa (sem travar) se a página ainda tem espaço reservado, como NUMERO-DO-WHATSAPP.
 
 ### [`ferramentas/pdf-leve.py`](pdf-leve.py)
 

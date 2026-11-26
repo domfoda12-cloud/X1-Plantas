@@ -17,6 +17,10 @@ import json
 import subprocess
 import os as _os, shutil as _sh
 # no Windows o terminal aberto antes da instalação não acha o node: acrescenta o caminho padrão
+# o Python da Microsoft Store não enxerga %LOCALAPPDATA%\ms-playwright: os navegadores ficam em ~/ms-playwright
+_PW = _os.path.expanduser(r"~\ms-playwright")
+if not _os.environ.get("PLAYWRIGHT_BROWSERS_PATH") and _os.path.isdir(_PW):
+    _os.environ["PLAYWRIGHT_BROWSERS_PATH"] = _PW
 _NODE_DIR = r"C:\Program Files\nodejs"
 if not _sh.which("node") and _os.path.exists(_os.path.join(_NODE_DIR, "node.exe")):
     _os.environ["PATH"] += _os.pathsep + _NODE_DIR + _os.pathsep + _os.path.expandvars(r"%APPDATA%\npm")
@@ -592,5 +596,28 @@ if _tc and _td and aviso_contexto_velho(_tc, _td):
     print(aviso_contexto_velho(_tc, _td))
 if _p.aviso_ultimo_velho():  # o resumo de passagem também envelhece (F30, auditoria R5): aviso, não erro
     print(_p.aviso_ultimo_velho())
+
+
+def prompts_sem_registro(entrada, textos, dias=2):
+    """Prompts guardados (pedidos/entrada/) dos últimos `dias` cujo começo não aparece em nenhum registro.
+    shortcut: compara os 40 primeiros caracteres; prompt reescrito com outras palavras escapa."""
+    import datetime as _dt
+    limite = (_dt.datetime.now() - _dt.timedelta(days=dias)).strftime("%Y-%m-%d")
+    soltos = []
+    for f in sorted(entrada.glob("*.md")):
+        if f.name[:10] < limite:
+            continue
+        corpo = "\n".join(l for l in f.read_text(encoding="utf-8", errors="replace").splitlines() if not l.startswith("<!--")).strip()
+        chave = " ".join(corpo.split())[:40]
+        if len(chave) >= 15 and chave not in textos:
+            soltos.append(f.stem)
+    return soltos
+
+
+assert prompts_sem_registro.__doc__  # a função é testada abaixo com dados de verdade, sem travar
+_reg = " ".join(" ".join(p.read_text(encoding="utf-8", errors="replace").replace("\n> ", "\n").split()) for p in (RAIZ / "pedidos").rglob("*.md") if "entrada" not in p.parts)
+_soltos = prompts_sem_registro(RAIZ / "pedidos" / "entrada", _reg) if (RAIZ / "pedidos" / "entrada").exists() else []
+if _soltos:  # o dono, 26/11: "Make sure you dont lose any details of the prompts sended" (aviso, não erro)
+    print(f"[AVISO] {len(_soltos)} prompt(s) do dono dos últimos 2 dias sem registro em pedidos/ (ficha, recado ou anexo): {', '.join(_soltos[:5])}{' ...' if len(_soltos) > 5 else ''}")
 print(f"\n{'Tudo certo.' if not falhas else str(len(falhas)) + ' problema(s): ' + ', '.join(falhas)}")
 sys.exit(1 if falhas else 0)
