@@ -29,3 +29,18 @@
 **Notas:** a fonte vem do Google (o endereço de rede do visitante vai para lá); a "varanda na entrada" da Casa Compacta espera a frase da parede lateral. A linha 10 se apoiava no art. 9º da LGPD citado de memória.
 
 **Não conferido por ela:** a página no navegador e no celular; o link publicado; o conteúdo do PDF grátis e do bônus; o `WHATSAPP.md` alterado; **toda a versão nova da página**.
+
+## Releitura da versão nova (Vera, 26/11/2026, noite)
+
+**Página:** NÃO como estava (parte paga à venda sem quem vende, Decreto 7.962/2013, art. 2º). Vira SIM amanhã pela **rota A**. **Textos do Caio** (`textos-funil-novo-2026-11-26.md`): SIM SE para Instagram, 3a e 3d; NÃO para 3b, 3c e a tela 1 do destaque enquanto faltarem os dados e a palavra do dono.
+
+**Aplicado na página (rota A), 26/11 à noite:** "com os recuos de referência" na frase sob o título e no desenho do lote, com "A casa aparece encostada numa divisa: só vale se a prefeitura deixar."; os 3 botões com o lote mínimo (8 x 13, 5 x 20,6, 10 x 12,8); passo 3 "Parte paga em breve", sem botão de compra e sem a frase do rascunho e dos 7 dias; barra "Em breve"; passo 4 só "Ficou com dúvida?" e o botão de dúvida, sem a conversa; sai a frase "Abaixo, o caminho inteiro..."; sai o comentário "RASCUNHO"; o PDF do bônus saiu da pasta dos grátis.
+
+**Rota B, para quando o dono mandar os dados (trocas exatas dela):** linha "Quem vende: nome, CPF ou CNPJ, endereço, e-mail" acima do botão de compra; "Parte paga · R$ 47" volta, com o botão "Comprar pelo WhatsApp"; a frase do passo 3 vira "É um PDF de 12 páginas, que chega por link no WhatsApp. É rascunho: espera a leitura de um engenheiro ou arquiteto registrado, e isso vem escrito em cada página. Você pode desistir em até 7 dias pelo mesmo WhatsApp, e o valor volta. Não substitui o engenheiro nem o arquiteto."; "anotar a resposta." → "anotar a resposta. Parte delas é sobre a planta que você escolheu entre as 3."; o prazo do link depois do Pix escrito (art. 2º, V). A conversa: de graça, o botão volta com "você quiser mudar alguma coisa" no lugar de "algo só seu"; paga, preço na página e volta a ela.
+
+**Textos do Caio, trocas dela:** "Ainda é rascunho" → "É rascunho" (página e 3b); Bio 6: "8 x 15, frente sul, carente." → "Lote vazio, carente."; Directs enviados à mão sem "(resposta automática)", e só depois que os 4 botões abrirem; destaque tela 3, na rota A, corta de "As ferramentas da obra são pagas" até "7 dias."
+
+**Os 4 PDFs grátis:** sem veredito; ela não lê PDF. Mandados a ela os PNG da prévia. Sem a leitura, os 4 botões não sobem.
+
+**Perguntas ao dono:** a conversa é de graça ou paga? CPF e endereço, ou CNPJ? Em quanto tempo o link chega depois do Pix? O número +55 75 99122-5333 é o dele?
+

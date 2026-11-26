@@ -39,7 +39,7 @@ Tamanho: 1394 palavras.
 
 Caderno compartilhado da equipe. Escreva só com `python3 ferramentas/pesquisa.py nova`; leia com `buscar`. Certeza: confirmado (texto oficial), secundaria (fonte secundária), hipotese.
 
-Tamanho: 1987 palavras.
+Tamanho: 2420 palavras.
 
 ### [Estudo: @science_in_8bit (Instagram 100% IA, ciência em pixel art)](instagram-ia/estudo-science-in-8bit.md)
 
@@ -121,7 +121,7 @@ Tamanho: 3225 palavras.
 
 Caderno compartilhado da equipe. Escreva só com `python3 ferramentas/pesquisa.py nova`; leia com `buscar`. Certeza: confirmado (texto oficial), secundaria (fonte secundária), hipotese.
 
-Tamanho: 1253 palavras.
+Tamanho: 1829 palavras.
 
 ### [Pesquisa: Projeto de casa: referências, medidas, arranjo](plantas.md)
 
@@ -133,4 +133,4 @@ Tamanho: 2671 palavras.
 
 Caderno compartilhado da equipe. Escreva só com `python3 ferramentas/pesquisa.py nova`; leia com `buscar`. Certeza: confirmado (texto oficial), secundaria (fonte secundária), hipotese.
 
-Tamanho: 3286 palavras.
+Tamanho: 3379 palavras.

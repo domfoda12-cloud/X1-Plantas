@@ -5,8 +5,8 @@
 <title>Qual casa cabe no seu lote? · Antes do primeiro tijolo</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* RASCUNHO (26/11/2026): página de entrada do conjunto (landing page). Funil do dono: de graça as 3 casas e o guia, abertos aqui mesmo;
-   a parte paga são as ferramentas da obra (R$ 47); a conversa e o WhatsApp só no fim. Quem chega vem do Instagram (palavra-chave). Identidade "A Placa". Texto público: passa pela Vera antes de ir ao ar.
+/* Página de entrada do conjunto (landing page), 26/11/2026. Funil do dono: de graça as 3 casas e o guia, abertos aqui mesmo;
+   a parte paga são as ferramentas da obra (R$ 47); a conversa e o WhatsApp só no fim. Quem chega vem do Instagram (palavra-chave). Identidade "A Placa". Versão sem dados de quem vende: parte paga em "em breve" (rota A da Vera); a rota B está em pedidos/anexos/veto-vitrine-casas-2026-11-26.md.
    Escrito primeiro para o celular (390 px); o computador entra no @media do fim. */
 :root { --papel:#F6EFE3; --tinta:#161616; --placa:#C8102E; --capa:#FFC857; --planta:#0B4FA8; --cinza:#4A4F57; --ok:#1F7A4D; --terra:#C9A56B; --mato:#3E8E41; --aviso:#FFF3D4;
   --tit:"Londrina Solid","Inter",Arial,sans-serif; --txt:"Inter",system-ui,Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
@@ -147,10 +147,9 @@ a.bt.zap { background:var(--placa); border-color:var(--tinta); color:#fff; font-
 <section class="abre"><div class="m">
   <span class="rot">Antes do primeiro tijolo · para quem tem o lote e vai construir</span>
   <div class="fincada"><h1>Qual casa cabe no seu lote?</h1><i class="chao" aria-hidden="true"></i></div>
-  <p>Veja qual das 3 casas térreas cabe no seu terreno e abra, de graça, as plantas e o guia para escolher sem errar.</p>
+  <p>Veja qual das 3 casas térreas cabe no seu terreno, com os recuos de referência, e abra, de graça, as plantas e o guia para escolher sem errar.</p>
   <div class="leque" aria-hidden="true"><img src="vitrine-img/guia-capa.jpg" alt=""><img src="vitrine-img/casa-compacta.jpg" alt=""><img src="vitrine-img/casa-fita.jpg" alt=""><img src="vitrine-img/casa-familia.jpg" alt=""></div>
   <a class="bt zap" href="#lote">Ver qual casa cabe</a>
-  <p class="mini">Abaixo, o caminho inteiro em 4 passos, para você saber o que vem.</p>
 </div></section>
 
 <section class="caminho"><div class="m">
@@ -170,7 +169,7 @@ a.bt.zap { background:var(--placa); border-color:var(--tinta); color:#fff; font-
           <label for="fundo">Fundo (m)<input id="fundo" inputmode="decimal" value="15"></label>
         </form>
         <p class="resumo" id="resumo" aria-live="polite"></p>
-        <p class="mini">Mexa nos números: o desenho muda na hora e mostra a maior casa que cabe.</p>
+        <p class="mini">Mexa nos números: o desenho muda na hora e mostra a maior casa que cabe, com os recuos de referência. A casa aparece encostada numa divisa: só vale se a prefeitura deixar.</p>
       </div>
       <div class="desenho" id="desenho" role="img" aria-label="Desenho do lote com a casa que cabe"></div>
     </div>
@@ -195,14 +194,14 @@ a.bt.zap { background:var(--placa); border-color:var(--tinta); color:#fff; font-
     </ul>
     <div class="arqs">
       <a class="bt" href="vitrine-arquivos/1-Guia-comece-aqui.pdf" target="_blank" rel="noopener">Abrir o guia</a>
-      <a class="bt" href="vitrine-arquivos/2-Casa-Compacta-8m.pdf" target="_blank" rel="noopener">Casa Compacta · lote de 8 m</a>
-      <a class="bt" href="vitrine-arquivos/3-Casa-Fita-5m.pdf" target="_blank" rel="noopener">Casa Fita · lote de 5 m</a>
-      <a class="bt" href="vitrine-arquivos/4-Casa-Familia-Compacta-10m.pdf" target="_blank" rel="noopener">Casa Família Compacta · lote de 10 m</a>
+      <a class="bt" href="vitrine-arquivos/2-Casa-Compacta-8m.pdf" target="_blank" rel="noopener">Casa Compacta · lote mínimo 8 x 13 m</a>
+      <a class="bt" href="vitrine-arquivos/3-Casa-Fita-5m.pdf" target="_blank" rel="noopener">Casa Fita · lote mínimo 5 x 20,6 m</a>
+      <a class="bt" href="vitrine-arquivos/4-Casa-Familia-Compacta-10m.pdf" target="_blank" rel="noopener">Casa Família Compacta · lote mínimo 10 x 12,8 m</a>
     </div>
   </div></div>
 
   <div class="passo pago" id="pago"><span class="n">3</span><div class="c">
-    <span class="tag">Parte paga · <b>R$ 47</b></span>
+    <span class="tag">Parte paga <b>em breve</b></span>
     <h3>Vai construir? As ferramentas da obra</h3>
     <div class="fotos">
       <img src="vitrine-img/checklist-capa.jpg" alt="Capa do checklist da obra" loading="lazy">
@@ -213,14 +212,13 @@ a.bt.zap { background:var(--placa); border-color:var(--tinta); color:#fff; font-
       <li>A obra em 13 fases, com 64 itens para conferir um por um.</li>
       <li>29 perguntas para levar ao engenheiro, com espaço para anotar a resposta.</li>
     </ul>
-    <p class="mini">Ainda é rascunho: espera a leitura de um engenheiro ou arquiteto registrado, e isso vem escrito em cada página. Você pode desistir em até 7 dias pelo mesmo WhatsApp, e o valor volta. Não substitui o engenheiro nem o arquiteto.</p>
-    <a class="bt" data-zap="Oi! Quero as ferramentas da obra, de R$ 47." target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
+    <p class="mini">Não substitui o engenheiro nem o arquiteto.</p>
   </div></div>
 
   <div class="passo" id="conversa"><span class="n">4</span><div class="c">
-    <span class="tag">Ficou com dúvida ou quer algo só seu?</span>
+    <span class="tag">Ficou com dúvida?</span>
     <h3>A sua casa, pensada junto</h3>
-    <p>Pergunte o que quiser pelo WhatsApp. E se, depois de ver as 3 casas, você quiser algo só seu, a gente marca uma conversa para escolher a planta que chega mais perto e listar o que você quer mudar, para levar ao seu arquiteto ou engenheiro.</p>
+    <p>Pergunte o que quiser pelo WhatsApp. E se, depois de ver as 3 casas, você quiser mudar alguma coisa, a gente marca uma conversa de graça para escolher a planta que chega mais perto e listar o que você quer mudar, para levar ao seu arquiteto ou engenheiro.</p>
     <p class="mini">Quem conversa com você é quem cuida do Antes do primeiro tijolo, que não é arquiteto nem engenheiro: a conversa não é projeto e não muda a planta. Quem desenha a mudança e assina é o profissional habilitado.</p>
     <div class="arqs">
       <a class="bt" data-zap="Oi! Vi a página das casas e tenho uma dúvida." target="_blank" rel="noopener">Tirar uma dúvida no WhatsApp</a>
@@ -230,7 +228,7 @@ a.bt.zap { background:var(--placa); border-color:var(--tinta); color:#fff; font-
 </div></section>
 
 
-<nav class="barra" aria-label="Os 4 passos"><a href="#lote"><b>1</b>Lote</a><a href="#gratis"><b>2</b>Grátis</a><a href="#pago"><b>3</b>R$ 47</a><a href="#conversa"><b>4</b>Conversa</a></nav>
+<nav class="barra" aria-label="Os 4 passos"><a href="#lote"><b>1</b>Lote</a><a href="#gratis"><b>2</b>Grátis</a><a href="#pago"><b>3</b>Em breve</a><a href="#conversa"><b>4</b>Conversa</a></nav>
 
 <script>
 // shortcut: CASAS e o número copiados à mão da calculadora-lote.html e do config.json; quando a página for aprovada, gerar pelo checar.py como a calculadora
@@ -283,7 +281,7 @@ function atualizar() {
     : `Nenhuma das 3 cabe em ${l} com os recuos de referência. Para essa medida, quem desenha a casa é um arquiteto ou engenheiro; chame no WhatsApp e a gente conversa sobre o que levar a ele.`;
   $('casas').replaceChildren(...[...CASAS].sort((a, b) => cabe(b) - cabe(a)).map(c => {
     const el = document.createElement('article'); el.className = 'casa' + (cabe(c) ? '' : ' nao');
-    el.innerHTML = `<div class="img"><img src="vitrine-img/planta-${c.id}.jpg" alt="Planta da ${c.nome}"><img src="../visual/3d/${c.id}.jpg" alt="${c.nome} em 3D, sem telhado"></div>
+    el.innerHTML = `<div class="img"><img src="vitrine-img/planta-${c.id}.jpg" alt="Planta da ${c.nome}"><img src="vitrine-img/3d-${c.id}.jpg" alt="${c.nome} em 3D, sem telhado"></div>
       <div class="tx"><span class="selo">${cabe(c) ? 'Cabe neste lote' : `Pede lote de ${fmt(c.fr)} x ${fmt(c.fu)} m ou maior`}</span>
       <h3>${c.nome}</h3><div class="num">${c.area} m²</div>
       <div class="nums">${c.q} · 1 banheiro · lote mínimo ${fmt(c.fr)} x ${fmt(c.fu)} m</div><p>${c.dest}.</p><p class="mini">Imagem ilustrativa em 3D, sem telhado.</p></div>`;

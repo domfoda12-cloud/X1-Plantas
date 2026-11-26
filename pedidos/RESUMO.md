@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 109 documentos
+## Os 110 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -483,7 +483,7 @@ Ficha: `2026-11-26-1926`, com os prompts palavra por palavra. Este arquivo junta
 
 Seções: 1. A direção, em uma tela; 2. Registro: cada prompt, o que foi rodado, onde ficou; 3. Regras novas para toda peça; 4. As peças, página por página; 5. A ordem (uma tarefa por vez); 6. Fotos reais (Pexels; nada foi baixado); 7. Esperando o dono; 8. Para conferir antes de citar (Nilo); 9. Frentes novas que o dono abriu (depois dos primeiros contatos).
 
-Tamanho: 5047 palavras.
+Tamanho: 6022 palavras.
 
 ### [Bom dia: o que a equipe fez nesta noite (26/11)](anexos/resumo-da-manha-2026-11-26.md)
 
@@ -548,6 +548,14 @@ Para o dono. Decisão dele em 23/11/2026 (decisões): dois preços, em semanas a
 Seções: 1. A regra em uma linha; 2. O que anotar, por pessoa; 3. O modelo de planilha (só os nomes das colunas); 4. A venda conta na semana da oferta; 5. Quantas conversas antes de concluir; 6. A conta: qual preço ganha; 7. Perguntas que só você responde.
 
 Tamanho: 805 palavras.
+
+### [Textos do funil novo: Instagram → página → WhatsApp (26/11/2026, noite)](anexos/textos-funil-novo-2026-11-26.md)
+
+Rascunho do Redator (Caio). Ficha: `2026-11-26-1926`. Ainda não passou pela Vera; ela lê uma vez, com a página montada. Conversa com a página `ebook/vendas/vitrine-casas.html` (versão do commit 976f937) e com as frases do veto da vitrine.
+
+Seções: 0. Plano do texto (o Planejador confere); 1. Instagram: a resposta automática a quem manda PLANTA; 2. Bio e link da bio; 3. WhatsApp: as respostas para o que a página manda; 4. O que fica velho (não editei: só a lista); 5. Conferência antes da Vera (feita por mim); Não conferido.
+
+Tamanho: 3125 palavras.
 
 ### [Título do e-book: 3 opções no lugar de "Antes do primeiro tijolo" (24/11/2026)](anexos/titulos-opcoes-2026-11-24.md)
 
@@ -705,7 +713,9 @@ Tamanho: 340 palavras.
 
 Vera Veto (Revisora de risco), leitura única da página montada, ficha `2026-11-26-1926`. Ela leu a versão das 19h50 (3 passos, com formulário). A página mudou depois, por pedido do dono (landing page em 4 passos, sem formulário, arquivos grátis abertos na própria página, ferramentas a R$ 47). A…
 
-Tamanho: 793 palavras.
+Seções: Releitura da versão nova (Vera, 26/11/2026, noite).
+
+Tamanho: 1228 palavras.
 
 ### [Auditorias do Supervisor (Fable)](AUDITORIAS.md)
 
