@@ -55,6 +55,7 @@
 | [`ferramentas/checar.py`](ferramentas/checar.py) | roda tudo de uma vez e falha se algo quebrar | 2, 3, 5, 9, 21, 22, 23 |
 | [`ferramentas/atualizar-painel.py`](ferramentas/atualizar-painel.py) (21) | conta casas, 3D, fotos, PDF e vídeos e escreve o [`PAINEL.md`](PAINEL.md) | dados, saídas |
 | [`ferramentas/resumos.py`](ferramentas/resumos.py) (22) | gera o [`INDICE.md`](INDICE.md) e o `RESUMO.md` de cada pasta | todos os documentos |
+| [`instagram/posts/anuncio-27-11/fonte/render.cjs`](instagram/posts/anuncio-27-11/fonte/render.cjs) (26/11) | gera as 6 telas e o reel do anúncio de 27/11 (Playwright e ffmpeg) e confere bordas e encostos | `carrossel.html`, `reel.html`, imagens 3D de `ebook/visual/3d/` |
 | [`ferramentas/pacote-site.py`](ferramentas/pacote-site.py) (26/11) | monta na área de trabalho a pasta da página das casas para o Netlify Drop e avisa de espaço reservado | `ebook/vendas/vitrine-casas.html`, `vitrine-img/`, `vitrine-arquivos/` |
 | [`ferramentas/juntar-tudo.py`](ferramentas/juntar-tudo.py) (26/11) | junta todo `.md` do projeto e as memórias e skills do Claude no `TUDO.md` (só no computador, fora do git), para o dono ler no Obsidian | todos os documentos |
 | [`ferramentas/conversas.py`](ferramentas/conversas.py) | busca, só leitura, nas falas do dono nas conversas do Claude Code deste projeto, com máscara de dados (`buscar`, `testar`; o teste roda no `checar.py`) | `~/.claude/projects/<este projeto>/` (fora do repositório) |
