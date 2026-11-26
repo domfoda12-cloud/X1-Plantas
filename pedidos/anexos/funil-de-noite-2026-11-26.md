@@ -6,7 +6,7 @@
 
 | # | Peça | Quem | Estado |
 |---|---|---|---|
-| 1 | E-mail do negócio | dono | em andamento (ele está criando) |
+| 1 | E-mail do negócio: contato.antesdotijolo@gmail.com | dono | **feito** (26/11, noite) |
 | 2 | Instagram do negócio, conta profissional ("Empresa"), nome de exibição "Plantas térreas de referência", bio, link da bio | dono | em andamento; bio e nome prontos em `textos-funil-novo-2026-11-26.md` |
 | 3 | Destaque "Leia antes" com os dados de quem vende (lei: Decreto 7.962/2013) | dono põe os dados; textos prontos | **falta os dados** |
 | 4 | Resposta automática à palavra-chave PLANTA, mandando o link da página | dono liga, **no computador**, a "Comentar para enviar mensagem" do Meta Business Suite (grátis; pede conta comercial ligada a uma Página do Facebook; cadastrar PLANTA, Planta e planta); texto pronto | **falta a Página do Facebook e ligar**. ManyChat grátis vai só até 25 pessoas por mês (pesquisa da Ana, 26/11, fontes secundárias) |
