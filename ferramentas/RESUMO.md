@@ -17,7 +17,7 @@
 - Número ao público sai do validador com `PL.n0` (0,5 sobe). Textos das casas: `ebook/fichas/textos.py`; fixos: `ebook/gerador/paginas.py` (ebook/CLAUDE.md).
 <!-- /essencial -->
 
-## Os 24 programas
+## Os 25 programas
 
 ### [`ebook/fichas/textos.py`](../ebook/fichas/textos.py)
 
@@ -90,6 +90,12 @@ Funções: `carimbo`, `pasta`, `quadro`, `main`.
 Gera a imagem "A casa em 3D" do e-book (ebook/visual/3d/<ID>.jpg) a partir do motor 3D.
 
 Funções: `recortar`, `main`.
+
+### [`ferramentas/juntar-tudo.py`](juntar-tudo.py)
+
+Junta num arquivo só (TUDO.md, na raiz do cofre) todo .md do projeto e as memórias e skills do Claude de todas as pastas onde ele foi usado. Põe também uma cópia na área de trabalho do dono. Uso: python3 ferramentas/juntar-tudo.py (TUDO.md) python3 ferramentas/juntar-tudo.py --html (pasta TUDO-html, um HTML por documento)
+
+Funções: `mds`.
 
 ### [`ferramentas/mockups.py`](mockups.py)
 

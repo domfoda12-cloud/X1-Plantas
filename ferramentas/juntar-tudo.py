@@ -7,7 +7,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 CLAUDE = Path.home() / ".claude"
-SAIDA = RAIZ / "TUDO.md"
+SAIDA = Path.home() / "Desktop" / "TUDO.md"  # fora do repositório: o checar.py não confere a cópia
 FORA = {".git", "node_modules", "__pycache__"}
 
 def mds(base):
@@ -30,10 +30,7 @@ SAIDA.write_text("\n".join(indice) + "".join(partes), encoding="utf-8")
 print(f"{n} arquivos em {SAIDA.name} ({SAIDA.stat().st_size // 1024} KB)")
 COFRE = Path.home() / "Desktop"  # o dono quer o arquivo na área de trabalho
 import sys
-if COFRE.exists() and "--html" not in sys.argv:
-    (COFRE / SAIDA.name).write_text(SAIDA.read_text(encoding="utf-8"), encoding="utf-8")
-    print("TUDO.md na área de trabalho")
-elif COFRE.exists():
+if "--html" in sys.argv and COFRE.exists():
     # o Importer do Obsidian recusa nota gigante (maxValueLength): um HTML por documento, nas mesmas pastas
     import markdown, shutil  # pip install markdown
     pasta = COFRE / "TUDO-html"

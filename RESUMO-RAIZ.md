@@ -17,7 +17,7 @@
 - Público: 25 a 50 anos, quem constrói com pedreiro, por etapas (`CLAUDE.md`, `ESTRATEGIA.md`).
 <!-- /essencial -->
 
-## Os 12 documentos
+## Os 13 documentos
 
 ### [X1-Plantas: instruções para toda sessão do Claude Code](CLAUDE.md)
 
@@ -41,7 +41,7 @@ Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combina
 
 Seções: Linha do tempo dos pedidos.
 
-Tamanho: 9448 palavras.
+Tamanho: 9487 palavras.
 
 ### [Contexto do projeto: tudo o que o dono pediu, e o que cada pedido quer dizer](CONTEXTO.md)
 
@@ -73,13 +73,21 @@ O Claude Code carrega este arquivo sozinho quando trabalha aqui. As regras gerai
 
 Tamanho: 166 palavras.
 
+### [Paydon Codes: comece aqui](INICIO.md)
+
+Página de entrada do cofre do Obsidian. As pastas que só têm programa ficam escondidas na lista de arquivos (continuam no disco). Quem lê: o dono.
+
+Seções: Para abrir agora; O e-book; O projeto inteiro.
+
+Tamanho: 142 palavras.
+
 ### [Mapa do sistema: como uma parte alimenta a outra](MAPA-DO-SISTEMA.md)
 
 Em 22/11/2026 os vídeos, clipes e renders antigos foram apagados para refazer do zero (ficam no histórico do git); as pastas de saída abaixo voltam a encher quando os programas rodarem. Uma página para ver o projeto como um sistema: a planta entra, vira dados, e dos dados saem o PDF, o 3D, as…
 
 Seções: 1. A planta: de onde tudo sai; 2. O e-book; 3. O 3D e as imagens; 4. O vídeo; 5. A conferência e a organização; 6. As pessoas e as regras em volta.
 
-Tamanho: 1303 palavras.
+Tamanho: 1338 palavras.
 
 ### [Orçamento: limite semanal do Claude e créditos do OpenArt](ORCAMENTO.md)
 
@@ -95,7 +103,7 @@ Comece por aqui. Este é o centro de controle do projeto: o que estamos construi
 
 Seções: 1. Situação agora; 2. Em que pé está (escrito à mão, 22/11/2026); 3. O negócio em uma frase; 4. A conta que diz se o anúncio paga; 5. Frentes, uma por vez; 6. Esta semana; 7. Números para acompanhar; 8. Decisões tomadas; 9. Decisões pendentes; 10. Riscos e cuidados; 11. Rotina; 12. Quem faz o quê; 13. Mapa do projeto.
 
-Tamanho: 2603 palavras.
+Tamanho: 6936 palavras.
 
 ### [X1-Plantas](README.md)
 
@@ -107,6 +115,6 @@ Tamanho: 157 palavras.
 
 As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
 
-Seções: O essencial; Os 12 documentos.
+Seções: O essencial; Os 13 documentos.
 
-Tamanho: 1309 palavras.
+Tamanho: 1352 palavras.
