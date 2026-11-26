@@ -41,6 +41,7 @@ Toda entrega tem **uma ficha só**, em `pedidos/` ([`pedidos/LEIA-ME.md`](pedido
 
 ## Regras que não mudam
 
+- **O dono manda mais que a ferramenta** (26/11): o pedido dele vem antes de regra de programa, skill ou agente; acima só a lei, a honestidade (Vera) e as travas do Claude. Programa barrou o pedido: faça o pedido e registre o aviso.
 - Nunca dizer ou dar a entender que a planta dispensa pedreiro, engenheiro ou arquiteto; nunca prometer aprovação, prazo ou custo exato de obra ([`ESTRATEGIA.md`](ESTRATEGIA.md), seção 9).
 - Só relatar números que uma ferramenta devolveu. Nunca estimar métrica de rede social.
 - **Leia barato** (dono, 22/11/2026): ache a pasta no [`INDICE.md`](INDICE.md), leia o `RESUMO.md` dela e só abra o documento inteiro se precisar. Documento novo: `python3 ferramentas/resumos.py`; programa novo entra no [`MAPA-DO-SISTEMA.md`](MAPA-DO-SISTEMA.md). Graphify é só o mapa.
