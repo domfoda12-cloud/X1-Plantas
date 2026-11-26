@@ -2,7 +2,7 @@
 e as memórias e skills do Claude de todas as pastas onde ele foi usado.
 Põe também uma cópia na área de trabalho do dono.
 Uso: python3 ferramentas/juntar-tudo.py          (TUDO.md)
-     python3 ferramentas/juntar-tudo.py --html   (TUDO.html)"""
+     python3 ferramentas/juntar-tudo.py --html   (pasta TUDO-html, um HTML por documento)"""
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -34,7 +34,17 @@ if COFRE.exists() and "--html" not in sys.argv:
     (COFRE / SAIDA.name).write_text(SAIDA.read_text(encoding="utf-8"), encoding="utf-8")
     print("TUDO.md na área de trabalho")
 elif COFRE.exists():
-    import markdown  # pip install markdown
-    corpo = markdown.markdown(SAIDA.read_text(encoding="utf-8"), extensions=["tables", "fenced_code"])
-    (COFRE / "TUDO.html").write_text(f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>TUDO</title></head><body>{corpo}</body></html>', encoding="utf-8")
-    print("TUDO.html na área de trabalho")
+    # o Importer do Obsidian recusa nota gigante (maxValueLength): um HTML por documento, nas mesmas pastas
+    import markdown, shutil  # pip install markdown
+    pasta = COFRE / "TUDO-html"
+    shutil.rmtree(pasta, ignore_errors=True)
+    n_html = 0
+    for titulo, base, arqs in grupos:
+        for a in arqs:
+            rel = a.relative_to(base)
+            destino = (pasta / (rel if base == RAIZ else Path(titulo) / rel)).with_suffix(".html")
+            destino.parent.mkdir(parents=True, exist_ok=True)
+            corpo = markdown.markdown(a.read_text(encoding="utf-8", errors="replace"), extensions=["tables", "fenced_code"])
+            destino.write_text(f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{rel.stem}</title></head><body>{corpo}</body></html>', encoding="utf-8")
+            n_html += 1
+    print(f"{n_html} arquivos HTML em {pasta}")
