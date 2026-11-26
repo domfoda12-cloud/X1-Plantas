@@ -70,3 +70,5 @@
 - "Projeto mais a fundo" fica fora: oferecido por quem não tem registro é serviço reservado (Lei 5.194/1966, art. 6º, a). **Pergunta ao dono:** quem faria esse projeto? (a) ninguém por enquanto; (b) um arquiteto ou engenheiro registrado, parceiro, citado com nome e registro; (c) o próprio dono não passa.
 - **Ainda trava a chegada:** a página com `NUMERO-DO-WHATSAPP` e sem endereço.
 - Notas que não travam: `/conversa` logo depois do `/naocabe` soa estranho (Caio decide); `/semlote` ficaria melhor com "8 m de frente por 13 m de fundo"; as linhas 57-58 da skill (R$ 47 x 67, "Pix devolvido inteiro") ainda sem a marca "antigo".
+
+> **Anúncio de 27/11:** lido pela Vera em 26/11: `veto-anuncio-27-11-2026-11-26.md` (Direct C e SAIR incluídos).
