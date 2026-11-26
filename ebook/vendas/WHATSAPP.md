@@ -2,7 +2,7 @@
 
 ## Funil de 27/11: use só isto
 
-> **O funil (dono, 26/11):** Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (checklist de 13 fases e 64 itens, 29 perguntas ao engenheiro; vão pela Kiwify, prompt 63, e **amanhã não se vendem**) → a conversa marcada com o dono, **de graça**. Quem fala no WhatsApp é o dono, sem a voz do Lote. **Ainda não passou pela Vera.**
+> **O funil (dono, 26/11):** Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (checklist de 13 fases e 64 itens, 29 perguntas ao engenheiro; vão pela Kiwify, prompt 63, e **amanhã não se vendem**) → a conversa marcada com o dono, **de graça**. Quem fala no WhatsApp é o dono, sem a voz do Lote. **A Vera leu em 26/11 (8 SIM, 2 SIM SE aplicados; veto-vitrine-casas-2026-11-26.md, seção "Atalhos de 27/11").**
 >
 > **Os textos prontos para colar estão num lugar só:** [`RESPOSTAS-RAPIDAS.md`](RESPOSTAS-RAPIDAS.md), seção "Funil de 27/11: use só isto". Aqui fica só a ordem, para não haver duas versões do mesmo texto.
 

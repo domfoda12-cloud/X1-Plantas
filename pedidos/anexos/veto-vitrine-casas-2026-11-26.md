@@ -59,3 +59,14 @@
 
 **Não conferido por ela:** os PDFs em si (só os PNG); a origem e a licença das 4 fotos; a landing depois da rota A; a página no celular; o `bonus.pdf` por dentro.
 
+
+## Atalhos de 27/11 (WhatsApp), lidos em 26/11, noite
+
+**Vera: 8 SIM e 2 SIM SE, nenhum NÃO** (topo de `ebook/vendas/RESPOSTAS-RAPIDAS.md` e `WHATSAPP.md`, linhas 59 a 66 da skill `oferta-e-whatsapp`). Fecha a pendência 2 deste veto.
+- **SIM SE `/custo`:** "com a planta na mão." → "com o projeto do seu arquiteto ou engenheiro na mão." (a planta de referência não vai direto ao construtor). **Aplicado** (também no `/custo` antigo).
+- **SIM SE `/embreve`, resposta sobre o valor:** "..., e eu te aviso aqui." → "... Se você quiser, eu te aviso aqui." (só recebe aviso quem pediu). **Aplicado.**
+- **Sugestão, não trava:** "Ela serve para" → "A conversa serve para". **Aplicado.**
+- "Eu não sou arquiteto nem engenheiro", em primeira pessoa: SIM, enquanto quem envia for o dono.
+- "Projeto mais a fundo" fica fora: oferecido por quem não tem registro é serviço reservado (Lei 5.194/1966, art. 6º, a). **Pergunta ao dono:** quem faria esse projeto? (a) ninguém por enquanto; (b) um arquiteto ou engenheiro registrado, parceiro, citado com nome e registro; (c) o próprio dono não passa.
+- **Ainda trava a chegada:** a página com `NUMERO-DO-WHATSAPP` e sem endereço.
+- Notas que não travam: `/conversa` logo depois do `/naocabe` soa estranho (Caio decide); `/semlote` ficaria melhor com "8 m de frente por 13 m de fundo"; as linhas 57-58 da skill (R$ 47 x 67, "Pix devolvido inteiro") ainda sem a marca "antigo".

@@ -129,3 +129,5 @@ Falas:
 Vera → Caio: os 4 consertos passaram e as 22 mensagens novas também. O que pegou foi velho: o `/naocabe` e o `/pensar` dizem "A planta grátis fica com você" a quem veio do anúncio e não recebeu nada. A 2.9 precisa dessa regra.
 Vera → Paydon: a calculadora ainda manda "desenhada no lote" logo depois de "No seu lote de...". Troque para "no lote mínimo dela", ou o sócio usa só o `/cabe` e o `/cabe1` até lá. Grave este parecer como "Reconferência" no `veto-funil-textos-2026-11-26.md`.
 Vera → Rui: na simulação, o `/pensar` da Kelly traz a mesma frase da planta grátis. Vale olhar de que anúncio ela veio.
+
+> **26/11, noite:** os atalhos de 27/11 foram lidos pela Vera: ver `veto-vitrine-casas-2026-11-26.md`, seção "Atalhos de 27/11".

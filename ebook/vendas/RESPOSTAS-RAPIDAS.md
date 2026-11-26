@@ -2,7 +2,7 @@
 
 ## Funil de 27/11: use só isto
 
-> **O funil (dono, 26/11):** Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (vão pela Kiwify, prompt 63; **amanhã não se vendem**, e a página mostra a parte paga sem botão de compra) → a conversa marcada com o dono, **de graça**. Quem fala no WhatsApp é o dono, sem a voz do Lote. Escrito pelo Redator em 26/11/2026, a partir do rascunho `pedidos/anexos/textos-funil-novo-2026-11-26.md`, seção 3. **Ainda não passou pela Vera.**
+> **O funil (dono, 26/11):** Instagram (PLANTA) → página das casas (`vitrine-casas.html`) → de graça, o guia e as 3 casas (Casa Compacta, Casa Fita, Casa Família Compacta), abertos na página → as ferramentas da obra (vão pela Kiwify, prompt 63; **amanhã não se vendem**, e a página mostra a parte paga sem botão de compra) → a conversa marcada com o dono, **de graça**. Quem fala no WhatsApp é o dono, sem a voz do Lote. Escrito pelo Redator em 26/11/2026, a partir do rascunho `pedidos/anexos/textos-funil-novo-2026-11-26.md`, seção 3. **A Vera leu em 26/11 (8 SIM, 2 SIM SE aplicados; veto-vitrine-casas-2026-11-26.md, seção "Atalhos de 27/11").**
 >
 > **Regras de 27/11:** nada se vende: não mande chave Pix, valor, dados de quem vende nem link de pagamento. Não ofereça projeto (o dono não é arquiteto nem engenheiro). Não diga data para as ferramentas saírem. Todo "cabe" com "com os recuos de referência"; todo resultado sobre o lote da pessoa com "O recuo da sua cidade, a prefeitura confirma." Nenhuma mensagem sai com colchete.
 >
@@ -73,7 +73,7 @@ Quer marcar uma conversa, de graça, para listar o que você quer na casa e leva
 ```text
 Oi, [nome]! Aqui é [seu nome]. Vamos marcar, e é de graça.
 
-Ela serve para escolher a planta que chega mais perto e listar o que você quer mudar, para levar ao seu arquiteto ou engenheiro.
+A conversa serve para escolher a planta que chega mais perto e listar o que você quer mudar, para levar ao seu arquiteto ou engenheiro.
 
 Eu não sou arquiteto nem engenheiro: a conversa não é projeto e não muda a planta. Quem desenha a mudança e assina é o profissional habilitado.
 
@@ -101,12 +101,12 @@ O guia e as 3 casas estão de graça na página: [link da página]
 Quer que eu te avise aqui quando abrir a venda?
 ```
 
-> **Quando usar:** sem valor, chave, Pix ou dados de quem vende (rota A da Vera: a página também não mostra preço). Se perguntarem o valor: "O valor vem junto quando abrir a venda, e eu te aviso aqui." Não diga dia, "em breve" nem "nos próximos dias": a data depende de a Kiwify liberar o produto (até 5 dias depois de criado, achado da Ana), e o dono não prometeu nenhuma. Quem disser sim: marque com uma etiqueta no WhatsApp Business e, quando sair, mande **uma** mensagem a cada um, nunca lista de transmissão nem grupo (LGPD); quem pedir para sair, sai.
+> **Quando usar:** sem valor, chave, Pix ou dados de quem vende (rota A da Vera: a página também não mostra preço). Se perguntarem o valor: "O valor vem junto quando abrir a venda. Se você quiser, eu te aviso aqui." Não diga dia, "em breve" nem "nos próximos dias": a data depende de a Kiwify liberar o produto (até 5 dias depois de criado, achado da Ana), e o dono não prometeu nenhuma. Quem disser sim: marque com uma etiqueta no WhatsApp Business e, quando sair, mande **uma** mensagem a cada um, nunca lista de transmissão nem grupo (LGPD); quem pedir para sair, sai.
 
 ### `/custo` (27/11)
 
 ```text
-Essa todo mundo pergunta, [nome]. Valor exato e prazo de obra eu não consigo te dar: dependem da sua região, dos materiais, do construtor e da prefeitura. Quem te passa o orçamento é um construtor da sua cidade, com a planta na mão.
+Essa todo mundo pergunta, [nome]. Valor exato e prazo de obra eu não consigo te dar: dependem da sua região, dos materiais, do construtor e da prefeitura. Quem te passa o orçamento é um construtor da sua cidade, com o projeto do seu arquiteto ou engenheiro na mão.
 
 Com a casa escolhida e as medidas, você já chega nele sabendo o que pedir.
 
@@ -389,7 +389,7 @@ Quantas pessoas vão morar na casa? Te digo qual das 3 combina mais.
 ### `/custo`
 
 ```text
-Essa todo mundo pergunta, [nome]. Valor exato e prazo de obra eu não consigo te dar: dependem da sua região, dos materiais, do construtor e da prefeitura. Quem te passa o orçamento é um construtor da sua cidade, com a planta na mão.
+Essa todo mundo pergunta, [nome]. Valor exato e prazo de obra eu não consigo te dar: dependem da sua região, dos materiais, do construtor e da prefeitura. Quem te passa o orçamento é um construtor da sua cidade, com o projeto do seu arquiteto ou engenheiro na mão.
 
 Com a casa escolhida e as medidas, você já chega nele sabendo o que pedir.
 
