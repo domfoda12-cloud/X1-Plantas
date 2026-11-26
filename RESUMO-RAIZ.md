@@ -67,6 +67,12 @@ Seções: 1. Em cinco linhas; 2. O que os dados dizem; 3. Quem compra: três per
 
 Tamanho: 2745 palavras.
 
+### [Ferramentas: regras desta pasta](ferramentas/CLAUDE.md)
+
+O Claude Code carrega este arquivo sozinho quando trabalha aqui. As regras gerais estão no `CLAUDE.md` da raiz.
+
+Tamanho: 166 palavras.
+
 ### [Mapa do sistema: como uma parte alimenta a outra](MAPA-DO-SISTEMA.md)
 
 Em 22/11/2026 os vídeos, clipes e renders antigos foram apagados para refazer do zero (ficam no histórico do git); as pastas de saída abaixo voltam a encher quando os programas rodarem. Uma página para ver o projeto como um sistema: a planta entra, vira dados, e dos dados saem o PDF, o 3D, as…
@@ -104,9 +110,3 @@ As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro;
 Seções: O essencial; Os 12 documentos.
 
 Tamanho: 1309 palavras.
-
-### [Ferramentas: regras desta pasta](ferramentas/CLAUDE.md)
-
-O Claude Code carrega este arquivo sozinho quando trabalha aqui. As regras gerais estão no `CLAUDE.md` da raiz.
-
-Tamanho: 166 palavras.

@@ -1,0 +1,15 @@
+/* Cofre Paydon Codes: esconde da lista de arquivos as pastas que são só programa.
+   Continuam no disco e no git; para ver de novo, desligue este trecho em
+   Configurações > Aparência > Trechos de CSS. */
+.nav-folder:has(> .nav-folder-title[data-path="ferramentas"]),
+.nav-folder:has(> .nav-folder-title[data-path="video/src"]),
+.nav-folder:has(> .nav-folder-title[data-path="ebook/gerador"]),
+.nav-folder:has(> .nav-folder-title[data-path="ebook/plantas/dados"]),
+.nav-folder:has(> .nav-folder-title[data-path="ebook/visual/identidade/fonte"]),
+.nav-folder:has(> .nav-folder-title[data-path="pesquisas/instagram-ia/prototipo"]),
+.nav-folder:has(> .nav-folder-title[data-path="pedidos/fluxos/rodadas"]),
+.nav-folder:has(> .nav-folder-title[data-path="pedidos/entrada"]),
+.nav-folder:has(> .nav-folder-title[data-path="_lixeira"]),
+.nav-folder:has(> .nav-folder-title[data-path="__pycache__"]) {
+  display: none;
+}

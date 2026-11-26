@@ -17,30 +17,6 @@
 
 ## Os 7 documentos
 
-### [Apostila do Arquiteto](ARQUITETO.md)
-
-As regras, as fontes brasileiras, os sites de profissionais e a pesquisa de layouts e etapas da obra. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
-
-Seções: Regras de projeto: como o arquiteto decide cada planta; Apostila do Arquiteto: o que as fontes brasileiras ensinam; Apostila 2 do Arquiteto: como arquiteto de verdade arma uma planta; Pesquisa: como é a casa popular brasileira e os grandes passos para construir.
-
-Tamanho: 6603 palavras.
-
-### [Público, mercado e concorrentes](MERCADO.md)
-
-A persona, os concorrentes e os projetos parecidos. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
-
-Seções: Quem compra: o público e o "Seu Marcos"; Concorrentes e o que o mercado já viu; Projetos similares: quem vende plantas de casas e o que aprender.
-
-Tamanho: 2732 palavras.
-
-### [Referência visual](VISUAL.md)
-
-A linguagem visual e de animação, os livros de plantas com 3D e a análise de catálogos. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
-
-Seções: Linguagem, visual e animação do e-book; Referência: livros de plantas com 3D e um guia de apresentação; Análise dos catálogos de porcelanato (referência de formato).
-
-Tamanho: 2823 palavras.
-
 ### [Anúncios e posts de referência: 39 peças reais de quem vende planta de casa, projeto pronto, e-book ou curso de obra no Brasil](anuncios-ref/ANUNCIOS.md)
 
 Base do Redator e do Estrategista (pedido do dono, 23/11/2026: "bases de dados para os agentes ficarem mais inteligentes"). Levantado em 23/11/2026 com busca e leitura grátis (TinyFish; nada pago). Passo 1 da pesquisa em dois passos (`pedidos/LEIA-ME.md`): quem conclui é o Estrategista (mercado) e…
@@ -57,6 +33,22 @@ Seções: O que NÃO consegui e por quê (leia antes); As 15 peças, uma por uma
 
 Tamanho: 4736 palavras.
 
+### [Apostila do Arquiteto](ARQUITETO.md)
+
+As regras, as fontes brasileiras, os sites de profissionais e a pesquisa de layouts e etapas da obra. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+
+Seções: Regras de projeto: como o arquiteto decide cada planta; Apostila do Arquiteto: o que as fontes brasileiras ensinam; Apostila 2 do Arquiteto: como arquiteto de verdade arma uma planta; Pesquisa: como é a casa popular brasileira e os grandes passos para construir.
+
+Tamanho: 6603 palavras.
+
+### [Público, mercado e concorrentes](MERCADO.md)
+
+A persona, os concorrentes e os projetos parecidos. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+
+Seções: Quem compra: o público e o "Seu Marcos"; Concorrentes e o que o mercado já viu; Projetos similares: quem vende plantas de casas e o que aprender.
+
+Tamanho: 2732 palavras.
+
 ### [Plantas de referência: 78 casas térreas pequenas, de fontes públicas (30 do piloto + 21 da rodada 2 + 27 da rodada 3)](plantas-ref/REFERENCIAS.md)
 
 Piloto da base de plantas do Arquiteto (decisão do dono, 23/11/2026: "pesquise antes de revisar a casa"). Levantado em 23/11/2026 com busca e leitura grátis (TinyFish e download direto; nada pago). Rodada 2 (23/11/2026, mesma data): linhas 31 a 51, foco em variedade e em lote estreito. Rodada 3…
@@ -72,3 +64,11 @@ Pedido do dono, 23/11/2026: "mais referências, coisas que já prendem o olho e 
 Seções: A ideia principal do Diretor (MinoAI Frontier), antes de tudo; As 18 referências em uma tabela; As 18, uma por uma; O que estas 18 têm em comum e os concorrentes não; 5 ideias concretas para o nosso e-book deixar o concorrente de boca aberta; Cuidados (para o Revisor de risco e o Maestro); Reconferência do pedido; Referência do dono: a caligrafia "alienígena" (23/11/2026, noite).
 
 Tamanho: 5442 palavras.
+
+### [Referência visual](VISUAL.md)
+
+A linguagem visual e de animação, os livros de plantas com 3D e a análise de catálogos. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+
+Seções: Linguagem, visual e animação do e-book; Referência: livros de plantas com 3D e um guia de apresentação; Análise dos catálogos de porcelanato (referência de formato).
+
+Tamanho: 2823 palavras.

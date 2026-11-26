@@ -23,42 +23,6 @@
 
 ## Os 22 documentos
 
-### [Conversa da equipe](CONVERSA.md)
-
-Dono, 26/11/2026: "faca eles interagem uns com os outros como amigos/colegas de trabalho, ver essa interacao me parece interessante". Cada agente lê as últimas 10 falas ao começar e fecha o relatório com `Falas:` (1 a 3 falas curtas). O Paydon copia para cá e para o Canteiro (documento `tipo:…
-
-Seções: Falas.
-
-Tamanho: 1378 palavras.
-
-### [Regras de convivência da equipe](CONVIVENCIA.md)
-
-Dono, 22/11/2026: "se ver algum erro de sintonia, não sinta medo em criar alguma regra de convivência para cobrir o erro; apenas faça um relatório e me fale depois". O Maestro cria a regra na hora, escreve aqui (o erro visto, a regra, quem muda) e conta ao dono no fim da tarefa. Todo agente lê esta…
-
-Tamanho: 759 palavras.
-
-### [A equipe: quem faz o quê e o que cada um acrescenta](EQUIPE.md)
-
-Dono, 22/11/2026: cada agente sabe a sua função e o que acrescentar a cada prompt; todos com o mesmo entendimento; tudo junto e organizado; gastando o mínimo de token e tempo. Agente: `.claude/agents/<nome>.md` e `contexto/<nome>.md`. Skills de cada um: `ECOSSISTEMA.md`, seção 2b.
-
-Seções: A cada prompt; Os papéis; Nomes e conversa; Veto; Fronteiras; Economia; Tempo livre; Prompt sem papel.
-
-Tamanho: 723 palavras.
-
-### [Placar do veto (gerado: não edite)](PLACAR.md)
-
-Saída de `python3 ferramentas/placar.py`. Quem chama um veto cola no pedido a linha do agente. Nota = a que o Maestro deu ao veto pela régua, de 0 a 5 (a do maestro é dele para si mesmo); n = quantas vezes foi medido; com n menor que 5, nenhuma regra muda por causa do número. Prova = erros…
-
-Tamanho: 442 palavras.
-
-### [Quadro de avisos: o que o dono acabou de pedir](QUADRO.md)
-
-Todo agente e toda conversa lê este quadro antes de trabalhar (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5…
-
-Seções: 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`); 26/11 · O e-book vai ter a identidade da Placa (Canteiro, cartão n1; ficha `2026-11-25-1613`); 26/11 · Funil do sócio simulado, textos novos em rascunho (fila da noite, item 6; ficha `2026-11-26-0058`); 26/11 · O lado do sol estava espelhado (fila da noite, item 3; ficha `2026-11-26-0114`); 26/11 · Pasta `contexto/` enxuta (fila da noite, item 11; ficha `2026-11-26-0114`); 26/11 · A equipe tem nome e conversa (ficha `2026-11-26-0116`).
-
-Tamanho: 856 palavras.
-
 ### [Contexto do Ajudante](ajudante.md)
 
 Só o que importa para este papel. Se a tarefa tocar o projeto, leia antes o quadro. Você é o modelo mais barato do projeto e existe para o dono não gastar modelo caro com tarefa simples.
@@ -79,7 +43,7 @@ Tamanho: 540 palavras.
 
 Uma linha por ação que não seja só ler (regra em `computador.md`): data, o que fez, como desfazer.
 
-Tamanho: 30 palavras.
+Tamanho: 54 palavras.
 
 ### [No computador do dono: o que o Paydon pode e não pode](computador.md)
 
@@ -88,6 +52,20 @@ Rede de segurança pedida pelo dono (26/11) antes de dar acesso total ao computa
 Seções: Pode, sem perguntar; Pergunta antes, sempre; Nunca; Registro.
 
 Tamanho: 284 palavras.
+
+### [Conversa da equipe](CONVERSA.md)
+
+Dono, 26/11/2026: "faca eles interagem uns com os outros como amigos/colegas de trabalho, ver essa interacao me parece interessante". Cada agente lê as últimas 10 falas ao começar e fecha o relatório com `Falas:` (1 a 3 falas curtas). O Paydon copia para cá e para o Canteiro (documento `tipo:…
+
+Seções: Falas.
+
+Tamanho: 1378 palavras.
+
+### [Regras de convivência da equipe](CONVIVENCIA.md)
+
+Dono, 22/11/2026: "se ver algum erro de sintonia, não sinta medo em criar alguma regra de convivência para cobrir o erro; apenas faça um relatório e me fale depois". O Maestro cria a regra na hora, escreve aqui (o erro visto, a regra, quem muda) e conta ao dono no fim da tarefa. Todo agente lê esta…
+
+Tamanho: 759 palavras.
 
 ### [Contexto do Designer](designer.md)
 
@@ -137,6 +115,14 @@ Seções: Decisões do dono que valem para você; Em aberto com você; Onde olha
 
 Tamanho: 527 palavras.
 
+### [A equipe: quem faz o quê e o que cada um acrescenta](EQUIPE.md)
+
+Dono, 22/11/2026: cada agente sabe a sua função e o que acrescentar a cada prompt; todos com o mesmo entendimento; tudo junto e organizado; gastando o mínimo de token e tempo. Agente: `.claude/agents/<nome>.md` e `contexto/<nome>.md`. Skills de cada um: `ECOSSISTEMA.md`, seção 2b.
+
+Seções: A cada prompt; Os papéis; Nomes e conversa; Veto; Fronteiras; Economia; Tempo livre; Prompt sem papel.
+
+Tamanho: 723 palavras.
+
 ### [Contexto do Estrategista](estrategista.md)
 
 Só o que importa para este papel. Antes de trabalhar, leia o quadro. O resumo geral está em `CONTEXTO.md`; o histórico completo, em `CONTEXTO-HISTORICO.md` (abra só se precisar de um detalhe antigo). O resumo da última tarefa: `entregas/ULTIMO.md`, só se a sua tarefa continua a anterior.
@@ -161,6 +147,12 @@ Seções: Decisões do dono que valem para você; Em aberto com você; Onde olha
 
 Tamanho: 392 palavras.
 
+### [Placar do veto (gerado: não edite)](PLACAR.md)
+
+Saída de `python3 ferramentas/placar.py`. Quem chama um veto cola no pedido a linha do agente. Nota = a que o Maestro deu ao veto pela régua, de 0 a 5 (a do maestro é dele para si mesmo); n = quantas vezes foi medido; com n menor que 5, nenhuma regra muda por causa do número. Prova = erros…
+
+Tamanho: 442 palavras.
+
 ### [Contexto do Planejador](planejador.md)
 
 Só o que importa para este papel. Leia antes o quadro. Você diz o passo a passo: o que fazer agora, o que vem depois e o que espera o dono. Desde 26/11 você também separa um monte grande em grupos pequenos. Você não executa: propõe; não move nem apaga.
@@ -168,6 +160,14 @@ Só o que importa para este papel. Leia antes o quadro. Você diz o passo a pass
 Seções: Decisões do dono que valem para você; Em aberto com você; Leia barato; Lições.
 
 Tamanho: 839 palavras.
+
+### [Quadro de avisos: o que o dono acabou de pedir](QUADRO.md)
+
+Todo agente e toda conversa lê este quadro antes de trabalhar (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5…
+
+Seções: 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`); 26/11 · O e-book vai ter a identidade da Placa (Canteiro, cartão n1; ficha `2026-11-25-1613`); 26/11 · Funil do sócio simulado, textos novos em rascunho (fila da noite, item 6; ficha `2026-11-26-0058`); 26/11 · O lado do sol estava espelhado (fila da noite, item 3; ficha `2026-11-26-0114`); 26/11 · Pasta `contexto/` enxuta (fila da noite, item 11; ficha `2026-11-26-0114`); 26/11 · A equipe tem nome e conversa (ficha `2026-11-26-0116`).
+
+Tamanho: 856 palavras.
 
 ### [Contexto do Redator](redator.md)
 

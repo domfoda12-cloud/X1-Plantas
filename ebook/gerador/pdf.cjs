@@ -3,7 +3,14 @@
 // Com previa-dir, também salva um PNG de cada página (para revisão).
 // Se o Playwright não estiver na pasta, rode com NODE_PATH=$(npm root -g).
 const path = require('path');
-const { chromium } = require('playwright');
+// Sem NODE_PATH, procura o Playwright também na pasta global do npm (Windows incluído)
+function acharPlaywright() {
+  try { return require('playwright'); } catch (e) {
+    const raiz = require('child_process').execSync('npm root -g', { encoding: 'utf8', shell: true }).trim();
+    return require(require.resolve('playwright', { paths: [raiz] }));
+  }
+}
+const { chromium } = acharPlaywright();
 
 (async () => {
   const [entrada, saida, previa] = process.argv.slice(2);

@@ -7,3 +7,9 @@ pedidos/entrada/
 pessoal/
 *.local.md
 *.local.yaml
+
+# Obsidian (cofre "Paydon Codes"): só a configuração vai ao git; janela aberta e cache ficam no computador
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/
+node_modules/

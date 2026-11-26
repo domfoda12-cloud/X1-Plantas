@@ -1,0 +1,19 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": false,
+  "promptDelete": true,
+  "trashOption": "local",
+  "userIgnoreFilters": [
+    "ferramentas/",
+    "video/src/",
+    "ebook/gerador/",
+    "ebook/plantas/dados/",
+    "ebook/visual/identidade/fonte/",
+    "pesquisas/instagram-ia/prototipo/",
+    "pedidos/fluxos/rodadas/",
+    "pedidos/entrada/",
+    "__pycache__/"
+  ]
+}

@@ -16,6 +16,14 @@
 
 ## Os 3 documentos
 
+### [Atributos que vendem](atributos-que-vendem.md)
+
+Banco do Redator. Persona: `../referencias/MERCADO.md`. Números das plantas: `../plantas/PLANTAS.md`. Toda peça passa pelo Revisor de risco. Nota de 1 a 5: D = desejo (o Marcos quer?), P = prova (temos o número?), E = exclusividade (o concorrente diz isso?). Use primeiro os de soma mais alta. As…
+
+Seções: 1. Atributos do produto (o e-book); 2. Atributos que aparecem nas plantas (use a ficha da casa); 3. Atributos proibidos (o Revisor veta); 4. Combinações campeãs para testar primeiro; 5. O que os testes ensinaram.
+
+Tamanho: 1147 palavras.
+
 ### [Respostas rápidas do WhatsApp Business](RESPOSTAS-RAPIDAS.md)
 
 Pacote pronto para colar no celular do negócio. Parte da pasta de venda (`WHATSAPP.md`: sequência, objeções e perguntas completas). Escrito pelo Redator em 23/11/2026 a partir das decisões do dono de 23/11. Revisor de risco: SIM SE em 23/11 (noite); as condições foram aplicadas (dados do vendedor e…
@@ -31,11 +39,3 @@ Tudo o que o parceiro usa na conversa com o comprador. Juntado em 22/11/2026 (fi
 Seções: Sequência de mensagens no WhatsApp; Respostas para objeções comuns; Perguntas frequentes dos compradores; Planta grátis: o que a pessoa recebe depois do comentário "PLANTA".
 
 Tamanho: 3707 palavras.
-
-### [Atributos que vendem](atributos-que-vendem.md)
-
-Banco do Redator. Persona: `../referencias/MERCADO.md`. Números das plantas: `../plantas/PLANTAS.md`. Toda peça passa pelo Revisor de risco. Nota de 1 a 5: D = desejo (o Marcos quer?), P = prova (temos o número?), E = exclusividade (o concorrente diz isso?). Use primeiro os de soma mais alta. As…
-
-Seções: 1. Atributos do produto (o e-book); 2. Atributos que aparecem nas plantas (use a ficha da casa); 3. Atributos proibidos (o Revisor veta); 4. Combinações campeãs para testar primeiro; 5. O que os testes ensinaram.
-
-Tamanho: 1147 palavras.

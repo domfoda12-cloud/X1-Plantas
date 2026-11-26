@@ -44,10 +44,13 @@ for f in sorted(RAIZ.rglob("*.py")):
         print(f"[ERRO] sintaxe {f.relative_to(RAIZ)}: linha {e.lineno}: {e.msg}")
 print("[OK ] sintaxe dos .py" if not falhas else "")
 
+# Node 22 em diante reconhece módulo sozinho; o 26 nem aceita mais a opção antiga
+_v = subprocess.run(["node", "--version"], capture_output=True, text=True).stdout.strip().lstrip("v").split(".")[0]
+NODE_DETECTA_MODULO = _v.isdigit() and int(_v) >= 22
 for f in sorted(list(RAIZ.rglob("*.cjs")) + list((RAIZ / "video" / "src").rglob("*.js"))):
     if any(p in f.parts for p in ignorar):
         continue
-    cmd = ["node", "--check", str(f)] if f.suffix == ".cjs" else ["node", "--experimental-default-type=module", "--check", str(f)]
+    cmd = ["node", "--check", str(f)] if f.suffix == ".cjs" or NODE_DETECTA_MODULO else ["node", "--experimental-default-type=module", "--check", str(f)]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
         falhas.append(str(f.relative_to(RAIZ)))

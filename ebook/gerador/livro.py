@@ -38,6 +38,7 @@ import html
 import json
 import os
 import re
+import shutil as _shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -2904,10 +2905,11 @@ def gerar(previa=None, duas_partes=False, placa_modo=False):
     arq = SAIDA / "ebook.html"
     arq.write_text(doc, encoding="utf-8")
     env = dict(os.environ)
-    try:
-        env["NODE_PATH"] = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True).stdout.strip()
-    except FileNotFoundError:
-        pass
+    npm = _shutil.which("npm")  # no Windows o npm é npm.cmd: o which acha, o nome solto não
+    if npm:
+        raiz_npm = subprocess.run([npm, "root", "-g"], capture_output=True, text=True).stdout.strip()
+        if raiz_npm:
+            env["NODE_PATH"] = raiz_npm
     cmd = ["node", str(AQUI / "pdf.cjs"), str(arq), str(SAIDA / "ebook.pdf")] + ([str(previa)] if previa else [])
     r = subprocess.run(cmd, env=env, capture_output=True, text=True)
     print(r.stdout.strip(), r.stderr.strip())

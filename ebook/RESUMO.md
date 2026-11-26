@@ -16,6 +16,14 @@
 
 ## Os 5 documentos
 
+### [Catálogo de plantas do e-book](catalogo.md)
+
+Parte da pasta E-book. Guia da frente: `EBOOK.md`. Painel geral: `../PAINEL.md`. Proposta de variação: 35 plantas em 5 categorias, para cobrir os terrenos, famílias e usos mais comuns. 24 já estão no PDF; as outras 11 são ideia. Nas 24, área, quartos, banheiros e lote são os do validador…
+
+Seções: Resumo; C. Compactas: primeira casa, orçamento curto; E. Terreno estreito: frente de 5 a 8 m; F. Família: 3 ou 4 quartos; S. Especiais: um uso ou terreno específico; O. Sobrados: dois pavimentos; Casas que crescem; O que vem em cada planta do e-book (hoje).
+
+Tamanho: 2016 palavras.
+
 ### [E-book: regras desta pasta](CLAUDE.md)
 
 O Claude Code carrega este arquivo sozinho quando trabalha aqui. As regras gerais estão no `CLAUDE.md` da raiz.
@@ -29,14 +37,6 @@ Parte do projeto X1-Plantas. Painel geral: `../PAINEL.md`. Esta pasta é o produ
 Seções: Nesta pasta; 1. O produto; 2. O PDF, página por página; 3. As duas páginas de cada casa; 4. Como uma casa entra no e-book; 5. Lançamentos e decisões; 6. Funil de vendas; 7. Cuidados; 8. O que falta.
 
 Tamanho: 1552 palavras.
-
-### [Catálogo de plantas do e-book](catalogo.md)
-
-Parte da pasta E-book. Guia da frente: `EBOOK.md`. Painel geral: `../PAINEL.md`. Proposta de variação: 35 plantas em 5 categorias, para cobrir os terrenos, famílias e usos mais comuns. 24 já estão no PDF; as outras 11 são ideia. Nas 24, área, quartos, banheiros e lote são os do validador…
-
-Seções: Resumo; C. Compactas: primeira casa, orçamento curto; E. Terreno estreito: frente de 5 a 8 m; F. Família: 3 ou 4 quartos; S. Especiais: um uso ou terreno específico; O. Sobrados: dois pavimentos; Casas que crescem; O que vem em cada planta do e-book (hoje).
-
-Tamanho: 2016 palavras.
 
 ### [Lista de conserto: as 24 casas contra as plantas de referência](plantas/CONSERTOS.md)
 

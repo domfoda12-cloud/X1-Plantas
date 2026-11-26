@@ -33,29 +33,13 @@ O Claude Code carrega este arquivo sozinho quando trabalha aqui. As regras gerai
 
 Tamanho: 377 palavras.
 
-### [Vídeo principal da E07 e roteiro de lançamento](PRINCIPAL-E07.md)
+### [Pacote para a edição da MinoAI Frontier: anúncio do e-book (E07)](principal-e07/kit-minoai/LEIA-ME.md)
 
-O plano do vídeo principal e o roteiro de lançamento. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+E07 na fila do redesenho: o dono chamou de erro os 3 quartos em fila (22/11/2026); os clipes deste pacote mostram a planta antiga e serão refeitos pelo plano novo, `../../ANUNCIO-LOCUCAO.md`. Parte da frente Vídeo. Plano desta versão: `../../PRINCIPAL-E07.md`; plano que vale agora:…
 
-Seções: Plano: vídeo principal "3 quartos em 8 m" (E07), quadro a quadro; Roteiro: vídeo de aquecimento do lançamento ("casas na mala").
+Seções: 1. O que tem aqui (20 MB); 2. Roteiro para gravar (aprovado pelo Revisor de risco); 3. Plano de corte (128 BPM: 1 compasso = 1,875 s); 4. Regras da edição; 5. O que dizer para a MinoAI no PC.
 
-Tamanho: 3061 palavras.
-
-### [Referências de vídeo](REFERENCIAS.md)
-
-A referência de edição favorita do dono (CONDOR) e a oferta e demanda de formatos virais. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
-
-Seções: Referência de edição: CONDOR XIII (Payton Talbott); Referência: como um formato viraliza (oferta e demanda).
-
-Tamanho: 4303 palavras.
-
-### [Vídeo: regras, pedidos do dono e conferência](VIDEO.md)
-
-Tudo o que vale para qualquer vídeo: o guia, as instruções do dono (palavra por palavra, na seção dele) e a lista de revisão. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
-
-Seções: Vídeo: o que existe hoje; Vídeo: tudo o que o dono pediu (não se perde); Checklist de revisão antes de subir o anúncio.
-
-Tamanho: 4465 palavras.
+Tamanho: 1343 palavras.
 
 ### [Prompts do vídeo da E07 (OpenArt)](principal-e07/PROMPTS.md)
 
@@ -65,13 +49,13 @@ Seções: 1. Movimento de câmera da casa (imagem → vídeo); 2. Imagens (Nano 
 
 Tamanho: 1006 palavras.
 
-### [Pacote para a edição da MinoAI Frontier: anúncio do e-book (E07)](principal-e07/kit-minoai/LEIA-ME.md)
+### [Vídeo principal da E07 e roteiro de lançamento](PRINCIPAL-E07.md)
 
-E07 na fila do redesenho: o dono chamou de erro os 3 quartos em fila (22/11/2026); os clipes deste pacote mostram a planta antiga e serão refeitos pelo plano novo, `../../ANUNCIO-LOCUCAO.md`. Parte da frente Vídeo. Plano desta versão: `../../PRINCIPAL-E07.md`; plano que vale agora:…
+O plano do vídeo principal e o roteiro de lançamento. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
 
-Seções: 1. O que tem aqui (20 MB); 2. Roteiro para gravar (aprovado pelo Revisor de risco); 3. Plano de corte (128 BPM: 1 compasso = 1,875 s); 4. Regras da edição; 5. O que dizer para a MinoAI no PC.
+Seções: Plano: vídeo principal "3 quartos em 8 m" (E07), quadro a quadro; Roteiro: vídeo de aquecimento do lançamento ("casas na mala").
 
-Tamanho: 1343 palavras.
+Tamanho: 3061 palavras.
 
 ### [Ganchos visuais: referências que prendem o olho (casa, planta, obra e lote)](referencias/GANCHOS-VISUAIS.md)
 
@@ -88,3 +72,19 @@ O que é: lista de memes brasileiros que o público de 25 a 50 anos reconhece, c
 Seções: A. Com ligação a casa, obra, vizinho, rua ou dinheiro; B. Sem ligação direta, mas muito reconhecidos; C. Reconhecidos, mas evitar em anúncio de família; Nomes de rua (opções para o dono); O que ficou incerto.
 
 Tamanho: 3421 palavras.
+
+### [Referências de vídeo](REFERENCIAS.md)
+
+A referência de edição favorita do dono (CONDOR) e a oferta e demanda de formatos virais. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+
+Seções: Referência de edição: CONDOR XIII (Payton Talbott); Referência: como um formato viraliza (oferta e demanda).
+
+Tamanho: 4303 palavras.
+
+### [Vídeo: regras, pedidos do dono e conferência](VIDEO.md)
+
+Tudo o que vale para qualquer vídeo: o guia, as instruções do dono (palavra por palavra, na seção dele) e a lista de revisão. Juntado em 22/11/2026 (ficha de organizar os arquivos): cada seção é um documento antigo, inteiro.
+
+Seções: Vídeo: o que existe hoje; Vídeo: tudo o que o dono pediu (não se perde); Checklist de revisão antes de subir o anúncio.
+
+Tamanho: 4465 palavras.
