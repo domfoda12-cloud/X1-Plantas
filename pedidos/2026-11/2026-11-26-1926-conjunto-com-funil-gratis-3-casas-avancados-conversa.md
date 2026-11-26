@@ -61,6 +61,13 @@
 55. Make your questions popup in a clearer place
 56. You can tag me to the tab when you send questions
 57. Make a password for the gmail
+58. Can you estimate my time usage on claude?
+59. (janela de pergunta) Pix: Cant we detect the received money and send it as we receive it? / WhatsApp: Decido depois / Organização: Nao entendi a terceira. A primeira é aplicavel mas depende, acho que o mais interessante seria transformar essas 35 em uma forma mais compactada fx (7x5 ou 5x5+10...etc) Porque tenho medo do processo ficar muito lento com essa limitacao, nao sei se na verdade a maneira atual é mais lenta porque a atencao esta divida, fica a seu criterio descobrir, Limite de 3 em andamento, Próximo passo + revisão semanal
+60. 1. Look for free options, and in theory you should be able to handle this no?
+61. You really dont have all information given to you stored properly i dont think
+62. Or you're not pulling all the information when needed, maybe only when prompted. You dont need to read every file, just the one needs to achieve the goal of the prompt
+63. Use a kiwify / I've asked this before but apparently not properly
+64. Every prompt of mine is to be analyzed and the information stored categorically
 
 **O que ele pediu, parte por parte:** 1) Terminar o e-book e ver tudo o que está pronto, página por página, num lugar de um clique. 2) Peças separadas e leves. 3) Outra forma de mostrar as plantas na capa; algo como "A Casa que Sobe". 4) Replanejar cada página para o objetivo: direção clara para construir a casa que quiser, gastando o mínimo e tendo o que precisa, quer e os luxos. 5) O Arquiteto estudar mais, só com fontes humanas. 6) Sem "imagem ilustrativa" no meio da tela do anúncio; foto real em vez de IA, com o efeito certo. 7) Funil: o grátis na frente (a ponta do iceberg), as 3 casas como venda em cima dele, guias avançados pagos e conversa marcada; o pago parece premium. 8) Uma página, como a calculadora, que leva o cliente a entrar em contato e pensar a casa junto. 9) Intenção clara em cada página: o cliente não sabe o que está sendo oferecido. 10) Registrar cada prompt com o que foi rodado. 11) Terminar de ligar o GitKraken e ver por que os prompts e comandos não estão mais rodando no repositório que ele acompanha.
 

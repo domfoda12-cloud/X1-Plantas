@@ -12,7 +12,7 @@
 | 4 | Resposta automática à palavra-chave PLANTA, mandando o link da página | dono liga, **no computador**, a "Comentar para enviar mensagem" do Meta Business Suite (grátis; pede conta comercial ligada a uma Página do Facebook; cadastrar PLANTA, Planta e planta); texto pronto | **falta a Página do Facebook e ligar**. ManyChat grátis vai só até 25 pessoas por mês (pesquisa da Ana, 26/11, fontes secundárias) |
 | 5 | A landing page num link que abre no celular | equipe publica (link privado); dono abre ao público | **espera a Vera** |
 | 6 | Os 4 PDFs grátis (guia + 3 casas) | equipe gera; dono diz "gera" | prévia pronta; **falta o "gera" e a leitura da Vera das 13 págs.** |
-| 7 | As ferramentas de R$ 47 no WhatsApp: resposta pronta, Pix, entrega do PDF | equipe escreve; dono responde e confere o Pix | texto pronto; **falta a Vera e os dados de quem vende**. À noite ninguém responde: a pessoa espera até de manhã |
+| 7 | As ferramentas de R$ 47: **Kiwify** recebe o Pix e entrega sozinha (até 5 dias para liberar o produto; reserva: link do Mercado Pago com o PDF mandado à mão) | equipe escreve; dono responde e confere o Pix | texto pronto; **falta a Vera e os dados de quem vende**. À noite ninguém responde: a pessoa espera até de manhã |
 | 8 | O anúncio ou o post com "comente PLANTA" | dono termina (depois da academia); gasto só com o sim dele | **a fazer** |
 
 ## Se os dados de quem vende não entrarem hoje
@@ -35,4 +35,11 @@ O mínimo que pode rodar à noite, sem enganar ninguém: **só o grátis**. A pa
 - A mesma frase repetida em muitas mensagens pode ser lida como spam: o Caio deixa 2 ou 3 versões da resposta e **uma linha para a pessoa parar de receber** (a política da Meta pede). Falta essa linha nos textos.
 - Não se sabe (sem fonte) se a automação grátis responde comentário feito **no anúncio pago**, nem as regras para conta nova. Por isso o teste acima.
 - Achados no caderno: `pesquisas/ferramentas.md`, `video.md`, `outros.md`.
+
+## Kiwify (dono, 26/11): o que ele faz, em ordem
+
+1. Criar a conta em kiwify.com.br com o CPF e cadastrar a chave Pix no mesmo CPF.
+2. Criar o produto "Ferramentas da obra", R$ 47, garantia de 7 dias, e subir o PDF das ferramentas (o `bonus.pdf`; hoje só existe em prévia, com o selo de rascunho, até o "gera").
+3. Copiar o link de pagamento e mandar à equipe: ele entra no botão "Comprar" da landing, junto com a linha de quem vende (rota B da Vera).
+4. A Kiwify leva **até 5 dias** para liberar o produto. Até lá, a parte paga fica em "em breve".
 

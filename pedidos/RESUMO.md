@@ -153,9 +153,9 @@ Tamanho: 1759 palavras.
 
 Pedido do dono (26/11, ~21h): ir à academia, voltar, terminar o anúncio e "leave a funnel working overnight". Ficha `2026-11-26-1926`. Cada linha diz quem faz. Item com "dono" não anda sem ele. A ordem é a do caminho da pessoa.
 
-Seções: O caminho que tem de funcionar sozinho; Se os dados de quem vende não entrarem hoje; O que não vai rodar à noite (de propósito); Antes de dormir (dono, 5 minutos); O que pode quebrar à noite (pesquisa da Ana, 26/11).
+Seções: O caminho que tem de funcionar sozinho; Se os dados de quem vende não entrarem hoje; O que não vai rodar à noite (de propósito); Antes de dormir (dono, 5 minutos); O que pode quebrar à noite (pesquisa da Ana, 26/11); Kiwify (dono, 26/11): o que ele faz, em ordem.
 
-Tamanho: 596 palavras.
+Tamanho: 722 palavras.
 
 ### [Funil simulado: do anúncio ao Pix, e onde a venda se perde (26/11/2026)](anexos/funil-simulado-2026-11-26.md)
 
@@ -499,7 +499,7 @@ Ficha: `2026-11-26-1926`, com os prompts palavra por palavra. Este arquivo junta
 
 Seções: 1. A direção, em uma tela; 2. Registro: cada prompt, o que foi rodado, onde ficou; 3. Regras novas para toda peça; 4. As peças, página por página; 5. A ordem (uma tarefa por vez); 6. Fotos reais (Pexels; nada foi baixado); 7. Esperando o dono; 8. Para conferir antes de citar (Nilo); 9. Frentes novas que o dono abriu (depois dos primeiros contatos).
 
-Tamanho: 6265 palavras.
+Tamanho: 7144 palavras.
 
 ### [Bom dia: o que a equipe fez nesta noite (26/11)](anexos/resumo-da-manha-2026-11-26.md)
 
@@ -817,9 +817,9 @@ Tamanho: 182 palavras.
 
 O que o dono escreveu na conversa principal do projeto, na ordem e sem correção. Serve para tirar dúvida sobre o que ele realmente pediu: o `CONTEXTO.md` e o `QUADRO.md` são resumos, e resumo perde nuance. Leia o trecho da data que interessa, não o arquivo inteiro. Quem atende um pedido novo…
 
-Seções: 16/11/2026; 18/11/2026; 19/11/2026; 20/11/2026; 21/11/2026; 22/11/2026.
+Seções: 16/11/2026; 18/11/2026; 19/11/2026; 20/11/2026; 21/11/2026; 22/11/2026; 23/11/2026; 24/11/2026; 25/11/2026; 26/11/2026.
 
-Tamanho: 3509 palavras.
+Tamanho: 7667 palavras.
 
 ### [Registro dos resumos de passagem: 20/11 a 24/11/2026](historico/REGISTRO-ate-2026-11-24.md)
 
