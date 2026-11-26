@@ -165,9 +165,9 @@ Tamanho: 615 palavras.
 
 Todo agente e toda conversa lê este quadro antes de trabalhar (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5…
 
-Seções: 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`); 26/11 · Mouse e tela: 3 regras no computador do dono; 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`); 26/11 · Fluxos fixos "ultra max": a equipe trabalha sempre do mesmo jeito e aprende sozinha (ficha `2026-11-26-0721`); 26/11 · O e-book vai ter a identidade da Placa (Canteiro, cartão n1; ficha `2026-11-25-1613`); 26/11 · Funil do sócio simulado, textos novos em rascunho (fila da noite, item 6; ficha `2026-11-26-0058`); 26/11 · O lado do sol estava espelhado (fila da noite, item 3; ficha `2026-11-26-0114`).
+Seções: 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`); 26/11 · Mouse e tela: 3 regras no computador do dono; 26/11 · O sócio saiu; o dono termina o projeto sozinho (ficha `2026-11-26-0926`); 26/11 · Fluxos fixos "ultra max": a equipe trabalha sempre do mesmo jeito e aprende sozinha (ficha `2026-11-26-0721`).
 
-Tamanho: 1289 palavras.
+Tamanho: 952 palavras.
 
 ### [Contexto do Redator](redator.md)
 

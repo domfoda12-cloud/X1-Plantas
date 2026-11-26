@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 106 documentos
+## Os 108 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -405,6 +405,14 @@ Seções: Aplicado no gerador (commits `bf2266c` e `5b025d6`; como desfazer: `gi
 
 Tamanho: 691 palavras.
 
+### [Perguntas de direção (26/11/2026, noite)](anexos/perguntas-de-direcao-2026-11-26.md)
+
+Pedido do dono: "Make me a set of questions about whats unclear or whats needed to have a more clear direction". Ficha `2026-11-26-1926`; plano em `replanejamento-das-paginas-2026-11-26.md`. Ordem: o que mais destrava a venda vem primeiro. Em cada uma, a opção recomendada está marcada. Sem…
+
+Seções: As 3 que mudam tudo; As 6 seguintes; Confirmações rápidas (sim ou não).
+
+Tamanho: 654 palavras.
+
 ### [Falas das placas do Lote Carente: e-book pago e planta grátis (26/11/2026)](anexos/placa-falas-2026-11-26.md)
 
 Pedido do dono (26/11, 06:44, no Canteiro): escolheu a identidade "2 · A Placa" (Direção 2 de `identidade-2026-11-25.md`). Ficha: `2026-11-25-1613`. Pedido do Paydon ao Redator: as falas das placas (até ~8 palavras) e o pé de cada página, 2 opções por placa, a recomendada marcada. Rascunho do…
@@ -468,6 +476,14 @@ Revisor de risco, 24/11/2026 (Opus). Pedido do dono no quadro: "Quero dar uma ol
 Seções: (a) O que a regra de hoje proíbe; (b) O que pode soltar sem risco; (c) O que continua proibido, e por quê; (d) Onde o dono quer a linha (três perguntas, uma por cartão); Conferência; Nota do Maestro.
 
 Tamanho: 966 palavras.
+
+### [Plano do conjunto "Antes do primeiro tijolo" (26/11/2026, noite)](anexos/replanejamento-das-paginas-2026-11-26.md)
+
+Ficha: `2026-11-26-1926`, com os prompts palavra por palavra. Este arquivo junta tudo o que o dono pediu na conversa da noite de 26/11 (computador dele, aberta na pasta `claude 1`), o que foi feito em cada pedido e o plano que sai disso. Regra do dono (26/11): cada prompt novo entra no registro da…
+
+Seções: 1. A direção, em uma tela; 2. Registro: cada prompt, o que foi rodado, onde ficou; 3. Regras novas para toda peça; 4. As peças, página por página; 5. A ordem (uma tarefa por vez); 6. Fotos reais (Pexels; nada foi baixado); 7. Esperando o dono; 8. Para conferir antes de citar (Nilo); 9. Frentes novas que o dono abriu (depois dos primeiros contatos).
+
+Tamanho: 4502 palavras.
 
 ### [Bom dia: o que a equipe fez nesta noite (26/11)](anexos/resumo-da-manha-2026-11-26.md)
 

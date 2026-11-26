@@ -15,7 +15,7 @@
 - Proibido "pronta para construir" e "garantia de aprovação"; preço de concorrente só com fonte e data, num lugar só: `MERCADO.md` (seção "Projetos similares: quem vende plantas de casas e o que aprender"), seção 4 (R$ 98 a R$ 2.000 e R$ 420 a R$ 899, cada faixa com a sua fonte).
 <!-- /essencial -->
 
-## Os 7 documentos
+## Os 8 documentos
 
 ### [Anúncios e posts de referência: 39 peças reais de quem vende planta de casa, projeto pronto, e-book ou curso de obra no Brasil](anuncios-ref/ANUNCIOS.md)
 
@@ -32,6 +32,14 @@ Pedido do dono, 23/11/2026: "VER o design dos e-books e catálogos de planta dos
 Seções: O que NÃO consegui e por quê (leia antes); As 15 peças, uma por uma; Resumo em uma tabela; Os 5 pontos em que todos são iguais (onde dá para ser diferente); As 3 coisas que nenhum faz (dentre as 15 que vi); O que cada papel pode tirar daqui (sem decidir por ele); Reconferência dos pedidos (ficha).
 
 Tamanho: 4736 palavras.
+
+### [Apostila 3 do Arquiteto: gastar o mínimo e ter a casa que a família quer](apostila-3-economia.md)
+
+Pedido do dono (26/11/2026, em inglês): o Arquiteto estuda mais, só com fontes humanas (gente com nome, órgão, universidade, norma), para dar ao cliente "uma direção clara do que precisa para construir a casa que deseja, gastando o mínimo, mas com tudo o que quer, precisa e os luxos". Continua o…
+
+Seções: 1. Onde o dinheiro da casa térrea vai; 2. O que de fato economiza no projeto, segundo a fonte; 3. Luxos que custam pouco e erros que custam caro; 4. Construir por etapas: a casa que cresce sem quebrar parede; 5. O que o comprador precisa ter na mão, na ordem; 6. O que não achei ou não abri; 7. Fontes abertas e lidas.
+
+Tamanho: 3309 palavras.
 
 ### [Apostila do Arquiteto](ARQUITETO.md)
 

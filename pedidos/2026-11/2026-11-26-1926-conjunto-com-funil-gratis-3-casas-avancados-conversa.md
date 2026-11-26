@@ -35,6 +35,17 @@
 29. I finished the gitkraken connection
 30. 1. Sai amanha, and after we start to consistently get leads we'll start working on improving or making new content (not talking specificaly about isntagram, the pdfs as well) / 2. O guia e as 3 casas juntas vem de graca, e o bonus é o upsell que te falei mais cedo / 3. Eu mesmo, se a oportunidade for boa tenho um amigo engenheiro e um arquiteto que talvez possa me ajudar/entrar no projeto
 31. Nao existe uma opcao de salvar o trabalho automaticamente?
+32. é um bom inicio de uma orientacao inicial mas abrindo isso pelo celular a pessoa consegue mudar daqui pro guia, ou pras 3 casas, ou abrir um link que leva a uma landing page?
+33. O "passo 3" é mencionado sendo que nao menciona nenhum outro passo a ser seguido antes, a apresentacao das coisas no que acredito que seria o passo 1 e 2 também tem como melhorar
+34. Talvez ao inves da pessoa preencher no pdf, ela seja redirecionada pro whatsapp logo no comeco
+35. e um agente tomar conta de receber as informacoes e marcar uma reuniao
+36. Ou multiplos agentes né, nao precisa ser so um
+37. As imagems 3d da casa mais uma vez, Estao bem feitas mas sem identidade, "só" é a casa
+38. A parte de medir o seu lote no inicio também é bem fraca
+39. ja que so temos 3 casas pra oferecer primeiro deveriamos so oferecer elas, e se o cliente tiver mais interessado e quiser algo personalizado pra ele>marca a reuniao / Antes de oferecer essa reuniao tem que ter ja sido apresentado e oferecido As ferramentas de 47RS
+40. Now that i think about it. The lead would come straight from insta after saying a keyword correct, so we dont need to go directly to whatsapp / we can have somewhat of a landing page, and if the client its more interested or have questions, the option to book a meeting or talk on whatsapp o
+41. In the "landing page" would be The free sauce>The 47RS stuff>Even higher upsell booking a meeting for a personal project / Everything looking professional and with a lot of time wasted perfectiniong it
+42. The stuff its to be focused from a mobile perspective
 
 **O que ele pediu, parte por parte:** 1) Terminar o e-book e ver tudo o que está pronto, página por página, num lugar de um clique. 2) Peças separadas e leves. 3) Outra forma de mostrar as plantas na capa; algo como "A Casa que Sobe". 4) Replanejar cada página para o objetivo: direção clara para construir a casa que quiser, gastando o mínimo e tendo o que precisa, quer e os luxos. 5) O Arquiteto estudar mais, só com fontes humanas. 6) Sem "imagem ilustrativa" no meio da tela do anúncio; foto real em vez de IA, com o efeito certo. 7) Funil: o grátis na frente (a ponta do iceberg), as 3 casas como venda em cima dele, guias avançados pagos e conversa marcada; o pago parece premium. 8) Uma página, como a calculadora, que leva o cliente a entrar em contato e pensar a casa junto. 9) Intenção clara em cada página: o cliente não sabe o que está sendo oferecido. 10) Registrar cada prompt com o que foi rodado. 11) Terminar de ligar o GitKraken e ver por que os prompts e comandos não estão mais rodando no repositório que ele acompanha.
 
