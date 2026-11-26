@@ -2,6 +2,17 @@
 
 > **Todo agente e toda conversa lê este quadro antes de trabalhar** (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5 últimos. O histórico inteiro está em [`CONTEXTO-HISTORICO.md`](../CONTEXTO-HISTORICO.md).
 
+## 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`)
+
+- **O dono pediu:** pediu: terminar o e-book e, lendo a prévia, redefiniu a direção: "The 3 houses should be an upsell from the free stuff, not the main"; "make the paid stuff look premium... the free stuff... just the tip of the iceberg"; peças separadas e leves; intenção clara em cada página ("o cliente não tem muita noção do que está sendo oferecido"); foto real em vez de IA; sem "imagem ilustrativa" no meio da tela do anúncio; uma página como a calculadora que leva ao contato e à conversa marcada; guias avançados pagos; registrar cada prompt com o que foi rodado.
+- **O que mudou:** mudou: plano único em `pedidos/anexos/replanejamento-das-paginas-2026-11-26.md` (direção, registro prompt a prompt, página por página, ordem, o que espera o dono); rascunho `ebook/vendas/vitrine-casas.html`; `ebook/referencias/apostila-3-economia.md` (Nilo, só fonte humana com nome); a trava do PDF neste computador resolvida (`PLAYWRIGHT_BROWSERS_PATH=C:\Users\dommy\ms-playwright`); conector do GitKraken no Claude Code, só leitura (falta o `gk auth login` do dono). Nada foi gerado em `ebook/saida/`, nada publicado, nenhum commit.
+- **Decidido por ele na mesma noite:** sai amanhã (27/11) com o que existe, e conteúdo novo só depois que os contatos chegarem com constância; **o guia e as 3 casas juntos são o grátis, e o bônus (checklist e perguntas) é a venda** (troca o grátis de 24/11 e os R$ 47 do e-book inteiro; o preço do bônus ele ainda não disse); a conversa marcada é com ele, sem prometer projeto.
+- **Designer e Redator (com o Planejador):** a vitrine passa a abrir pelo grátis; toda página ganha "para que serve" na primeira linha e "o que você faz com isso" na última; o pago tem de parecer premium.
+- **Arquiteto:** a Apostila 3 alimenta as páginas novas (dinheiro; precisa, quer, luxo; onde a casa economiza; como ela cresce). Conferir antes de citar: "RRT Mínimo" do CAU; números de hospital do Mascaró.
+- **Revisor de risco:** texto novo da vitrine e das páginas espera a sua leitura; custo só como fatia e ordem de grandeza com fonte; a conversa marcada não pode prometer "o projeto da sua casa" sem profissional registrado.
+- **Editor de vídeo:** nada de selo no meio da tela; os 3 vídeos guardados não vão ao ar.
+- **Todos:** cada prompt do dono entra na tabela da seção 2 do plano, com o que foi rodado.
+
 ## 26/11 · Mouse e tela: 3 regras no computador do dono
 
 - **O dono pediu:** "Aplique as 3 regras" (depois de perguntar se outra área de trabalho evita o Paydon tomar o mouse; não evita).

@@ -4,7 +4,7 @@
 
 | Categoria | Para que serve | Resumo | Quem lê |
 |---|---|---|---|
-| **Comando e contexto** | As regras, as decisões do dono e quem decide o quê | [`RESUMO-RAIZ.md`](RESUMO-RAIZ.md) (17) | todos |
+| **Comando e contexto** | As regras, as decisões do dono e quem decide o quê | [`RESUMO-RAIZ.md`](RESUMO-RAIZ.md) (13) | todos |
 | **Contexto por papel** | O que cada agente precisa saber, o quadro de avisos e os prompts do dono | [`contexto/RESUMO.md`](contexto/RESUMO.md) (22) | todos |
 | **Caderno de pesquisa** | Tudo o que a equipe achou na web, por tema, com fonte, data e certeza | [`pesquisas/RESUMO.md`](pesquisas/RESUMO.md) (17) | todos |
 | **Produto: o e-book** | O que o e-book é, o plano, o catálogo e as 24 plantas | [`ebook/RESUMO.md`](ebook/RESUMO.md) (5) | arquiteto, designer, redator, revisor-de-risco |

@@ -109,7 +109,7 @@ Tamanho: 1402 palavras.
 
 Caderno compartilhado da equipe. Escreva só com `python3 ferramentas/pesquisa.py nova`; leia com `buscar`. Certeza: confirmado (texto oficial), secundaria (fonte secundária), hipotese.
 
-Tamanho: 470 palavras.
+Tamanho: 657 palavras.
 
 ### [Pesquisa: Normas, leis e código de obras](normas.md)
 
@@ -121,13 +121,13 @@ Tamanho: 3225 palavras.
 
 Caderno compartilhado da equipe. Escreva só com `python3 ferramentas/pesquisa.py nova`; leia com `buscar`. Certeza: confirmado (texto oficial), secundaria (fonte secundária), hipotese.
 
-Tamanho: 1176 palavras.
+Tamanho: 1253 palavras.
 
 ### [Pesquisa: Projeto de casa: referências, medidas, arranjo](plantas.md)
 
 Caderno compartilhado da equipe. Escreva só com `python3 ferramentas/pesquisa.py nova`; leia com `buscar`. Certeza: confirmado (texto oficial), secundaria (fonte secundária), hipotese.
 
-Tamanho: 2298 palavras.
+Tamanho: 2671 palavras.
 
 ### [Pesquisa: Vídeo, gancho, edição e redes sociais](video.md)
 

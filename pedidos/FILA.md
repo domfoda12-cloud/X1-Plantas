@@ -4,6 +4,7 @@
 
 | Data | Pedido | Estado | Quem executa |
 |---|---|---|---|
+| 2026-11-26 | [O conjunto com funil: grátis na frente, 3 casas como venda, avançados e conversa; replanejar cada página](2026-11/2026-11-26-1926-conjunto-com-funil-gratis-3-casas-avancados-conversa.md) | aberta | Maestro (plano e registro); Nilo (Apostila 3, feita); Designer e Redator com o Planejador  |
 | 2026-11-26 | [imaginar no e-book a cena 3D da torre (The Last Boring Slide)](2026-11/2026-11-26-1701-imaginar-no-e-book-a-cena-3d-da-torre-the-last-boring-slide.md) | aberta | Paydon (motor 3D e página do esboço); se ele quiser no PDF: Bia monta, Caio escreve, Vera  |
 | 2026-11-26 | [socio sai do projeto, dono termina sozinho](2026-11/2026-11-26-0926-socio-sai-do-projeto-dono-termina-sozinho.md) | aberta | Paydon. |
 | 2026-11-26 | [fluxos fixos ultra max e licoes automaticas](2026-11/2026-11-26-0721-fluxos-fixos-ultra-max-e-licoes-automaticas.md) | fechada em 26/11/2026 | Paydon (Opus) monta; Olga (supervisor) audita; Vera lê o que for texto público nos testes. |

@@ -17,7 +17,7 @@
 - Público: 25 a 50 anos, quem constrói com pedreiro, por etapas (`CLAUDE.md`, `ESTRATEGIA.md`).
 <!-- /essencial -->
 
-## Os 17 documentos
+## Os 13 documentos
 
 ### [X1-Plantas: instruções para toda sessão do Claude Code](CLAUDE.md)
 
@@ -41,23 +41,7 @@ Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combina
 
 Seções: Linha do tempo dos pedidos.
 
-Tamanho: 9585 palavras.
-
-### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
-
-Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combinado sobre X?"). O resumo que todos leem é o `CONTEXTO.md`. Todo pedido novo do dono entra aqui, no fim da tabela, com a data e o que virou.
-
-Seções: Linha do tempo dos pedidos.
-
-Tamanho: 9585 palavras.
-
-### [Histórico completo: a linha do tempo dos pedidos do dono](CONTEXTO-HISTORICO.md)
-
-Só abra este arquivo quando precisar de um detalhe antigo ("o que ficou combinado sobre X?"). O resumo que todos leem é o `CONTEXTO.md`. Todo pedido novo do dono entra aqui, no fim da tabela, com a data e o que virou.
-
-Seções: Linha do tempo dos pedidos.
-
-Tamanho: 9585 palavras.
+Tamanho: 9580 palavras.
 
 ### [Contexto do projeto: tudo o que o dono pediu, e o que cada pedido quer dizer](CONTEXTO.md)
 
@@ -133,20 +117,4 @@ As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro;
 
 Seções: O essencial; Os 13 documentos.
 
-Tamanho: 1376 palavras.
-
-### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
-
-As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
-
-Seções: O essencial; Os 13 documentos.
-
-Tamanho: 1376 palavras.
-
-### [Resumo: Comando e contexto](RESUMO-RAIZ.md)
-
-As regras, as decisões do dono e quem decide o quê. Leia este resumo primeiro; abra um documento inteiro só quando a tarefa pedir. Índice geral: `INDICE.md`. Quem lê: todos.
-
-Seções: O essencial; Os 13 documentos.
-
-Tamanho: 1376 palavras.
+Tamanho: 1352 palavras.
