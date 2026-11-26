@@ -12,3 +12,4 @@
 - **26/11, maestro (repetido na mesma noite):** anotei horários de cabeça e passei da hora real (06:35 e 06:45 às 06:16). Antes de escrever hora em registro, conversa ou Canteiro, rodar `date -u` e usar o que ele devolveu.
 - **26/11, maestro:** pedi à Vera para gravar o parecer, e ela só tem ferramentas de leitura (de propósito). Pedido à Revisora: "devolva o texto pronto"; quem grava é o Paydon.
 - **26/11, ficha 2026-11-26-0721:** Fluxo novo passa no ensaio estrito e com o programa quebrado antes da rodada real; erro plantado nunca vira lição.
+- **26/11, maestro:** Hora no Canteiro (ArtifactData) também sai de date -u, rodado na hora: o programa só confere arquivo; em 26/11 escrevi 10:05 às 09:56, a terceira vez.

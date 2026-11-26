@@ -54,3 +54,4 @@
 | 26/11/2026 | supervisor | ficha | 2026-11-26-0721 | - | Quando todos os papéis deixam passar o mesmo item, a suspeita cai primeiro no gabarito; arbitre antes da nota. |
 | 26/11/2026 | maestro | maestro | - | - | Hora no Canteiro (ArtifactData) também sai de date -u, rodado na hora: o programa só confere arquivo; em 26/11 escrevi 10:05 às 09:56, a terceira vez. |
 | 26/11/2026 | maestro | ficha | 2026-11-23-1946 | - | quadro parado é pior que não ter quadro; atualizar ao começar e ao terminar cada tarefa. |
+| 26/11/2026 | maestro | dono | - | - | Programa que barra o que o dono pediu não troca o pedido: faça o que ele disse e registre o aviso (dono, 26/11) |
