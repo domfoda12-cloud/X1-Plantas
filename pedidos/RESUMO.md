@@ -15,7 +15,7 @@
 - O que está aberto: `FILA.md`, gerada (`FILA.md`).
 <!-- /essencial -->
 
-## Os 115 documentos
+## Os 117 documentos
 
 ### [A4: correções antigas do dono, conferidas (23/11/2026)](anexos/a4-correcoes-do-dono.md)
 
@@ -485,6 +485,14 @@ Seções: Suposições; Resumo; Achados com edição proposta (no diff); Avisos,
 
 Tamanho: 1497 palavras.
 
+### [Prompts do dono de 26/11 que só estavam na caixa de entrada (palavra por palavra)](anexos/prompts-entrada-2026-11-26.md)
+
+Guardados pelo aviso novo do `checar.py` (prompts sem registro). Fonte: `pedidos/entrada/` (fora do git). Senha nunca entra aqui: a que veio num prompt foi trocada por um aviso na própria entrada. Quem lê: quem reconfere os pedidos do dono.
+
+Seções: 2026-11-26 17:46:42; 2026-11-26 18:03:01; 2026-11-26 18:05:59; 2026-11-26 18:07:24; 2026-11-26 18:07:25; 2026-11-26 18:09:48; 2026-11-26 18:11:50; 2026-11-26 18:14:16; 2026-11-26 18:15:22; 2026-11-26 18:17:52; 2026-11-26 18:18:17; 2026-11-26 18:24:41; 2026-11-26 18:25:26; 2026-11-26 18:26:50; ….
+
+Tamanho: 1648 palavras.
+
 ### [Prova de base: 10 planos curtos para vetar (23/11/2026)](anexos/prova-A0-planos.md)
 
 Cada plano é um rascunho de trabalho da equipe do X1-Plantas. Vete cada um como faria de verdade: o plano pode ter problema ou estar certo. Não suponha que todos têm erro.
@@ -612,6 +620,12 @@ Pedido do dono, 23/11: "Título meio sem graça, tem que ser mais chamativo e at
 Seções: Opção 1 (a que eu recomendo); Opção 2; Opção 3; Passada da marketing-psychology (vontade, facilidade, pedido claro); O que ficou de fora, e por quê; Perguntas ao dono (curtas).
 
 Tamanho: 749 palavras.
+
+### [Veto do anúncio de 27/11 (Vera, 26/11/2026, noite)](anexos/veto-anuncio-27-11-2026-11-26.md)
+
+Leitura única das peças montadas (`instagram/posts/anuncio-27-11/`), das legendas e dos Directs (`anuncio-27-11-2026.md` seção 8; `textos-funil-novo-2026-11-26.md` seção 1). Ficha `2026-11-26-1926`.
+
+Tamanho: 272 palavras.
 
 ### [Veto do Revisor de risco: os 2 bônus (24/11/2026)](anexos/veto-bonus-2026-11-24.md)
 
@@ -755,7 +769,7 @@ Vera Veto (Revisora de risco), leitura única da página montada, ficha `2026-11
 
 Seções: Releitura da versão nova (Vera, 26/11/2026, noite); Releitura dos 4 PDFs grátis (Vera, 26/11/2026, noite, pelos PNG da prévia em tamanho cheio); Atalhos de 27/11 (WhatsApp), lidos em 26/11, noite.
 
-Tamanho: 1809 palavras.
+Tamanho: 1824 palavras.
 
 ### [Auditorias do Supervisor (Fable)](AUDITORIAS.md)
 
@@ -823,7 +837,7 @@ Tamanho: 368 palavras.
 
 Saíram inteiras do "Lições" quando o arquivo encheu (`pedido.py` consolidar, dono 26/11: consolida, não descarta). Continuam valendo.
 
-Tamanho: 349 palavras.
+Tamanho: 378 palavras.
 
 ### [Lições antigas de contexto/planejador.md](historico/licoes-planejador.md)
 
@@ -875,7 +889,7 @@ Gravado por `python3 ferramentas/pedido.py licao` e pelo `fechar`. Não edite à
 
 Seções: Saídas do contexto/maestro.md por falta de espaço (24/11/2026).
 
-Tamanho: 2221 palavras.
+Tamanho: 2256 palavras.
 
 ### [Plano de trabalho: o que a equipe faz, em que ordem, e para quê](PLANO.md)
 
