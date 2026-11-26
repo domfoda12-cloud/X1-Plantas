@@ -72,7 +72,7 @@ Nota: a 34 usa o mesmo cartão p14 (o plano diz "cartão p14 com o dono"). O Rev
 |---|---|
 | 32 | Pode criar a pasta no Drive quando o PDF final sair, sem perguntar de novo? (Você já disse "sim" à pasta e mandou a equipe dar o nome; a ficha `0144` pede um "sim" na hora.) |
 | p20 | Qual endereço e qual e-mail aparecem como vendedor? (Você vende com o CPF; o número nunca entra no repositório.) |
-| p2 | Quem responde o WhatsApp do negócio: você, o sócio ou os dois? |
+| p2 | Quem responde o WhatsApp do negócio? Desde 26/11 é você (ficha `2026-11-26-0926`, linha 5: "we're finishing this alone"; a ficha anota "o dono atende o WhatsApp" como suposição: só confirme). A resposta de 24/11 ("Os dois, ou um set de mensagem antes, ou se bom o suficiente, um agente", `decisoes-do-dono-2026-11-23.md`, linha 129) fica com as mensagens prontas e o agente; "os dois" caiu. |
 
 ### 4. A amostra grátis e a oferta
 
@@ -175,7 +175,7 @@ Nota: em 23/11 o dono disse "levar e terminar tudo" (linha 74 das decisões) e d
 |---|---|
 | H1 | Pôr a chave Pix, o nome de quem recebe e o horário no WhatsApp Business. |
 | H2 | Criar a conta do Instagram com o @ escolhido (depois do grupo 5). |
-| C7 | Compartilhar a calculadora com o sócio (menu Share da página). |
+| C7 | Sem efeito desde 26/11 (ficha `2026-11-26-0926`): a calculadora já é sua e não precisa ir a mais ninguém. Nada a fazer; a linha fica para a conta não mudar. |
 
 ### 13. O que só você faz com as mãos, para a equipe e o vídeo (não é escolha)
 

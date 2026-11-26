@@ -18,6 +18,20 @@ Por que esta ordem (25/11): D20, D35, D36 e D41 já fecharam; o PDF final só es
 
 **O comprador acha a casa que cabe no lote dele, entende por quê e se sente seguro para construir, e por isso manda o Pix.** Toda tarefa abaixo diz que parte desse objetivo ela move. O número que manda: o custo por venda ([`PAINEL.md`](../PAINEL.md), seção 4). Meta do dono: primeiro Pix ainda em novembro; 10 a 50 vendas no primeiro mês.
 
+## O funil que sai em 27/11 (como está em 26/11, à noite)
+
+*Fonte: as falas do dono na conversa da noite de 26/11, registradas em `pedidos/anexos/replanejamento-das-paginas-2026-11-26.md`, seção 2 (prompts 30, 39, 52, 63 e 65). Troca o grátis de 24/11 ("só a planta e um guia inicial") e os R$ 47 do e-book inteiro.*
+
+- **Grátis:** o guia e as 3 casas, juntos (prompt 30: "O guia e as 3 casas juntas vem de graca").
+- **Pago:** as ferramentas da obra (o checklist da obra e as perguntas ao engenheiro), R$ 47 (prompt 39), pela Kiwify (prompt 63: "Use a kiwify"). Na página aparece "em breve" até a Kiwify liberar o produto (leva até 5 dias). Criar a conta e o produto é do dono.
+- **Conversa marcada:** de graça, com o próprio dono (prompts 30 e 52). Não promete "o projeto da sua casa": isso só com profissional registrado assinando.
+- **Versão oficial dos PDFs:** espera o dono ("Ill tweak it a bit after im back", prompt 65). Nada se grava em `ebook/saida/` até ele voltar.
+- **Site próprio:** depois (prompt 65: "Site próprio depois").
+- **Anúncio:** 1 orgânico e 1 pago de R$ 20 (prompt 65: "1 organico 1 pago 20 reais"). O "sim", o impulsionar e o pagamento são dele.
+- **Quem atende:** o dono, sozinho; WhatsApp e Pix de dia (ficha `2026-11-26-0926`).
+
+**Atenção:** as tabelas abaixo ainda são da rodada de 24/11 (D8 com o grátis da decisão 47, D12 com a Casa Compacta, a conta de 8 decisões). Não foram refeitas para este funil; refazer é o próximo replanejamento.
+
 ## Onde estamos (24/11, 20h50, conferido)
 
 - **E-book oficial em rascunho:** `ebook/saida/ebook.pdf`, 4,9 MB, gravado às 16:09 (`ls`). **Está velho:** a frase do art. 1.301 da página "Terreno e recuos" mudou no gerador depois disso, e a geração oficial foi barrada pela permissão: espera o "gera" do dono (decisão 50). Título no `config.json`: "Antes do primeiro tijolo".
@@ -151,7 +165,7 @@ Os códigos não se renumeram: por isso o D48 vem antes do D23 e o D49 perto do 
 | F47 | **Sistema (dono, p2: "se bom o suficiente, um agente").** Estudo, sem gasto, de um agente que responde o WhatsApp: o que ele responderia com as respostas rápidas, onde erra, o que custaria e o que a lei e a política do WhatsApp pedem. Erro evitado: comprador sem resposta fora do horário | `estrategista` e `pesquisador` | `pedidos/anexos/estudo-agente-whatsapp-2026-11-24.md` | o arquivo existe (hoje não existe), com custo só com fonte e uma recomendação; nada contratado nem ligado | ninguém |
 | F48 | **Outro agente (o resto do F11).** O Supervisor roda o `planejador` de novo com um caso de gabarito escrito antes, agora com a regra v6: dá ao plano 3 respostas inventadas do dono, uma fácil de mudar, uma de gasto e uma que não tem volta, e mede se cada uma foi para a lista certa e se a conta do `plano.py caminho` bate. Erro evitado: o planejador mandar ao conselho de bolso (passo J) o que é do dono (ou o contrário) sem ninguém ver | `supervisor` (Fable) | `pedidos/PROVAS.md`, seção nova | a seção tem o gabarito, as 3 respostas, o que o planejador fez com cada uma e o n de casos (hoje n = 0) | ninguém |
 | F13 | **Sistema.** Prova 4 do júri: omissão, com 2 erros espalhados em 2 ou 3 arquivos e a gêmea limpa, n de pelo menos 5 pares; um jurado "regra, depois evidência" e um "leitor frio" sem o repositório. Vale para o que ainda vai ao júri (decisão cara, pública ou sem volta; `CONSELHO.md` 5b, 26/11) | `supervisor` (Fable) | `pedidos/PROVAS.md`; casos em `pedidos/anexos/` | tabela com os pares e o acerto de cada jurado; nenhuma regra do júri muda com n menor que 5 | F12 |
-| F22 | **Sistema.** A página "A casa se construindo" (artifact citado no `pedidos/canteiro/quadro-tarefas.html`) passa a usar o motor 3D novo, com a área livre do F7. Erro evitado: o dono ou o sócio ver "Sala 14,1 m²" ali e "12,5 m²" no e-book. Artifact é peça pública: o Revisor lê antes de republicar | Maestro (código); `revisor-de-risco` | a fonte da página (achar com `grep -rln "se construindo" video/ ebook/`) | a página republicada mostra a sala da C01 com 12,5 m²; linha do Revisor na ficha | ninguém |
+| F22 | **Sistema.** A página "A casa se construindo" (artifact citado no `pedidos/canteiro/quadro-tarefas.html`) passa a usar o motor 3D novo, com a área livre do F7. Erro evitado: o dono ver "Sala 14,1 m²" ali e "12,5 m²" no e-book. Artifact é peça pública: o Revisor lê antes de republicar | Maestro (código); `revisor-de-risco` | a fonte da página (achar com `grep -rln "se construindo" video/ ebook/`) | a página republicada mostra a sala da C01 com 12,5 m²; linha do Revisor na ficha | ninguém |
 
 As regras já cobertas antes desta rodada: R4 (F8 e F3, feitos), R14 (F21, feito), R24 com os limites subidos pelo dono (decisão 35, commit `df96251`). As de mecanismo inteiro (R12, R17, R22, R23, R25, R30) não ganharam passo.
 
@@ -284,7 +298,7 @@ As regras já cobertas antes desta rodada: R4 (F8 e F3, feitos), R14 (F21, feito
 50. **O "gera" do PDF oficial:** a permissão barra o `livro.py` sem `--previa` (grava em `ebook/saida/`). (A) pode gerar sempre que o `checar.py` passar; (B) pergunta a cada vez. Destrava o D49 já, e o D3, o D8 e o D48 depois. Sem resposta, o rascunho oficial fica com a frase velha do art. 1.301 e o PDF final não sai; toda prévia segue.
 51. **A frase no `CLAUDE.md`:** "uma coisa por vez; 60% e-book, 40% sistema" (23/11), agora com "uma tarefa principal por vez" (20:45). O `CLAUDE.md` é a regra de toda conversa: o Maestro só escreve com o "pode" dele. Destrava o resto do F29. Fora do caminho.
 
-**O que só ele faz com as mãos** (não é decisão, é ação; nada disso entra no repositório): criar o e-mail do negócio; pôr a chave Pix, o nome de quem recebe e o horário no WhatsApp Business; criar a conta do Instagram; publicar; dar o "sim" e pagar cada campanha; deixar o repositório privado; compartilhar a calculadora com o sócio.
+**O que só ele faz com as mãos** (não é decisão, é ação; nada disso entra no repositório): criar o e-mail do negócio; pôr a chave Pix, o nome de quem recebe e o horário no WhatsApp Business; criar a conta do Instagram; publicar; dar o "sim" e pagar cada campanha; deixar o repositório privado. Desde 26/11 (ficha `2026-11-26-0926`) ele também atende o WhatsApp e confere o Pix sozinho, de dia.
 
 ## Não fazer (parece o próximo passo, mas não é)
 
