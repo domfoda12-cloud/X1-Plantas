@@ -1,6 +1,6 @@
 # Testar as ferramentas novas, achar funções que faltam na equipe (ex.: ensinar) e deixar os agentes mais inteligentes
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Faça os testes, also look for gaps in agente that we need, some function that we don't got cover (for example teaching) and look to add them in the system
 As always, better the functionality of the agents make them smarter, idk how to properly do that but i trust your best
@@ -34,7 +34,7 @@ Não procuro ruas famosos, mais como memes históricos
 
 **Conferência:** Teste 1 (marketing-psychology, Redator, na sequência do WhatsApp): carregou e a trava funcionou; valeu como conferência (achou o Dia 1 sem pergunta e o Dia 3 sem o lote da pessoa), pouco como ideia nova; 5 consertos na seção "Neste projeto", aplicados. Teste 2 (everything-claude-code na cópia separada, com a main junta): `checar.py` verde, ficha nova criada e `pedido.py conferir` ok, chave falsa acusada pela conferência de segredos; o contexto do Maestro estourava e foi consertado. Teste 3 (encaixe): marketing-psychology não estava em agente nenhum (agora no Redator e no Estrategista); o método do júri só existia numa ficha (agora `CONSELHO.md`, 5b). Lacunas (geral no Opus): ensinar o dono (skill nova `explicar-ao-dono`), ensinar o comprador a construir por etapas (não existe no e-book: pergunta ao dono), dúvidas do comprador que não voltam, Designer e Editor com todas as ferramentas (fechado). Nenhum agente novo: nenhuma lacuna é recorrente e sem dono. Arquiteto: o lote 8 x 15 contra 8 x 13 é arredondamento de propósito, mas "a partir de" junto do número arredondado engana (24 casas). Revisor: SIM SE nas 3 mudanças, correções aplicadas.
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: os 3 testes e as lacunas estão na Conferência desta ficha
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 

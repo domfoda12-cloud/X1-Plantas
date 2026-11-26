@@ -1,6 +1,6 @@
 # repensar o Canteiro do zero; deixar o Claude mais pessoal
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** I kinda want to make you more personal, how can i do that?
 Rethink from scratch the canteiro, its honestly quite messy right now, lots of questions lots of stuff unorganized
@@ -24,9 +24,9 @@ Its supposed to be a tool to help me communicate with you, understand whats goin
 
 **Conferência:** Capturas de celular e computador; teste com banco simulado.
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: Canteiro refeito do zero no commit 18e2dd1
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** maestro, designer
 

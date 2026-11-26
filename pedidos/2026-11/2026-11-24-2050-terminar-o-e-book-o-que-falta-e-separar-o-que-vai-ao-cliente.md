@@ -1,6 +1,6 @@
 # terminar o e-book: o que falta e separar o que vai ao cliente
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Quero terminar o ebook o que falta
 Falta uma separacao exata do que estamos trabalhando e vamos implementar pro cliente, temos que terminar tudo 1 por 1 comecando pelo E book
@@ -23,9 +23,9 @@ Falta uma separacao exata do que estamos trabalhando e vamos implementar pro cli
 
 **Conferência:** `python3 ferramentas/plano.py caminho D6` bate com a tabela.
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: o-que-vai-ao-cliente-2026-11-24.md existe; a direção depois mudou para a ficha 2026-11-26-1926
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** maestro, planejador
 

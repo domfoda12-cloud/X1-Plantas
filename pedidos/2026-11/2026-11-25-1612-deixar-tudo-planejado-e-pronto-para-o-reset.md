@@ -1,6 +1,6 @@
 # Deixar tudo planejado e pronto para o reset
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** 1 Vai ter
 
@@ -24,11 +24,11 @@ Ate o reset quero que deixe tudo absolutamente planejado preparado e clean para 
 
 **Quem executa:** Maestro: roteiro, kit do Instagram, limpeza do plano. Redator: as 5 frases (plano = seção 3 do mapa dor e saída, do Planejador). Revisor de risco (Opus, rascunho): lê as 5. Só 2 agentes, um depois do outro.
 
-**Conferência:** (a preencher)
+**Conferência:** o Tito conferiu cada prova no repositório (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 2, 26/11 20:32).
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: os 3 anexos do Pronto quando existem (conferido pelo Tito em pedidos/anexos/fichas-em-grupos-2026-11-26.md, 26/11).
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** (a preencher)
 

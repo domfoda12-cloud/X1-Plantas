@@ -1,6 +1,6 @@
 # Plantas mais bonitas e decoradas; e-book o mais atrativo possível
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Nas plantas, o blueprint tá bem melhor mas tem como deixar ele mais bonito!
 As plantas mais decoradas, não sei quais os limites em um pdf mas gostaria que o e book ficasse o mais atrativo possível para a dopamina de quem está vendo
@@ -21,9 +21,9 @@ As plantas mais decoradas, não sei quais os limites em um pdf mas gostaria que 
 
 **Quem executa:** `designer` (3 mockups e o plano); Maestro (código depois da escolha); `revisor-de-risco` (aviso de planta de referência e selo).
 
-**Conferência:** (a preencher)
+**Conferência:** o Tito conferiu cada prova no repositório (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 2, 26/11 20:32).
 
-**Resultado:** (a preencher)
+**Resultado:** Superada: trocada pela identidade A Placa (ficha 2026-11-25-1613) e pelo estilo novo do gerador (conferido pelo Tito em pedidos/anexos/fichas-em-grupos-2026-11-26.md, 26/11).
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 

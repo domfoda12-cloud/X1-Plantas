@@ -1,6 +1,6 @@
 # socio entra no projeto: guia, quem decide, funil; ciclo de 1h religado
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Amanha meu socio também finalmente entrara no projeto problema é, ele nao tem nenhum conhecimento tecnico(menos que eu sim), nunca usou claude antes nem nada parecido, preciso explicar pra ele as ferramentas que ele tem, oq estamos fazendo, como ele deve usar o claude e etc
 A conta dele seria Pro, como poderiamos trabalhar no projeto juntos?
@@ -30,9 +30,9 @@ Keep improving the agents
 
 **Conferência:** Trigger enabled; link do guia abre.
 
-**Resultado:** (parcial, 26/11 noite) funil simulado e textos do sócio em rascunho, com a leitura da Vera: `pedidos/anexos/funil-simulado-2026-11-26.md`, `funil-textos-rascunho-2026-11-26.md`, `veto-funil-textos-2026-11-26.md`. Falta o dono responder a seção 5 do rascunho.
+**Resultado:** Superada: o sócio saiu (ficha 2026-11-26-0926); a seção 5 do rascunho do funil passa ao grupo B
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** todos
 

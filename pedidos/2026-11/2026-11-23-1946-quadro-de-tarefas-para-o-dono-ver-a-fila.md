@@ -1,6 +1,6 @@
 # Quadro de tarefas para o dono ver a fila
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Queria ter uma maneira de visualizar isso mais facil
 
@@ -22,6 +22,6 @@
 
 **Conferência:** Página testada em 1280 e 390 px; `ArtifactData list` da coleção `tarefas` depois de cada publicação. Não testado: o botão Salvar como o dono (os comentários dele chegaram, então funciona).
 
-**Resultado:** Quadro em https://claude.ai/artifact/R8SSzqnZxR6XafEP5uXBtX, versão 5: casa em 3D, 3 modos de ver, faixa de decisões, comentário por tarefa.
+**Resultado:** Superada: o Canteiro foi refeito do zero (commit 18e2dd1, ficha 2026-11-26-0112)
 
 **O que aprendi:** maestro: quadro parado é pior que não ter quadro; atualizar ao começar e ao terminar cada tarefa.

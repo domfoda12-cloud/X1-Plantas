@@ -1,6 +1,6 @@
 # Sistema do projeto fazendo o Instagram de IA; o que manter e o que nao repetir num recomeco
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** I also like i said would like for project system to be the one doing the insta-ai, how would i do that?`if i had to restart i dont even know where i would begin, what i added that was good and should add again, what i shouldntve had added, mistakes.
 
@@ -20,11 +20,11 @@
 
 **Quem executa:** Maestro responde; com o sim do dono, monta o kit enxuto no repositório novo.
 
-**Conferência:** (a preencher)
+**Conferência:** o Tito conferiu cada prova no repositório (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 2, 26/11 20:32).
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: kit-instagram-ia-2026-11-25.md existe; o Vai ter do dono está no CONTEXTO.md (conferido pelo Tito em pedidos/anexos/fichas-em-grupos-2026-11-26.md, 26/11).
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** (a preencher)
 

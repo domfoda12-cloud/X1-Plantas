@@ -1,6 +1,6 @@
 # noite livre ate de manha (dono cansado)
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Reset limited but honestly im really tired, you can do whatever youd like til the morning
 Ill give you some more references and skills to add
@@ -23,9 +23,9 @@ Ill give you some more references and skills to add
 
 **Conferência:** checar.py verde; cada entrega com o 'pronto quando'.
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: o veto das 5 frases e a pesquisa de nicho existem (o protótipo 2 com áudio não foi conferido)
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** redator, revisor-de-risco, pesquisador
 

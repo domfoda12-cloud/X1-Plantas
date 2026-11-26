@@ -1,6 +1,6 @@
 # Trabalho autônomo à noite: skills do e-book, atendimento, campanha de anúncio
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** What really its your limit? I would like for the system to keep studying andi mproving afk now that im going to sleep, it can use all tokens as you want but what really its your limit? Can you add skills that are relevant for building the ebook, think of ways to improve the UI and costumer service, Create a ads campaign marketing. These are all examples that you can learn about, id really like if you were autosufficient
 
@@ -50,8 +50,7 @@
 
 **Conferência:** (no fim)
 
-**Resultado:** (a preencher)
-
+**Resultado:** Superada: a tarefa agendada existiu e foi trocada pelo ciclo de 1h e pelas filas da noite
 
 ## Fila da noite, versão 4 (recados do dono, 02:0x: "make the jury criticise it a lot of times, and improve at each time"; "the add of these new agents"; "update the night queue after every hour, or right before every hour")
 
@@ -147,3 +146,5 @@ Depois de A9: repetir A5 e A6 (um papel por vez) até completar 24 horas.
 - **24/11 22:45 a 25/11 02:45 UTC (5 horas agendadas):** nenhum comentário no quadro nem mensagem do dono. O e-book espera as 3 respostas dele (quantas páginas mudar, ok do cômodo a cômodo, "gera o PDF"). 0 agentes. Feito pelo Maestro às 02:45: F26 ("Em aberto" do `CONTEXTO.md` em dia). Próxima da ordem: D29 (trocas do Revisor na identidade do Instagram), ainda não começada.
 
 - **25/11 03:45 a 13:45 UTC (11 horas agendadas):** nenhum comentário no quadro nem mensagem do dono. 0 agentes, nenhum arquivo mexido. O e-book espera as 3 respostas dele (quantas páginas mudar, ok do cômodo a cômodo, "gera o PDF"). O D29 (Instagram) está em "Agora" e não foi começado: o dono mandou terminar o e-book primeiro e gastar menos.
+
+**O que aprendi:** nada novo

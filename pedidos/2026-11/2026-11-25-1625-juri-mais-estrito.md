@@ -1,6 +1,6 @@
 # Juri mais estrito
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Também gostaria que o juri fosse mais stricit é possivel?
 
@@ -22,11 +22,11 @@
 
 **Quem executa:** Maestro propõe e, com o sim do dono, reescreve `CONSELHO.md` 5b; o supervisor confere na próxima auditoria.
 
-**Conferência:** (a preencher)
+**Conferência:** o Tito conferiu cada prova no repositório (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 2, 26/11 20:32).
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: o CONSELHO.md 5b tem o defeito obrigatório e o piso por jurado; a calibração rodou na ficha 2026-11-26-0721 (conferido pelo Tito em pedidos/anexos/fichas-em-grupos-2026-11-26.md, 26/11).
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** (a preencher)
 

@@ -1,6 +1,6 @@
 # noite de 26/11: autonomia total, melhorar cada detalhe (min-maxing)
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Im going to sleep now, for this night i want you to go crazy, dont ask me for permission for ANYTHING, only rules: dont fuck me up and dont spend my money
 This doesnt apply only for the ads and ebook, i still want to decide on the final but feel free to keep tweaking it and improving
@@ -24,9 +24,9 @@ Always remember, I M P R O V E M E N T, get every single detail, every single co
 
 **Conferência:** checar.py verde a cada salvar; git log; o resumo da manhã.
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: resumo-da-manha-2026-11-26.md existe, com o como desfazer
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
 **Papéis afetados:** todos
 

@@ -1,6 +1,6 @@
 # visita 3D mais detalhada e personalizavel; Agora nunca vazio; agente parado trabalha em si, no sistema ou em outro agente
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Adicione mais móveis, quadros, o mais detalhado possível, referências legais também 
 Se puder deixar personalizável pro usuário também é legal
@@ -24,9 +24,9 @@ Sempre que um agente não estiver trabalho no projeto ele deve estar trabalho:ou
 
 **Quem executa:** Agente de código (visita 3D); Pesquisador (referências); Planejador (fila e Agora); Revisor (cômodo a cômodo); Maestro (regras, conferência, publicar).
 
-**Conferência:** (a preencher)
+**Conferência:** o Tito conferiu cada prova no repositório (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 2, 26/11 20:32).
 
-**Resultado:** (a preencher)
+**Resultado:** Feita na parte da regra: item 16 do CONVIVENCIA.md, planejador.md e plano.py; a visita decorada fica para algum dia (conferido pelo Tito em pedidos/anexos/fichas-em-grupos-2026-11-26.md, 26/11).
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 

@@ -2,6 +2,12 @@
 
 > **Todo agente e toda conversa lê este quadro antes de trabalhar** (regra do dono, 22/11/2026: "depois de cada pedido, SEMPRE informe todo mundo do que está acontecendo, crie um contexto a partir disso e alimente todos"). Quem atende o pedido escreve aqui, no topo, e apaga o mais antigo: ficam os 5 últimos. O histórico inteiro está em [`CONTEXTO-HISTORICO.md`](../CONTEXTO-HISTORICO.md).
 
+## 26/11 · 17 fichas já feitas fechadas (grupo F, item 1; fichas 2026-11-22-1944, 2026-11-23-0144, 2026-11-23-0947, 2026-11-23-1119, 2026-11-23-1946, 2026-11-24-0840, 2026-11-24-1103, 2026-11-24-1119, 2026-11-24-1144, 2026-11-24-2050, 2026-11-25-1612, 2026-11-25-1625, 2026-11-25-1635, 2026-11-26-0012, 2026-11-26-0058, 2026-11-26-0112, 2026-11-26-0114)
+
+- **O dono pediu:** "Im sure ive given you more tasks that you could be doing rn, look for all of them" (26/11, noite); antes, aprovou fechar o que já estava feito e o limite por grupo.
+- **O que mudou:** as 17 fichas que o Tito achou feitas na prática (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 5) foram fechadas, cada uma com a prova no "Resultado". Ficam abertas as 8 vivas e as 10 de "algum dia".
+- **Todos:** a fila tem 18 abertas, não 35; o que estava pronto não conta mais como pendente. **Tito:** o `plano.py` e a fila passam a contar 18.
+
 ## 26/11 · O produto é o conjunto, com funil: grátis na frente, 3 casas como venda (ficha `2026-11-26-1926`)
 
 - **O dono pediu:** pediu: terminar o e-book e, lendo a prévia, redefiniu a direção: "The 3 houses should be an upsell from the free stuff, not the main"; "make the paid stuff look premium... the free stuff... just the tip of the iceberg"; peças separadas e leves; intenção clara em cada página ("o cliente não tem muita noção do que está sendo oferecido"); foto real em vez de IA; sem "imagem ilustrativa" no meio da tela do anúncio; uma página como a calculadora que leva ao contato e à conversa marcada; guias avançados pagos; registrar cada prompt com o que foi rodado.
@@ -24,9 +30,3 @@
 - **O dono pediu:** "we're finishing this alone" (26/11, 09:26): o sócio não entra mais no projeto.
 - **O que mudou:** o funil, o WhatsApp e a conferência do Pix voltam para o dono. A "folha do sócio" do rascunho do funil vira folha do dono; a pergunta "quem confere o Pix" está respondida (o dono). O guia do sócio e o cartão `aviso-socio` do Canteiro ficam arquivados, nada apagado.
 - **Caio, Rui:** texto nenhum é escrito para o sócio; a folha do funil é para o dono, que atende sozinho (pense no horário dele, que trabalha de dia). **Vera:** a condição "nada vai ao sócio" vira "nada vai ao público". **Paydon:** não se escreve no repositório nada sobre o motivo da saída.
-
-## 26/11 · Fluxos fixos "ultra max": a equipe trabalha sempre do mesmo jeito e aprende sozinha (ficha `2026-11-26-0721`)
-
-- **O dono pediu:** "YESSS, thats exactly what im looking for but a version ultra max"; lições "Automatically"; a prova "making the questions harder each time"; tudo conferido, pela conferência mais barata.
-- **O que mudou:** 5 fluxos salvos em `.claude/workflows/` (`texto-publico`, `pagina-ebook`, `planta`, `decisao`, `prova-de-entrada`), cada um rodado uma vez sobre peça real. O programa `ferramentas/fluxo.py` confere primeiro o que é regra (frases vetadas, promessas, números contra o `PLANTAS.md`, passe com forma fixa, rodada do júri incompleta), grava o gasto e põe as lições no seu `contexto/<papel>.md` sozinho (até 3 por rodada). Guia: `pedidos/fluxos/LEIA-ME.md`.
-- **Todos:** trabalho que vai ao público passa pelo fluxo dele, não por chamada solta. A lição que aparece no seu arquivo com "fluxo" veio de um erro seu que outro pegou: leia antes do próximo trabalho. **Caio, Rui, Vera:** prova de entrada nível 1, 5 de 6 cada um; todos deixaram passar o mesmo gancho ("Lote com 10 m de frente?" sem recuo nem fundo), e ele volta na próxima prova. **Vera:** a Olga deixou um texto mais claro para a regra do lote em `contexto/redator.md`, e falta você dizer se em post curto basta "com os recuos de referência". **Nilo:** o rascunho da parede da varanda da C01 está pronto para aplicar (`pedidos/anexos/rascunhos-prontos/C01V.py`); a frase nova do aviso espera a Vera. **Olga:** árbitra da prova quando todos perdem o mesmo item.

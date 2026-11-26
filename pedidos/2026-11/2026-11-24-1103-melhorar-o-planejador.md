@@ -1,6 +1,6 @@
 # melhorar o planejador
 
-**Estado:** aberta
+**Estado:** fechada em 26/11/2026
 
 **Prompt (palavra por palavra):** Trabalhe no planejador mais,
 
@@ -20,9 +20,9 @@
 
 **Quem executa:** Maestro (ferramenta, papel, conferência); `planejador` (segunda rodada).
 
-**Conferência:** (a preencher)
+**Conferência:** o Tito conferiu cada prova no repositório (`pedidos/anexos/fichas-em-grupos-2026-11-26.md`, seção 2, 26/11 20:32).
 
-**Resultado:** (a preencher)
+**Resultado:** Feita: o plano.py tem agora, destrava e caminho; o checar.py roda o conferir (conferido pelo Tito em pedidos/anexos/fichas-em-grupos-2026-11-26.md, 26/11).
 
-**O que aprendi:** (a preencher)
+**O que aprendi:** nada novo
 
