@@ -15,6 +15,11 @@ Sai com código 1 se algo falhar.
 import html
 import json
 import subprocess
+import os as _os, shutil as _sh
+# no Windows o terminal aberto antes da instalação não acha o node: acrescenta o caminho padrão
+_NODE_DIR = r"C:\Program Files\nodejs"
+if not _sh.which("node") and _os.path.exists(_os.path.join(_NODE_DIR, "node.exe")):
+    _os.environ["PATH"] += _os.pathsep + _NODE_DIR + _os.pathsep + _os.path.expandvars(r"%APPDATA%\npm")
 import re
 import sys
 from pathlib import Path
