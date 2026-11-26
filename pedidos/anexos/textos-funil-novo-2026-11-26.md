@@ -14,7 +14,9 @@
 
 ## 1. Instagram: a resposta automática a quem manda PLANTA
 
-> **Quando usar:** a ferramenta que responde à palavra-chave ainda não foi escolhida (escolha e sim do dono). Até lá, à mão. `[nome]` só se a ferramenta preencher o primeiro nome; se não preencher, apague a palavra e a vírgula. Alternar A e B no Direct, e as 3 públicas no comentário.
+> **Quando usar** (atualizado pelo Caio em 26/11, noite, para o anúncio de 27/11): a ferramenta é a "Comentar para enviar mensagem" do Meta Business Suite (lista do dono no `anuncio-27-11-2026.md`, passo 3). **Três versões, para a mesma frase não se repetir em todas as mensagens** (pesquisa da Ana, `funil-de-noite-2026-11-26.md`): se a automação aceita uma mensagem só (suposição, a conferir na tela), use a **A no reel**, a **B no carrossel** e a **C** na resposta automática do Direct (objetivo B) e nos envios à mão. **Enviada à mão, tire "(resposta automática)" da assinatura** (troca da Vera). Não ligue antes de o link abrir no celular e os 4 botões da página abrirem (Vera). `[nome]` só se a ferramenta preencher o primeiro nome; se não preencher, apague a palavra e a vírgula. `[LINK DA PÁGINA]` é o endereço publicado: nenhuma mensagem sai com colchete. As 3 públicas, alternar no comentário.
+>
+> **A última linha de cada versão (parar de receber) não sai** (a política da Meta pede atender na hora quem pede para sair: caderno, `developers.facebook.com/devpolicy`, 5.2b). **Se alguém responder SAIR:** mande só a confirmação abaixo, à mão, e nada mais a essa pessoa por aqui, nem oferta, nem lembrete. Se ela comentar PLANTA de novo noutro post, a automação manda o link outra vez: foi ela que pediu.
 
 **No Direct, versão A (a trena)**
 
@@ -26,6 +28,8 @@ Oi, [nome]! Aqui é o Lote. Prometi e cumpro: as 3 casas e o guia, de graça, nu
 Lá você põe a frente e o fundo do seu lote e vê qual das 3 cabe, com os recuos de referência. O recuo da sua cidade, a prefeitura confirma. Mede com trena: "dá uns 8" me ofende.
 
 Ass.: o Lote (resposta automática). Planta de referência; o projeto, o engenheiro ou o arquiteto assina.
+
+Para não receber mais mensagens deste perfil, responda SAIR.
 ```
 
 **No Direct, versão B (os pretendentes)**
@@ -38,6 +42,28 @@ Ass.: o Lote (resposta automática). Planta de referência; o projeto, o engenhe
 Digita a frente e o fundo do seu lote e a página mostra qual cabe, com os recuos de referência. O recuo da sua cidade, a prefeitura confirma.
 
 Ass.: o Lote (resposta automática). Planta de referência; o projeto, o engenheiro ou o arquiteto assina.
+
+Para não receber mais mensagens deste perfil, responda SAIR.
+```
+
+**No Direct, versão C (curta)**
+
+```text
+Recebi o seu PLANTA, [nome]. O link com as 3 casas térreas e o guia, de graça, é este:
+
+[LINK DA PÁGINA]
+
+Abre, digita a frente e o fundo do seu lote e vê qual das 3 cabe, com os recuos de referência. O recuo da sua cidade, a prefeitura confirma.
+
+Ass.: o Lote (resposta automática). Planta de referência; o projeto, o engenheiro ou o arquiteto assina.
+
+Para não receber mais mensagens deste perfil, responda SAIR.
+```
+
+**Se a pessoa responder SAIR (à mão, uma vez só)**
+
+```text
+Pronto: daqui não sai mais mensagem para você. Se um dia comentar PLANTA de novo, o link chega outra vez.
 ```
 
 **No comentário, em público (alternar)**
@@ -61,8 +87,10 @@ TEXTO: Direct A, acima
 ATRIBUTO CAMPEÃO: a casa que cabe no seu lote, com a medida (desejo 5, prova 5, exclusividade 4)
 POR QUE VENDE: ele recebe o que pediu na hora e já tem uma coisa para fazer com o próprio lote.
 O QUE MEDIR: toque no link do Direct (o Instagram conta), e quantos chegam ao WhatsApp com "Meu lote tem ..." na mensagem
-VARIAÇÃO PARA TESTE: Direct B, com o 2º atributo: as 3 casas com nome, de graça (a casa em 3D fica na página, com o selo)
+VARIAÇÃO PARA TESTE: Direct B, com o 2º atributo: as 3 casas com nome, de graça (a casa em 3D fica na página, com o selo); a C é a mesma promessa em menos palavras, para variar a frase
 ```
+
+> **Conferido pelo Caio (26/11, noite), só nas trocas desta seção:** a linha de saída é letra normal, sem a voz do Lote, para ninguém ler como piada; a C repete a regra do lote das outras duas (frente e fundo, "com os recuos de referência", a prefeitura); "Recebi o seu PLANTA" só vale para quem comentou ou mandou PLANTA, que é quem recebe; a confirmação do SAIR não promete o que a automação não cumpre (diz que um novo PLANTA traz o link de novo). Nenhuma palavra de futuro da lista, nenhum preço, nenhum 3D prometido.
 
 ## 2. Bio e link da bio
 
