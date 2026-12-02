@@ -44,7 +44,7 @@ Toda entrega tem **uma ficha**, em `pedidos/` ([`pedidos/LEIA-ME.md`](pedidos/LE
 - **O dono manda mais que a ferramenta** (26/11): pedido dele vence regra de programa ou skill; acima só lei, honestidade e travas do Claude.
 - Nunca dizer ou dar a entender que a planta dispensa pedreiro, engenheiro ou arquiteto; nunca prometer aprovação, prazo ou custo exato de obra ([`ESTRATEGIA.md`](ESTRATEGIA.md), seção 9).
 - Só relatar números que uma ferramenta devolveu. Nunca estimar métrica de rede social.
-- **Leia barato** (dono, 22/11): ache a pasta no [`INDICE.md`](INDICE.md), leia o `RESUMO.md` dela e só abra o documento inteiro se precisar. Documento novo: `python3 ferramentas/resumos.py`; programa novo entra no [`MAPA-DO-SISTEMA.md`](MAPA-DO-SISTEMA.md). Graphify é só o mapa.
+- **Leia barato** (dono, 22/11): ache a pasta no [`INDICE.md`](INDICE.md), leia o `RESUMO.md` dela e só abra o documento inteiro se precisar. Documento novo: os resumos se refazem uma vez no `python3 ferramentas/salvar.py`; não rode o `resumos.py` a cada arquivo (gastava tokens, dono 27/11); programa novo entra no [`MAPA-DO-SISTEMA.md`](MAPA-DO-SISTEMA.md). Graphify é só o mapa.
 - Planta nova só entra se passar em `python3 ferramentas/plantas.py validar`.
 - **Arquivo fica junto do que tem a mesma função** (dono, 22/11): vídeo pronto em `video/saida/`, clipe em `video/broll/clipes/`. Pelo contexto, não pelo tamanho.
 - **De vez em quando, e sempre antes de entregar:** `python3 ferramentas/checar.py` (código, plantas, 3D e painel). Erro achado é corrigido antes de seguir.

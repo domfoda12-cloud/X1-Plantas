@@ -1,6 +1,6 @@
 {
   "model": "opus",
-  "effortLevel": "high",
+  "effortLevel": "medium",
   "permissions": {
     "deny": [
       "Bash(git push --force *)",

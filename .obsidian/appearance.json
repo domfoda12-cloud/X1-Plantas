@@ -1,3 +1,6 @@
 {
-  "enabledCssSnippets": ["esconder-codigo"]
+  "enabledCssSnippets": [
+    "esconder-codigo"
+  ],
+  "showRibbon": true
 }

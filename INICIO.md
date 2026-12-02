@@ -16,7 +16,7 @@
 
 - [Página das casas (abre no navegador)](ebook/vendas/vitrine-casas.html)
 - [Atalhos do WhatsApp de 27/11](ebook/vendas/RESPOSTAS-RAPIDAS.md)
-- [Prévia com a identidade da Placa](pedidos/anexos/previa-placa-2026-11-26)
+- [Prévia com a identidade da Placa](pedidos/anexos/previa-placa-2026-11-26/folha-de-contato-celular-390px.jpg)
 - [As falas das placas](pedidos/anexos/placa-falas-2026-11-26.md)
 - [As 3 direções de identidade](pedidos/anexos/identidade-2026-11-25.md)
 - [Guia do e-book](ebook/EBOOK.md) · [Catálogo das casas](ebook/catalogo.md)
